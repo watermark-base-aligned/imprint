@@ -1,0 +1,6 @@
+techniques , quality factors q of $ 3 imes 10 ^ 6 and mode volumes v of $ 0.63 cubic half - wavelengths $ ( left _ max right ) ^ 3 $ are achieved for the proposed structure , corresponding to a figure of merit $ q / v geq 4.8 imes 10 ^ 6 $ . cavities optimized in such a way can be used to realize strong coupling between photons and electronic excitations , such as quantum dots or nitrogen - vacancy centers , on a silicon membrane . 
+What is the photonic crystal membrane cavities?
+A. They are a type of crystal that is used in optical cavities
+B. They are a type of optical cavity that is made out of crystals
+C. They are a type of crystal that is made out of optical cavities
+D.

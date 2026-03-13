@@ -1,0 +1,3 @@
+for a long period of time , called the freeze period before undergoing a gaussian - or exponential -like decay . 
+ in the present work we consider how this behaviour may be changed if the perturbation consists of only one eigenvalue modification . 
+ we give conditions when the fidelity decay is frozen for long time period and we obtain formulas for the fidelity decay after the freeze period .

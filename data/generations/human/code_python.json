@@ -1,0 +1,730 @@
+{
+  "domain": "code_python",
+  "model_type": "human",
+  "model_id": "codeparrot/apps",
+  "generation_params": null,
+  "num_generations": 30,
+  "num_degenerate": 0,
+  "generations": [
+    {
+      "id": 0,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "class Solution:\n     def minCut(self, s):\n         \"\"\"\n         :type s: str\n         :rtype: int\n         \"\"\"\n         if s == s[::-1]: return 0\n         \n         for i in range(1, len(s)):\n             if s[:i] == s[:i][::-1] and s[i:] == s[i:][::-1]:\n                 return 1\n         \n         cut = [x for x in range(-1, len(s))]\n         for i in range(len(s)):\n             j=0\n             while i - j >= 0 and i + j < len(s) and s[i - j] == s[i + j]:\n                 if cut[i + j + 1]>cut[i - j] + 1:\n                     cut[i + j + 1]=cut[i - j] + 1\n                 j += 1\n             j=0\n             while i - j >= 0 and i + j + 1 < len(s) and s[i - j] == s[i + j + 1]:\n                 if cut[i + j + 2]>cut[i - j] + 1:\n                     cut[i + j + 2] = cut[i - j] + 1\n                 j += 1\n         return cut[-1]",
+      "processed_text": "class Solution:\n     def minCut(self, s):\n         \"\"\"\n         :type s: str\n         :rtype: int\n         \"\"\"\n         if s == s[::-1]: return 0\n         \n         for i in range(1, len(s)):\n             if s[:i] == s[:i][::-1] and s[i:] == s[i:][::-1]:\n                 return 1\n         \n         cut = [x for x in range(-1, len(s))]\n         for i in range(len(s)):\n             j=0\n             while i - j >= 0 and i + j < len(s) and s[i - j] == s[i + j]:\n                 if cut[i + j + 1]>cut[i - j] + 1:\n                     cut[i + j + 1]=cut[i - j] + 1\n                 j += 1\n             j=0\n             while i - j >= 0 and i + j + 1 < len(s) and s[i - j] == s[i + j + 1]:\n                 if cut[i + j + 2]>cut[i - j] + 1:\n                     cut[i + j + 2] = cut[i - j] + 1\n                 j += 1\n         return cut[-1]",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 272
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 465,
+        "dataset_index": 465,
+        "difficulty": "interview",
+        "solution_index": 1,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 1,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "# TAIWAN NUMBER ONE!!!!!!!!!!!!!!!!!!!\n# TAIWAN NUMBER ONE!!!!!!!!!!!!!!!!!!!\n# TAIWAN NUMBER ONE!!!!!!!!!!!!!!!!!!!\nfrom sys import stdin, stdout\nfrom collections import defaultdict\nfrom collections import deque\nimport math\nimport copy\n \n#T = int(input())\nN = int(input())\n#s1 = input()\n#s2 = input()\n#N,Q = [int(x) for x in stdin.readline().split()]\narr = [int(x) for x in stdin.readline().split()]\n \nbit = [0]*(N+1)\n\nseries = [0] + [x for x in range(N)]\n\ndef lowbit(x):\n    return x&(-x)\n\ndef update(idx,delta):\n    while idx<=N:\n        bit[idx] += delta\n        idx += lowbit(idx)\n\ndef query(x):\n    s = 0\n    while x>0:\n        s += bit[x]\n        x -= lowbit(x)\n    return s\n    \n# init\nfor i in range(1,N+1):\n    bit[i] += series[i]\n    y = i + lowbit(i)\n    if y<=N:\n        series[y] += series[i]\n        \nvisited = [0]*(N+1)\nans = [0]*N\nfor i in range(N-1,-1,-1):\n    # find\n    left = 1\n    right = N\n    target = arr[i]",
+      "processed_text": "# TAIWAN NUMBER ONE!!!!!!!!!!!!!!!!!!!\n# TAIWAN NUMBER ONE!!!!!!!!!!!!!!!!!!!\n# TAIWAN NUMBER ONE!!!!!!!!!!!!!!!!!!!\nfrom sys import stdin, stdout\nfrom collections import defaultdict\nfrom collections import deque\nimport math\nimport copy\n \n#T = int(input())\nN = int(input())\n#s1 = input()\n#s2 = input()\n#N,Q = [int(x) for x in stdin.readline().split()]\narr = [int(x) for x in stdin.readline().split()]\n \nbit = [0]*(N+1)\n\nseries = [0] + [x for x in range(N)]\n\ndef lowbit(x):\n    return x&(-x)\n\ndef update(idx,delta):\n    while idx<=N:\n        bit[idx] += delta\n        idx += lowbit(idx)\n\ndef query(x):\n    s = 0\n    while x>0:\n        s += bit[x]\n        x -= lowbit(x)\n    return s\n    \n# init\nfor i in range(1,N+1):\n    bit[i] += series[i]\n    y = i + lowbit(i)\n    if y<=N:\n        series[y] += series[i]\n        \nvisited = [0]*(N+1)\nans = [0]*N\nfor i in range(N-1,-1,-1):\n    # find\n    left = 1\n    right = N\n    target = arr[i]",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 295
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 2202,
+        "dataset_index": 2202,
+        "difficulty": "competition",
+        "solution_index": 8,
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 2,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "class Solution:\n     def getHint(self, secret, guess):\n         \"\"\"\n         :type secret: str\n         :type guess: str\n         :rtype: str\n         \"\"\"\n         \n         d1 = {}\n         d2 = {}\n         for i,c in enumerate(secret):\n             if c not in d1:\n                 d1[c] = []\n             d1[c].append(i)\n         \n         for i,c in enumerate(guess):\n             if c not in d2:\n                 d2[c] = []\n             d2[c].append(i)\n         \n         bulls,cows = 0,0\n         \n         for k in d2:\n             if k not in d1:\n                 continue\n             curBulls = curCows = 0\n             posGuess = d2[k]\n             posSecret = d1[k]\n             for p in posGuess:\n                 if p in posSecret:\n                     curBulls += 1\n             #print(curBulls)\n             curCows = max(0,min(len(posGuess) - curBulls,len(posSecret) - curBulls))\n             #print(curCows)\n             bulls += curBulls\n             cows += curCows\n         return str(bulls) + 'A' + str(cows) + 'B'",
+      "processed_text": "class Solution:\n     def getHint(self, secret, guess):\n         \"\"\"\n         :type secret: str\n         :type guess: str\n         :rtype: str\n         \"\"\"\n         \n         d1 = {}\n         d2 = {}\n         for i,c in enumerate(secret):\n             if c not in d1:\n                 d1[c] = []\n             d1[c].append(i)\n         \n         for i,c in enumerate(guess):\n             if c not in d2:\n                 d2[c] = []\n             d2[c].append(i)\n         \n         bulls,cows = 0,0\n         \n         for k in d2:\n             if k not in d1:\n                 continue\n             curBulls = curCows = 0\n             posGuess = d2[k]\n             posSecret = d1[k]\n             for p in posGuess:\n                 if p in posSecret:\n                     curBulls += 1\n             #print(curBulls)\n             curCows = max(0,min(len(posGuess) - curBulls,len(posSecret) - curBulls))\n             #print(curCows)\n             bulls += curBulls\n             cows += curCows\n         return str(bulls) + 'A' + str(cows) + 'B'",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 264
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 429,
+        "dataset_index": 429,
+        "difficulty": "interview",
+        "solution_index": 7,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 3,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def longestZigZag(self, root: TreeNode) -> int:\n        if root == None:\n            return 0\n        maxZigZag = 0\n        def zigZagStart(root):##direction will correspond to -1 for left and 1 for right\n            nonlocal maxZigZag\n            if root == None or (root.left == None and root.right == None):\n                return [0,0]\n            ll,lr = zigZagStart(root.left)\n            rl,rr = zigZagStart(root.right)\n            bestLeft = 0\n            bestRight = 0\n            if root.left:\n                bestLeft = 1+lr\n            if root.right:\n                bestRight = 1+rl\n            maxZigZag = max(maxZigZag,bestLeft,bestRight)\n            return [bestLeft,bestRight]\n        zigZagStart(root)\n        return maxZigZag",
+      "processed_text": "# Definition for a binary tree node.\n# class TreeNode:\n#     def __init__(self, val=0, left=None, right=None):\n#         self.val = val\n#         self.left = left\n#         self.right = right\nclass Solution:\n    def longestZigZag(self, root: TreeNode) -> int:\n        if root == None:\n            return 0\n        maxZigZag = 0\n        def zigZagStart(root):##direction will correspond to -1 for left and 1 for right\n            nonlocal maxZigZag\n            if root == None or (root.left == None and root.right == None):\n                return [0,0]\n            ll,lr = zigZagStart(root.left)\n            rl,rr = zigZagStart(root.right)\n            bestLeft = 0\n            bestRight = 0\n            if root.left:\n                bestLeft = 1+lr\n            if root.right:\n                bestRight = 1+rl\n            maxZigZag = max(maxZigZag,bestLeft,bestRight)\n            return [bestLeft,bestRight]\n        zigZagStart(root)\n        return maxZigZag",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 256
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 1840,
+        "dataset_index": 1840,
+        "difficulty": "interview",
+        "solution_index": 13,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 4,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "class Solution:\n    def knightDialer(self, n: int) -> int:\n        mod = 10 ** 9 + 7\n        phone = [[1,1,1],[1,1,1],[1,1,1],[0,1,0]]\n        moves = ((2,1),(1,2),(2,-1),(1,-2),(-2,1),(-1,2),(-2,-1),(-1,-2))\n        # memo = {}\n        @lru_cache(None)\n        def helper(row, col, left):\n#             if (row,col,left) in memo:\n#                 return memo[(row,col,left)]\n                \n            if not 0<=row<=3 or not 0<=col<=2 or phone[row][col] ==0:\n                return 0\n            if left <= 0:\n                return 1\n            ans = 0\n            for r,c in moves:\n                if 0<=row+r<=3 and 0<=col+c<=2 and phone[row+r][col+c] ==1:\n                    ans += helper(row+r,col+c,left-1)\n            # memo[(row,col,left)] = ans\n            return ans\n        \n        ans = 0\n        for row in range(4):\n            for col in range(3):\n                if phone[row][col] == 1:\n                    ans += helper(row, col, n-1)\n        \n        return ans % mod",
+      "processed_text": "class Solution:\n    def knightDialer(self, n: int) -> int:\n        mod = 10 ** 9 + 7\n        phone = [[1,1,1],[1,1,1],[1,1,1],[0,1,0]]\n        moves = ((2,1),(1,2),(2,-1),(1,-2),(-2,1),(-1,2),(-2,-1),(-1,-2))\n        # memo = {}\n        @lru_cache(None)\n        def helper(row, col, left):\n#             if (row,col,left) in memo:\n#                 return memo[(row,col,left)]\n                \n            if not 0<=row<=3 or not 0<=col<=2 or phone[row][col] ==0:\n                return 0\n            if left <= 0:\n                return 1\n            ans = 0\n            for r,c in moves:\n                if 0<=row+r<=3 and 0<=col+c<=2 and phone[row+r][col+c] ==1:\n                    ans += helper(row+r,col+c,left-1)\n            # memo[(row,col,left)] = ans\n            return ans\n        \n        ans = 0\n        for row in range(4):\n            for col in range(3):\n                if phone[row][col] == 1:\n                    ans += helper(row, col, n-1)\n        \n        return ans % mod",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 302
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 263,
+        "dataset_index": 263,
+        "difficulty": "interview",
+        "solution_index": 460,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 5,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "class Funnel(object):\n    \n    SIZE = 5\n    \n    def __init__(self):\n        self.fun = [ [None] * (x+1) for x in range(self.SIZE) ]\n        \n    \n    def fill(self, *args):\n        genBlanks = ((x,y) for x,r in enumerate(self.fun) for y,v in enumerate(r) if v is None)\n        \n        for v,(x,y) in zip(args, genBlanks): \n            self.fun[x][y] = v\n    \n    \n    def drip(self):\n        y,cnt = 0, sum(v is not None for row in self.fun for v in row)\n        drop  = self.fun[0][0]\n        \n        for x in range(self.SIZE-1):\n            left  = cnt - sum( self.fun[xx][y+xx-x] is not None for xx in range(x,self.SIZE))\n            right = cnt - sum( self.fun[xx][y] is not None      for xx in range(x,self.SIZE))\n            \n            ySwp, cnt      = (y,left) if left >= right else (y+1,right)\n            self.fun[x][y] = self.fun[x+1][ySwp]\n            y = ySwp\n            if not cnt: break\n        \n        self.fun[x+1][y] = None\n        return drop\n        \n    \n    def __str__(self):\n        return '\\n'.join( f'{\" \"*x}\\\\{\" \".join( \" \" if v is None else str(v) for v in r)}/'\n                          for x,r in enumerate(reversed(self.fun)) )",
+      "processed_text": "class Funnel(object):\n    \n    SIZE = 5\n    \n    def __init__(self):\n        self.fun = [ [None] * (x+1) for x in range(self.SIZE) ]\n        \n    \n    def fill(self, *args):\n        genBlanks = ((x,y) for x,r in enumerate(self.fun) for y,v in enumerate(r) if v is None)\n        \n        for v,(x,y) in zip(args, genBlanks): \n            self.fun[x][y] = v\n    \n    \n    def drip(self):\n        y,cnt = 0, sum(v is not None for row in self.fun for v in row)\n        drop  = self.fun[0][0]\n        \n        for x in range(self.SIZE-1):\n            left  = cnt - sum( self.fun[xx][y+xx-x] is not None for xx in range(x,self.SIZE))\n            right = cnt - sum( self.fun[xx][y] is not None      for xx in range(x,self.SIZE))\n            \n            ySwp, cnt      = (y,left) if left >= right else (y+1,right)\n            self.fun[x][y] = self.fun[x+1][ySwp]\n            y = ySwp\n            if not cnt: break\n        \n        self.fun[x+1][y] = None\n        return drop\n        \n    \n    def __str__(self):\n        return '\\n'.join( f'{\" \"*x}\\\\{\" \".join( \" \" if v is None else str(v) for v in r)}/'\n                          for x,r in enumerate(reversed(self.fun)) )",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 337
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 1774,
+        "dataset_index": 1774,
+        "difficulty": "interview",
+        "solution_index": 0,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 6,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "def getAns(num):\n    if num<10:return 2 \n    last=int(str(num)[0]);rem=int(str(num)[1:]);steps=2;p=len(str(num))-1\n    while True:\n     steps+=rem//last+1;rem=rem%last \n     if last>0:rem=rem+10**p-last\n     last=last-1\n     if last==0:\n      p=p-1;last=9\n      if(len(str(rem))==1):rem=0\n      else:rem=int(str(rem)[1:])\n     if rem==0:            break\n    return steps\nfor awa in range(int(input())):\n    k=int(input())\n    if(k==1):print(0)\n    elif(k==2):print(9)\n    elif(k==3):print(10)\n    else:\n     low,high,ans = 0,10**18,0\n     while(low<=high):\n      mid=(low+high)//2;temp=getAns(mid)\n      if int(temp)==k:ans=max(ans,mid);low=mid+1 \n      elif temp<k:low=mid+1 \n      else:high=mid-1 \n     print(ans)",
+      "processed_text": "def getAns(num):\n    if num<10:return 2 \n    last=int(str(num)[0]);rem=int(str(num)[1:]);steps=2;p=len(str(num))-1\n    while True:\n     steps+=rem//last+1;rem=rem%last \n     if last>0:rem=rem+10**p-last\n     last=last-1\n     if last==0:\n      p=p-1;last=9\n      if(len(str(rem))==1):rem=0\n      else:rem=int(str(rem)[1:])\n     if rem==0:            break\n    return steps\nfor awa in range(int(input())):\n    k=int(input())\n    if(k==1):print(0)\n    elif(k==2):print(9)\n    elif(k==3):print(10)\n    else:\n     low,high,ans = 0,10**18,0\n     while(low<=high):\n      mid=(low+high)//2;temp=getAns(mid)\n      if int(temp)==k:ans=max(ans,mid);low=mid+1 \n      elif temp<k:low=mid+1 \n      else:high=mid-1 \n     print(ans)",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 259
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 1339,
+        "dataset_index": 1339,
+        "difficulty": "interview",
+        "solution_index": 1,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 7,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "class Solution:\n    def maxCoins(self, piles: List[int]) -> int:\n        def dps():\n            \n            def remove_from_first(T, s):\n                assert(len(s) == 3)\n                L = list(T)\n                for x in s:\n                    if x in L:\n                        L.remove(x)\n                return tuple(L)\n            \n            from itertools import combinations\n            from functools import lru_cache\n            @lru_cache(None)\n            def dp(T):\n                if len(T) == 0: return 0\n                if len(T) == 3: return sum(T) - max(T) - min(T)\n\n                mxl = 0\n                for cm in combinations(T, 3):\n                    S = remove_from_first(T, cm)\n                    mxl = max(mxl, dp(S) + sum(cm) - max(cm) - min(cm))\n                return mxl\n            \n            return dp(tuple(piles))\n        # return dps()\n\n        # def bu_dp():\n        \n        def iter_appr():\n            assert(len(piles)%3==0)\n            maxheap, minheap = [], []\n            counter = 0\n            from heapq import heappush, heappop\n            for x in piles:\n                heappush(maxheap, -x)\n                heappush(minheap, x)\n                \n            alice, me, bob = 0, 0, 0\n            while maxheap and minheap and counter < len(piles):\n                alice += -heappop(maxheap)\n                me += -heappop(maxheap)\n                bob += heappop(minheap)\n                counter += 3\n            return me\n        return iter_appr()",
+      "processed_text": "class Solution:\n    def maxCoins(self, piles: List[int]) -> int:\n        def dps():\n            \n            def remove_from_first(T, s):\n                assert(len(s) == 3)\n                L = list(T)\n                for x in s:\n                    if x in L:\n                        L.remove(x)\n                return tuple(L)\n            \n            from itertools import combinations\n            from functools import lru_cache\n            @lru_cache(None)\n            def dp(T):\n                if len(T) == 0: return 0\n                if len(T) == 3: return sum(T) - max(T) - min(T)\n\n                mxl = 0\n                for cm in combinations(T, 3):\n                    S = remove_from_first(T, cm)\n                    mxl = max(mxl, dp(S) + sum(cm) - max(cm) - min(cm))\n                return mxl\n            \n            return dp(tuple(piles))\n        # return dps()\n\n        # def bu_dp():\n        \n        def iter_appr():\n            assert(len(piles)%3==0)\n            maxheap, minheap = [], []\n            counter = 0\n            from heapq import heappush, heappop\n            for x in piles:\n                heappush(maxheap, -x)\n                heappush(minheap, x)\n                \n            alice, me, bob = 0, 0, 0\n            while maxheap and minheap and counter < len(piles):\n                alice += -heappop(maxheap)\n                me += -heappop(maxheap)\n                bob += heappop(minheap)\n                counter += 3\n            return me\n        return iter_appr()",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 347
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 192,
+        "dataset_index": 192,
+        "difficulty": "interview",
+        "solution_index": 243,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 8,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "class Skiplist:\n    class Node:\n        __slots__ = 'value', 'next'\n        def __init__(self, value):\n            self.value = value\n            self.next = []\n\n    def __init__(self):\n        self.max_height = 1\n        self.left = self.Node(-float('inf'))\n        self.right = self.Node(float('inf'))\n        self.left.next.append(self.right)\n\n    def _find(self, target: int) -> bool:\n        path = []\n        h = len(self.left.__next__) - 1\n        pointer = self.left\n        while h > -1:\n            while pointer.next[h].value < target:\n                pointer = pointer.next[h]\n            path.append(copy.copy(pointer))\n            h -= 1\n        return path\n        \n    def search(self, target: int) -> bool:\n        h = len(self.left.__next__) - 1\n        pointer = self.left\n        while h > -1:\n            while pointer.next[h].value <= target:\n                pointer = pointer.next[h]\n                if pointer.value == target:\n                    return True\n            h -= 1\n        return False\n    \n    def add(self, num: int) -> None:\n        height = 0\n        while random.randint(0,1):\n            height += 1\n        while height >= len(self.left.__next__):\n            self.left.next.append(self.right)\n        path = self._find(num)",
+      "processed_text": "class Skiplist:\n    class Node:\n        __slots__ = 'value', 'next'\n        def __init__(self, value):\n            self.value = value\n            self.next = []\n\n    def __init__(self):\n        self.max_height = 1\n        self.left = self.Node(-float('inf'))\n        self.right = self.Node(float('inf'))\n        self.left.next.append(self.right)\n\n    def _find(self, target: int) -> bool:\n        path = []\n        h = len(self.left.__next__) - 1\n        pointer = self.left\n        while h > -1:\n            while pointer.next[h].value < target:\n                pointer = pointer.next[h]\n            path.append(copy.copy(pointer))\n            h -= 1\n        return path\n        \n    def search(self, target: int) -> bool:\n        h = len(self.left.__next__) - 1\n        pointer = self.left\n        while h > -1:\n            while pointer.next[h].value <= target:\n                pointer = pointer.next[h]\n                if pointer.value == target:\n                    return True\n            h -= 1\n        return False\n    \n    def add(self, num: int) -> None:\n        height = 0\n        while random.randint(0,1):\n            height += 1\n        while height >= len(self.left.__next__):\n            self.left.next.append(self.right)\n        path = self._find(num)",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 297
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 1980,
+        "dataset_index": 1980,
+        "difficulty": "interview",
+        "solution_index": 45,
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 9,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "class Solution:\n    def minNumberOfFrogs(self, croakOfFrogs: str) -> int:\n        \n        dic = {'c': 0, 'r': 1, 'o': 2, 'a': 3, 'k': 4}\n        num = 0\n        num_c = 0\n        num_k = 0\n        \n        freq = [0] * 5\n        \n        if not croakOfFrogs[0] == 'c': return -1\n        \n        # count the number of c before the first k shows up\n        \n        for ch in croakOfFrogs:\n            if 'c' == ch: \n                if num_k == 0: num_c += 1\n                else: num_k -= 1\n                num = max(num_c, num)\n            if 'k' == ch: num_k += 1 \n                \n        # check validation\n        for ch in croakOfFrogs:\n            freq[dic[ch]] += 1\n            \n            for idx in range(1, 5):\n                if freq[idx] > freq[idx - 1]: return -1\n        \n        for idx in range(1, 5):\n            if not freq[idx] == freq[idx-1]: return -1\n        \n        return num",
+      "processed_text": "class Solution:\n    def minNumberOfFrogs(self, croakOfFrogs: str) -> int:\n        \n        dic = {'c': 0, 'r': 1, 'o': 2, 'a': 3, 'k': 4}\n        num = 0\n        num_c = 0\n        num_k = 0\n        \n        freq = [0] * 5\n        \n        if not croakOfFrogs[0] == 'c': return -1\n        \n        # count the number of c before the first k shows up\n        \n        for ch in croakOfFrogs:\n            if 'c' == ch: \n                if num_k == 0: num_c += 1\n                else: num_k -= 1\n                num = max(num_c, num)\n            if 'k' == ch: num_k += 1 \n                \n        # check validation\n        for ch in croakOfFrogs:\n            freq[dic[ch]] += 1\n            \n            for idx in range(1, 5):\n                if freq[idx] > freq[idx - 1]: return -1\n        \n        for idx in range(1, 5):\n            if not freq[idx] == freq[idx-1]: return -1\n        \n        return num",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 272
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 216,
+        "dataset_index": 216,
+        "difficulty": "interview",
+        "solution_index": 20,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 10,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "class Solution:\n     def originalDigits(self, s):\n         \"\"\"\n         :type s: str\n         :rtype: str\n         \"\"\"\n         \n         order_c = ['w', 'u', 'x', 'g', 'z', 'o', 't', 'f', 'v', 'i']\n         order_d = [2, 4, 6, 8, 0, 1, 3, 5, 7, 9]\n         cl = [list(e) for e in ['tow', 'four', 'six', 'eight', 'zero', 'one', 'three', 'five', 'seven', 'nine']]\n         digit_cnt = [0] * 10\n         \n         counter = dict()\n         for c in s:\n             counter[c] = counter.get(c, 0) + 1\n             \n         for i in range(len(order_c)):\n             cnt = counter.get(order_c[i], 0)\n             digit_cnt[order_d[i]] = cnt\n             \n             if cnt > 0:\n                 for c in cl[i]:\n                     counter[c] -= cnt\n                     \n         ans = list()\n         for i in range(len(digit_cnt)):\n             if digit_cnt[i] > 0:\n                 ans.append(('%d' % i) * digit_cnt[i])\n                        \n         return ''.join(ans)",
+      "processed_text": "class Solution:\n     def originalDigits(self, s):\n         \"\"\"\n         :type s: str\n         :rtype: str\n         \"\"\"\n         \n         order_c = ['w', 'u', 'x', 'g', 'z', 'o', 't', 'f', 'v', 'i']\n         order_d = [2, 4, 6, 8, 0, 1, 3, 5, 7, 9]\n         cl = [list(e) for e in ['tow', 'four', 'six', 'eight', 'zero', 'one', 'three', 'five', 'seven', 'nine']]\n         digit_cnt = [0] * 10\n         \n         counter = dict()\n         for c in s:\n             counter[c] = counter.get(c, 0) + 1\n             \n         for i in range(len(order_c)):\n             cnt = counter.get(order_c[i], 0)\n             digit_cnt[order_d[i]] = cnt\n             \n             if cnt > 0:\n                 for c in cl[i]:\n                     counter[c] -= cnt\n                     \n         ans = list()\n         for i in range(len(digit_cnt)):\n             if digit_cnt[i] > 0:\n                 ans.append(('%d' % i) * digit_cnt[i])\n                        \n         return ''.join(ans)",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 280
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 258,
+        "dataset_index": 258,
+        "difficulty": "interview",
+        "solution_index": 1,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 11,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "from collections import deque\nH,W=list(map(int,input().split()))\nS=[input() for i in range(H)]\ntable=[[0]*(W-1) for i in range(H-1)]\nfor i in range(W-1):\n    for j in range(H-1):\n        table[j][i]=(int(S[j][i]=='#')+int(S[j+1][i]=='#')+int(S[j][i+1]=='#')+int(S[j+1][i+1]=='#') +1 )%2\n\ndef get_rec(L):\n    a = len(L)\n    arr = L + [0]\n    stack = deque()\n    ans = -1\n    for i in range(a + 1):\n        #print(stack)\n        if len(stack)==0:\n            stack.append((arr[i], i))\n        elif stack[-1][0] < arr[i]:\n            stack.append((arr[i], i))\n        elif stack[-1][0] > arr[i]:\n            while len(stack) != 0 and stack[-1][0] >= arr[i]:\n                x, y = stack.pop()\n                ans = max((x+1) * (i - y+1), ans)\n            # print(x,y,x*(i-y))\n            stack.append((arr[i], y))\n        #print(ans)\n    return ans\ndp=[[0]*(W-1) for i in range(H-1)]\nfor i in range(W-1):\n    for j in range(H-1):\n        if j==0:\n            dp[0][i]=table[0][i]\n            continue\n        if table[j][i]==1:\n            dp[j][i]=dp[j-1][i]+1\nans=max(H,W)\nfor j in range(H-1):\n    ans=max(ans,get_rec(dp[j]))\nprint(ans)",
+      "processed_text": "from collections import deque\nH,W=list(map(int,input().split()))\nS=[input() for i in range(H)]\ntable=[[0]*(W-1) for i in range(H-1)]\nfor i in range(W-1):\n    for j in range(H-1):\n        table[j][i]=(int(S[j][i]=='#')+int(S[j+1][i]=='#')+int(S[j][i+1]=='#')+int(S[j+1][i+1]=='#') +1 )%2\n\ndef get_rec(L):\n    a = len(L)\n    arr = L + [0]\n    stack = deque()\n    ans = -1\n    for i in range(a + 1):\n        #print(stack)\n        if len(stack)==0:\n            stack.append((arr[i], i))\n        elif stack[-1][0] < arr[i]:\n            stack.append((arr[i], i))\n        elif stack[-1][0] > arr[i]:\n            while len(stack) != 0 and stack[-1][0] >= arr[i]:\n                x, y = stack.pop()\n                ans = max((x+1) * (i - y+1), ans)\n            # print(x,y,x*(i-y))\n            stack.append((arr[i], y))\n        #print(ans)\n    return ans\ndp=[[0]*(W-1) for i in range(H-1)]\nfor i in range(W-1):\n    for j in range(H-1):\n        if j==0:\n            dp[0][i]=table[0][i]\n            continue\n        if table[j][i]==1:\n            dp[j][i]=dp[j-1][i]+1\nans=max(H,W)\nfor j in range(H-1):\n    ans=max(ans,get_rec(dp[j]))\nprint(ans)",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 381
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 2290,
+        "dataset_index": 2290,
+        "difficulty": "competition",
+        "solution_index": 3,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 12,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "class Solution:\n    def coinChange(self, coins: List[int], amount: int) -> int:\n        coins = sorted(coins)\n        dp = {}\n        def in_dict(val):\n            return val in dp.keys() and dp[val]\n        if not amount:\n            return 0\n        if coins[0] > amount:\n            return -1\n        for coin in coins:\n            dp[coin] = 1\n        for i in range (coins[0], min(amount, coins[-1]) + 1):\n            if i in dp.keys():\n                continue\n            available_coins = [coin for coin in coins if coin <= i]\n            possible_min_coins = [1 + dp[i-coin] for coin in available_coins if in_dict(i-coin)]\n            dp[i] = min(possible_min_coins) if possible_min_coins else 0\n        for i in range(coins[-1]+1, amount+1):\n            possible_min_coins = [1 + dp[i-coin] for coin in coins if in_dict(i-coin)]\n            dp[i] = min(possible_min_coins) if possible_min_coins else 0\n        return dp[amount] or -1",
+      "processed_text": "class Solution:\n    def coinChange(self, coins: List[int], amount: int) -> int:\n        coins = sorted(coins)\n        dp = {}\n        def in_dict(val):\n            return val in dp.keys() and dp[val]\n        if not amount:\n            return 0\n        if coins[0] > amount:\n            return -1\n        for coin in coins:\n            dp[coin] = 1\n        for i in range (coins[0], min(amount, coins[-1]) + 1):\n            if i in dp.keys():\n                continue\n            available_coins = [coin for coin in coins if coin <= i]\n            possible_min_coins = [1 + dp[i-coin] for coin in available_coins if in_dict(i-coin)]\n            dp[i] = min(possible_min_coins) if possible_min_coins else 0\n        for i in range(coins[-1]+1, amount+1):\n            possible_min_coins = [1 + dp[i-coin] for coin in coins if in_dict(i-coin)]\n            dp[i] = min(possible_min_coins) if possible_min_coins else 0\n        return dp[amount] or -1",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 254
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 457,
+        "dataset_index": 457,
+        "difficulty": "interview",
+        "solution_index": 489,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 13,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "n = int(input())\nt = [0, 0] + list(map(int, input().split()))\na, b = [0] * (n + 1), [0] * (n + 1)\na[1] = b[1] = -1\n    \ndef f(s, a, b, l):\n    nonlocal t\n    l.reverse()\n    j, n = 0, len(l)\n    while True:\n        s += t[l[j]]\n        a[l[j]] = s\n        j += 1\n        if j == n: return\n        s += t[l[j]]\n        b[l[j]] = s\n        j += 1\n        if j == n: return\n\ndef g(i, k):\n    nonlocal a, b\n    l = []\n    if k:\n        a[i] = -1\n        l.append(i)\n        i += t[i]\n    while True:\n        if i > n: return f(0, a, b, l)                \n        if b[i] > 0: return f(b[i], a, b, l)                \n        if b[i] == -1: return\n        b[i] = -1\n        l.append(i)\n        i -= t[i]\n        if i < 1: return f(0, b, a, l)",
+      "processed_text": "n = int(input())\nt = [0, 0] + list(map(int, input().split()))\na, b = [0] * (n + 1), [0] * (n + 1)\na[1] = b[1] = -1\n    \ndef f(s, a, b, l):\n    nonlocal t\n    l.reverse()\n    j, n = 0, len(l)\n    while True:\n        s += t[l[j]]\n        a[l[j]] = s\n        j += 1\n        if j == n: return\n        s += t[l[j]]\n        b[l[j]] = s\n        j += 1\n        if j == n: return\n\ndef g(i, k):\n    nonlocal a, b\n    l = []\n    if k:\n        a[i] = -1\n        l.append(i)\n        i += t[i]\n    while True:\n        if i > n: return f(0, a, b, l)                \n        if b[i] > 0: return f(b[i], a, b, l)                \n        if b[i] == -1: return\n        b[i] = -1\n        l.append(i)\n        i -= t[i]\n        if i < 1: return f(0, b, a, l)",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 282
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 2046,
+        "dataset_index": 2046,
+        "difficulty": "competition",
+        "solution_index": 0,
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 14,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "n = int(input())\nedges = [[int(x) for x in input().split()] for i in range(n-1)]\nedges = sorted(edges)\nuse_count = [0]+[int(input()) for i in range(n)]\nlo,hi = 0,10000\ndef getpar(par,u):\n    if par[par[u]] == par[u]:\n        return par[u]\n    par[u] = getpar(par,par[u])\n    return par[u]\ndef unite(par,sz,use,u,v):\n    u = getpar(par,u)\n    v = getpar(par,v)\n    par[u] = v\n    sz[v] += sz[u]\n    use[v] += use[u]\ndef solve(fp):\n    par = [i for i in range(n+1)]\n    sz = [1 for i in range(n+1)]\n    use = [use_count[i] for i in range(n+1)]\n    for edge in edges:\n        if edge[2] < fp:\n            unite(par,sz,use,edge[0],edge[1])\n    total_use = sum(use_count)\n    for i in range(n+1):\n        p = getpar(par,i)\n        if(p == i):\n            if(total_use - use[p] < sz[p]):\n                return False\n    return True\nwhile lo < hi:\n    mid = (lo+hi+1)//2\n    if solve(mid):\n        lo = mid\n    else:\n        hi = mid-1\nprint(lo)",
+      "processed_text": "n = int(input())\nedges = [[int(x) for x in input().split()] for i in range(n-1)]\nedges = sorted(edges)\nuse_count = [0]+[int(input()) for i in range(n)]\nlo,hi = 0,10000\ndef getpar(par,u):\n    if par[par[u]] == par[u]:\n        return par[u]\n    par[u] = getpar(par,par[u])\n    return par[u]\ndef unite(par,sz,use,u,v):\n    u = getpar(par,u)\n    v = getpar(par,v)\n    par[u] = v\n    sz[v] += sz[u]\n    use[v] += use[u]\ndef solve(fp):\n    par = [i for i in range(n+1)]\n    sz = [1 for i in range(n+1)]\n    use = [use_count[i] for i in range(n+1)]\n    for edge in edges:\n        if edge[2] < fp:\n            unite(par,sz,use,edge[0],edge[1])\n    total_use = sum(use_count)\n    for i in range(n+1):\n        p = getpar(par,i)\n        if(p == i):\n            if(total_use - use[p] < sz[p]):\n                return False\n    return True\nwhile lo < hi:\n    mid = (lo+hi+1)//2\n    if solve(mid):\n        lo = mid\n    else:\n        hi = mid-1\nprint(lo)",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 313
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 2097,
+        "dataset_index": 2097,
+        "difficulty": "competition",
+        "solution_index": 0,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 15,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "def cake(candles,debris):\n    ASCII = {'a': 97, 'b': 98, 'c': 99, 'd': 100, 'e': 101,\n             'f': 102, 'g': 103, 'h': 104, 'i': 105, 'j': 106,\n             'k': 107, 'l': 108, 'm': 109, 'n': 110, 'o': 111,\n             'p': 112, 'q': 113, 'r': 114, 's': 115, 't': 116,\n             'u': 117, 'v': 118, 'w': 119, 'x': 120, 'y': 121,\n             'z': 122}\n    number = {'a': 1, 'b': 2, 'c': 3, 'd': 4, 'e': 5,\n              'f': 6, 'g': 7, 'h': 8, 'i': 9, 'j': 10,\n              'k': 11, 'l': 12, 'm': 13, 'n': 14, 'o': 15,\n              'p': 16, 'q': 17, 'r': 18, 's': 19, 't': 20,",
+      "processed_text": "def cake(candles,debris):\n    ASCII = {'a': 97, 'b': 98, 'c': 99, 'd': 100, 'e': 101,\n             'f': 102, 'g': 103, 'h': 104, 'i': 105, 'j': 106,\n             'k': 107, 'l': 108, 'm': 109, 'n': 110, 'o': 111,\n             'p': 112, 'q': 113, 'r': 114, 's': 115, 't': 116,\n             'u': 117, 'v': 118, 'w': 119, 'x': 120, 'y': 121,\n             'z': 122}\n    number = {'a': 1, 'b': 2, 'c': 3, 'd': 4, 'e': 5,\n              'f': 6, 'g': 7, 'h': 8, 'i': 9, 'j': 10,\n              'k': 11, 'l': 12, 'm': 13, 'n': 14, 'o': 15,\n              'p': 16, 'q': 17, 'r': 18, 's': 19, 't': 20,",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 298
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 4176,
+        "dataset_index": 4176,
+        "difficulty": "introductory",
+        "solution_index": 9,
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 16,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "# cook your dish here\n# cook your dish here\nfor _ in range(int(input())):\n n,d=map(int,input().split())\n li=list(map(int,input().split()))\n ini=li[0]\n li.sort()\n tvl=1\n nidx=li.index(ini)\n for i in range(n-1):\n  if li[i+1]-li[i]>d:\n   tvl=0\n   break\n flag=0\n if tvl:    \n  if(nidx!=0 or nidx!=n-1):\n   i=nidx\n   while(i<n-1):\n    if li[i+1]-li[i-1]>d:\n     tvl=0\n     break\n    else:\n     if(i==n-2):\n     \n      break\n     else:\n      if(li[i+2]-li[i]<=d):\n       i+=2\n      else:\n       tvl=0\n       break \n   if not tvl:\n    i=nidx\n    while(i>0):\n     if li[i+1]-li[i-1]>d:\n      tvl=0\n      break\n     else:\n      if(i==1):\n       flag=1\n       break\n      else:\n       if(li[i]-li[i-2]<=d):\n        i-=2\n       else:\n        tvl=0\n        break\n    if((i==1 and flag) or i==0):\n     tvl=1\n if(tvl==0):\n  print(\"NO\")\n else:\n  print(\"YES\")",
+      "processed_text": "# cook your dish here\n# cook your dish here\nfor _ in range(int(input())):\n n,d=map(int,input().split())\n li=list(map(int,input().split()))\n ini=li[0]\n li.sort()\n tvl=1\n nidx=li.index(ini)\n for i in range(n-1):\n  if li[i+1]-li[i]>d:\n   tvl=0\n   break\n flag=0\n if tvl:    \n  if(nidx!=0 or nidx!=n-1):\n   i=nidx\n   while(i<n-1):\n    if li[i+1]-li[i-1]>d:\n     tvl=0\n     break\n    else:\n     if(i==n-2):\n     \n      break\n     else:\n      if(li[i+2]-li[i]<=d):\n       i+=2\n      else:\n       tvl=0\n       break \n   if not tvl:\n    i=nidx\n    while(i>0):\n     if li[i+1]-li[i-1]>d:\n      tvl=0\n      break\n     else:\n      if(i==1):\n       flag=1\n       break\n      else:\n       if(li[i]-li[i-2]<=d):\n        i-=2\n       else:\n        tvl=0\n        break\n    if((i==1 and flag) or i==0):\n     tvl=1\n if(tvl==0):\n  print(\"NO\")\n else:\n  print(\"YES\")",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 320
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 1002,
+        "dataset_index": 1002,
+        "difficulty": "interview",
+        "solution_index": 3,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 17,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "from collections import deque\n'''\nWe need to figure out basically for k numbers remaining what is the largest sum, assuming that the first of those is selected.\n'''\nclass Solution:\n    def constrainedSubsetSum(self, nums: List[int], k: int) -> int:\n        numLength = len(nums)\n        maxSums = defaultdict(int)\n        maxSum = nums[0]##as that is definitely a lower bound on the maxSum, as that is obviously a possible sum. Be careful when you initialize mins and maxs\n        maxQueue = deque([0])##this will be used to compute the list of values of the maxSum for the previousk indices.\n        for i in range(numLength-1,-1,-1):\n            ithMax = max(nums[i],maxQueue[0]+nums[i])##be careful of index name.\n            maxSums[i] = ithMax\n            ##print(\\\"Max Queue before popping: \\\",maxQueue)\n            if len(maxQueue) == k:##be careful of variables\n                if maxSums[i+k] == maxQueue[0]:\n                    maxQueue.popleft()##this is needed to ensure that we don't have values that have expired.\n            while maxQueue and ithMax > maxQueue[-1]:##be sure of spelling and using right variables\n                maxQueue.pop()\n            maxQueue.append(ithMax)\n            ##print(\\\"Max Queue after popping: \\\",maxQueue)\n            maxSum = max(ithMax,maxSum)\n        return maxSum",
+      "processed_text": "from collections import deque\n'''\nWe need to figure out basically for k numbers remaining what is the largest sum, assuming that the first of those is selected.\n'''\nclass Solution:\n    def constrainedSubsetSum(self, nums: List[int], k: int) -> int:\n        numLength = len(nums)\n        maxSums = defaultdict(int)\n        maxSum = nums[0]##as that is definitely a lower bound on the maxSum, as that is obviously a possible sum. Be careful when you initialize mins and maxs\n        maxQueue = deque([0])##this will be used to compute the list of values of the maxSum for the previousk indices.\n        for i in range(numLength-1,-1,-1):\n            ithMax = max(nums[i],maxQueue[0]+nums[i])##be careful of index name.\n            maxSums[i] = ithMax\n            ##print(\\\"Max Queue before popping: \\\",maxQueue)\n            if len(maxQueue) == k:##be careful of variables\n                if maxSums[i+k] == maxQueue[0]:\n                    maxQueue.popleft()##this is needed to ensure that we don't have values that have expired.\n            while maxQueue and ithMax > maxQueue[-1]:##be sure of spelling and using right variables\n                maxQueue.pop()\n            maxQueue.append(ithMax)\n            ##print(\\\"Max Queue after popping: \\\",maxQueue)\n            maxSum = max(ithMax,maxSum)\n        return maxSum",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 314
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 159,
+        "dataset_index": 159,
+        "difficulty": "interview",
+        "solution_index": 21,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 18,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "MOVES = ( (1,1),(-1,1),(1,-1),(-1,-1),(0,1),(1,0),(-1,0),(0,-1) )\n\ndef find_empty(row, X):\n    for y,spot in enumerate(row):\n        if spot == 0:\n            yield (X,y)\n\n\ndef populating_board(x,y, board):\n    board[x][y] += 1\n    pos = [(x,y)]\n\n    #HANDLING VERTICAL AND HORIZONTAL AND DIAGONALS\n    for dx,dy in MOVES:\n        c = 0\n        while True:\n            c += 1\n            xx = x+c*dx\n            yy = y+c*dy\n\n            if not (0<=xx<len(board) and 0<=yy<len(board)):\n                break\n\n            if (xx,yy) != (x,y):\n                board[xx][yy] += 1\n                pos.append((xx,yy))\n    \n    return pos\n\n\ndef queens(position, size):\n    board = [[0]*size for i in range(size)]\n    y,x = ord(position[0])-97, size - (size==10 and not int(position[1]) and 10 or int(position[1]))\n    initial_X = x\n\n    #populating board with not possible Q positions\n    populating_board(x,y,board)\n    queens = [position]\n    \n    def dfs(counter, next_X):",
+      "processed_text": "MOVES = ( (1,1),(-1,1),(1,-1),(-1,-1),(0,1),(1,0),(-1,0),(0,-1) )\n\ndef find_empty(row, X):\n    for y,spot in enumerate(row):\n        if spot == 0:\n            yield (X,y)\n\n\ndef populating_board(x,y, board):\n    board[x][y] += 1\n    pos = [(x,y)]\n\n    #HANDLING VERTICAL AND HORIZONTAL AND DIAGONALS\n    for dx,dy in MOVES:\n        c = 0\n        while True:\n            c += 1\n            xx = x+c*dx\n            yy = y+c*dy\n\n            if not (0<=xx<len(board) and 0<=yy<len(board)):\n                break\n\n            if (xx,yy) != (x,y):\n                board[xx][yy] += 1\n                pos.append((xx,yy))\n    \n    return pos\n\n\ndef queens(position, size):\n    board = [[0]*size for i in range(size)]\n    y,x = ord(position[0])-97, size - (size==10 and not int(position[1]) and 10 or int(position[1]))\n    initial_X = x\n\n    #populating board with not possible Q positions\n    populating_board(x,y,board)\n    queens = [position]\n    \n    def dfs(counter, next_X):",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 300
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 1799,
+        "dataset_index": 1799,
+        "difficulty": "interview",
+        "solution_index": 5,
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 19,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "from collections import Counter\n\n\na = int(input())\nwhile a!=0:\n\n b = int(input())\n mylist = list()\n ev, od = 0, 0\n for i in range(b):\n  c = int(input())\n\n  fla=0\n\n  for j in range(len(mylist)):\n\n\n   if c==mylist[j]:\n    print(ev,od)\n    fla=1\n    break\n  if fla==1:\n   continue\n\n  temp = list()\n  for j in range(len(mylist)):\n   if c != mylist[j]:\n\n    mylist.append(c^mylist[j])\n    r = c^mylist[j]\n    elem = mylist[j] ^ c\n    \n    if Counter(bin(elem)[2:])['1'] % 2 == 1:\n     od += 1\n    else:\n     ev += 1\n    mylist.append(r)\n  mylist = list(set(mylist))\n  mylist.append(c)\n\n\n  elem = mylist[len(mylist)-1]\n\n  if Counter(bin(elem)[2:])['1'] % 2 == 1:\n   od += 1\n  else:\n   ev += 1\n\n\n\n  print(ev,od)\n\n\n\n\n\n\n a-=1",
+      "processed_text": "from collections import Counter\n\n\na = int(input())\nwhile a!=0:\n\n b = int(input())\n mylist = list()\n ev, od = 0, 0\n for i in range(b):\n  c = int(input())\n\n  fla=0\n\n  for j in range(len(mylist)):\n\n\n   if c==mylist[j]:\n    print(ev,od)\n    fla=1\n    break\n  if fla==1:\n   continue\n\n  temp = list()\n  for j in range(len(mylist)):\n   if c != mylist[j]:\n\n    mylist.append(c^mylist[j])\n    r = c^mylist[j]\n    elem = mylist[j] ^ c\n    \n    if Counter(bin(elem)[2:])['1'] % 2 == 1:\n     od += 1\n    else:\n     ev += 1\n    mylist.append(r)\n  mylist = list(set(mylist))\n  mylist.append(c)\n\n\n  elem = mylist[len(mylist)-1]\n\n  if Counter(bin(elem)[2:])['1'] % 2 == 1:\n   od += 1\n  else:\n   ev += 1\n\n\n\n  print(ev,od)\n\n\n\n\n\n\n a-=1",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 252
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 1271,
+        "dataset_index": 1271,
+        "difficulty": "interview",
+        "solution_index": 10,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 20,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "#JMD\n#Nagendra Jha-4096\n\n \nimport sys\nimport math\n\n#import fractions\n#import numpy\n \n###File Operations###\nfileoperation=0\nif(fileoperation):\n    orig_stdout = sys.stdout\n    orig_stdin = sys.stdin\n    inputfile = open('W:/Competitive Programming/input.txt', 'r')\n    outputfile = open('W:/Competitive Programming/output.txt', 'w')\n    sys.stdin = inputfile\n    sys.stdout = outputfile\n\n###Defines...###\nmod=1000000007\n \n###FUF's...###\ndef nospace(l):\n    ans=''.join(str(i) for i in l)\n    return ans\n \n \n \n##### Main ####\nt=int(input())\nfor tt in range(t):\n    n=int(input())\n    ans=0\n    while(n>=10):\n        v=(n//10)\n        d=(v*10)\n        n-=d\n        ans+=d\n        n+=v\n    print(ans+n)\n    #n,k,s= map(int, sys.stdin.readline().split(' '))\n    #a=list(map(int,sys.stdin.readline().split(' ')))\n    \n    \n#####File Operations#####\nif(fileoperation):\n    sys.stdout = orig_stdout\n    sys.stdin = orig_stdin\n    inputfile.close()\n    outputfile.close()",
+      "processed_text": "#JMD\n#Nagendra Jha-4096\n\n \nimport sys\nimport math\n\n#import fractions\n#import numpy\n \n###File Operations###\nfileoperation=0\nif(fileoperation):\n    orig_stdout = sys.stdout\n    orig_stdin = sys.stdin\n    inputfile = open('W:/Competitive Programming/input.txt', 'r')\n    outputfile = open('W:/Competitive Programming/output.txt', 'w')\n    sys.stdin = inputfile\n    sys.stdout = outputfile\n\n###Defines...###\nmod=1000000007\n \n###FUF's...###\ndef nospace(l):\n    ans=''.join(str(i) for i in l)\n    return ans\n \n \n \n##### Main ####\nt=int(input())\nfor tt in range(t):\n    n=int(input())\n    ans=0\n    while(n>=10):\n        v=(n//10)\n        d=(v*10)\n        n-=d\n        ans+=d\n        n+=v\n    print(ans+n)\n    #n,k,s= map(int, sys.stdin.readline().split(' '))\n    #a=list(map(int,sys.stdin.readline().split(' ')))\n    \n    \n#####File Operations#####\nif(fileoperation):\n    sys.stdout = orig_stdout\n    sys.stdin = orig_stdin\n    inputfile.close()\n    outputfile.close()",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 272
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 2387,
+        "dataset_index": 2387,
+        "difficulty": "introductory",
+        "solution_index": 5,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 21,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "number_words = {'': 0, 'zero': 0, 'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6,\n        'seven': 7, 'eight': 8, 'nine': 9, 'ten': 10, 'eleven': 11, 'twelve': 12, 'thirteen': 13,\n        'fourteen': 14, 'fifteen': 15, 'sixteen': 16, 'seventeen': 17, 'eighteen': 18,\n        'nineteen': 19, 'twenty': 20,  'thirty': 30, 'forty': 40, 'fifty': 50, 'sixty': 60,\n        'seventy': 70, 'eighty': 80, 'ninety': 90, 'one million': 1000000}\n\ndef parse_int(string):\n    string_words = string.split()\n    if 'thousand' in string_words:\n        parts = string.partition('thousand')\n        return parse_int(parts[0].strip()) * 1000 + parse_int(parts[2].strip())\n    elif 'hundred' in string_words:\n        parts = string.partition('hundred')\n        return parse_int(parts[0].strip()) * 100 + parse_int(parts[2].strip())\n    elif '-' in string:\n        parts = string.replace('and ', '').split('-')\n        return number_words[parts[0]] + number_words[parts[1]]\n    else:\n        return number_words[string.replace('and ', '')]",
+      "processed_text": "number_words = {'': 0, 'zero': 0, 'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6,\n        'seven': 7, 'eight': 8, 'nine': 9, 'ten': 10, 'eleven': 11, 'twelve': 12, 'thirteen': 13,\n        'fourteen': 14, 'fifteen': 15, 'sixteen': 16, 'seventeen': 17, 'eighteen': 18,\n        'nineteen': 19, 'twenty': 20,  'thirty': 30, 'forty': 40, 'fifty': 50, 'sixty': 60,\n        'seventy': 70, 'eighty': 80, 'ninety': 90, 'one million': 1000000}\n\ndef parse_int(string):\n    string_words = string.split()\n    if 'thousand' in string_words:\n        parts = string.partition('thousand')\n        return parse_int(parts[0].strip()) * 1000 + parse_int(parts[2].strip())\n    elif 'hundred' in string_words:\n        parts = string.partition('hundred')\n        return parse_int(parts[0].strip()) * 100 + parse_int(parts[2].strip())\n    elif '-' in string:\n        parts = string.replace('and ', '').split('-')\n        return number_words[parts[0]] + number_words[parts[1]]\n    else:\n        return number_words[string.replace('and ', '')]",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 354
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 1616,
+        "dataset_index": 1616,
+        "difficulty": "interview",
+        "solution_index": 6,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 22,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "# cook your dish here\nimport sys\nimport statistics \nfrom statistics import mode\nreadline = sys.stdin.readline\ntry:\n  \n INF = 10**18+3\n N, M, K = map(int, readline().split())\n Points = [tuple(map(int, readline().split())) for _ in range(K)]\n ABC = [(p[1], p[3], abs(p[0] - p[2])) for p in Points]\n ans = INF\n l=[]\n if K <= 10:\n  ans = INF\n  for m in range(1, M+1):\n   res = 0\n   for a, b, c in ABC:\n    res += min(2*abs(a-m) + 2*abs(b-m) + c, 2*abs(a-b) + 2*c)\n   ans = min(ans, res)\n  print(ans)\n else:\n  def horiz():\n   ans=0\n \n   for a,c,x in ABC:\n     max1=0\n     lv=1\n     dist=[0]*M\n     yo=min(a,c)\n     y1=max(a,c)\n     if (yo-x//4)>1:\n      lv=yo-x//4\n     up=M\n     if (x//4+y1)<up:\n      up=x//4+y1\n     for j in range(lv,up+1):\n      if j < yo:",
+      "processed_text": "# cook your dish here\nimport sys\nimport statistics \nfrom statistics import mode\nreadline = sys.stdin.readline\ntry:\n  \n INF = 10**18+3\n N, M, K = map(int, readline().split())\n Points = [tuple(map(int, readline().split())) for _ in range(K)]\n ABC = [(p[1], p[3], abs(p[0] - p[2])) for p in Points]\n ans = INF\n l=[]\n if K <= 10:\n  ans = INF\n  for m in range(1, M+1):\n   res = 0\n   for a, b, c in ABC:\n    res += min(2*abs(a-m) + 2*abs(b-m) + c, 2*abs(a-b) + 2*c)\n   ans = min(ans, res)\n  print(ans)\n else:\n  def horiz():\n   ans=0\n \n   for a,c,x in ABC:\n     max1=0\n     lv=1\n     dist=[0]*M\n     yo=min(a,c)\n     y1=max(a,c)\n     if (yo-x//4)>1:\n      lv=yo-x//4\n     up=M\n     if (x//4+y1)<up:\n      up=x//4+y1\n     for j in range(lv,up+1):\n      if j < yo:",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 293
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 913,
+        "dataset_index": 913,
+        "difficulty": "interview",
+        "solution_index": 6,
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 23,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "'''\nn=int(input())\na=list(map(int,input().split()))#a^b^b=a，b^b=0\ndef lastcount(r):\n    nonlocal a\n    right=a[r]\n    left=a[r-1]\n    i=r\n    j=r-1\n    k=0\n    while j>=0:\n        k+=left==right\n        j-=2\n        i-=1\n        left=left^a[i]^a[j]^a[j+1]\n        right=right^a[i]\n    return k\ndp=0\nfor i in range(n-1,0,-1):\n    dp+=lastcount(i)\nprint(dp)\n'''\nn=int(input())\na=list(map(int,input().split()))\no={}\ne={}\nt=a[0]\ne[t]=1\no[0]=1\nans,i=0,1\nodd=True\nwhile i<n:\n    t^=a[i]\n    if odd:\n        ans+=o.get(t,0)\n        o[t]=o.get(t,0)+1\n    else:\n        ans+=e.get(t,0)\n        e[t]=e.get(t,0)+1\n    i+=1\n    odd=1-odd\nprint(ans)",
+      "processed_text": "'''\nn=int(input())\na=list(map(int,input().split()))#a^b^b=a，b^b=0\ndef lastcount(r):\n    nonlocal a\n    right=a[r]\n    left=a[r-1]\n    i=r\n    j=r-1\n    k=0\n    while j>=0:\n        k+=left==right\n        j-=2\n        i-=1\n        left=left^a[i]^a[j]^a[j+1]\n        right=right^a[i]\n    return k\ndp=0\nfor i in range(n-1,0,-1):\n    dp+=lastcount(i)\nprint(dp)\n'''\nn=int(input())\na=list(map(int,input().split()))\no={}\ne={}\nt=a[0]\ne[t]=1\no[0]=1\nans,i=0,1\nodd=True\nwhile i<n:\n    t^=a[i]\n    if odd:\n        ans+=o.get(t,0)\n        o[t]=o.get(t,0)+1\n    else:\n        ans+=e.get(t,0)\n        e[t]=e.get(t,0)+1\n    i+=1\n    odd=1-odd\nprint(ans)",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 259
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 2255,
+        "dataset_index": 2255,
+        "difficulty": "competition",
+        "solution_index": 3,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 24,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "#code\nt = int(input())\nc = 1\nwhile t>0:\n inp = [int(i) for i in input().split(' ')]\n m = inp[0]\n n = inp[1]\n inp = [int(i) for i in input().split(' ')]\n rx = inp[0]\n ry = inp[1]\n path_len = int(input())\n path = input()\n \n # print(path)\n posx = 0\n posy = 0\n for p in path:\n  if p == 'L':\n   posx -= 1\n  elif p == 'R':\n   posx += 1\n  elif p == 'U':\n   posy += 1\n  elif p == 'D':\n   posy -= 1\n \n if posx > m or posx < 0 or posy > n or posy < 0:\n  print('Case ' + str(c) + ': ' + 'DANGER')\n elif posx != rx or posy != ry:\n  print('Case ' + str(c) + ': ' + 'SOMEWHERE')\n elif posx == rx and posy == ry:\n  print('Case ' + str(c) + ': ' + 'REACHED')\n t -= 1\n c += 1",
+      "processed_text": "#code\nt = int(input())\nc = 1\nwhile t>0:\n inp = [int(i) for i in input().split(' ')]\n m = inp[0]\n n = inp[1]\n inp = [int(i) for i in input().split(' ')]\n rx = inp[0]\n ry = inp[1]\n path_len = int(input())\n path = input()\n \n # print(path)\n posx = 0\n posy = 0\n for p in path:\n  if p == 'L':\n   posx -= 1\n  elif p == 'R':\n   posx += 1\n  elif p == 'U':\n   posy += 1\n  elif p == 'D':\n   posy -= 1\n \n if posx > m or posx < 0 or posy > n or posy < 0:\n  print('Case ' + str(c) + ': ' + 'DANGER')\n elif posx != rx or posy != ry:\n  print('Case ' + str(c) + ': ' + 'SOMEWHERE')\n elif posx == rx and posy == ry:\n  print('Case ' + str(c) + ': ' + 'REACHED')\n t -= 1\n c += 1",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 266
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 1214,
+        "dataset_index": 1214,
+        "difficulty": "interview",
+        "solution_index": 7,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 25,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "import sys\n\ndef input(): return sys.stdin.readline().strip()\ndef list2d(a, b, c): return [[c for j in range(b)] for i in range(a)]\ndef list3d(a, b, c, d): return [[[d for k in range(c)] for j in range(b)] for i in range(a)]\ndef list4d(a, b, c, d, e): return [[[[e for l in range(d)] for k in range(c)] for j in range(b)] for i in range(a)]\ndef ceil(x, y=1): return int(-(-x // y))\ndef INT(): return int(input())\ndef MAP(): return list(map(int, input().split()))\ndef LIST(N=None): return list(MAP()) if N is None else [INT() for i in range(N)]\ndef Yes(): print('Yes')\ndef No(): print('No')\ndef YES(): print('YES')\ndef NO(): print('NO')\nINF = 10**19\nMOD = 10**9 + 7\nEPS = 10**-10\n\ndef RLE(data):\n    from itertools import groupby\n\n    return [(x, len(list(grp))) for x, grp in groupby(data)]\n\n\ndef check(S, T):\n    A = [0] * N\n    for i in range(N):\n        if S[i] != T[i]:\n            A[i] = 1\n    \n    rle = RLE(A)\n    cnt = 0\n    for x, _ in rle:\n        if x:\n            cnt += 1\n    return cnt\n\nfor _ in range(INT()):\n    N = INT()\n    S = input()\n\n    T1 = '01' * (N//2)\n    T2 = '10' * (N//2)\n\n    ans = min(check(S, T1), check(S, T2))\n    print(ans)",
+      "processed_text": "import sys\n\ndef input(): return sys.stdin.readline().strip()\ndef list2d(a, b, c): return [[c for j in range(b)] for i in range(a)]\ndef list3d(a, b, c, d): return [[[d for k in range(c)] for j in range(b)] for i in range(a)]\ndef list4d(a, b, c, d, e): return [[[[e for l in range(d)] for k in range(c)] for j in range(b)] for i in range(a)]\ndef ceil(x, y=1): return int(-(-x // y))\ndef INT(): return int(input())\ndef MAP(): return list(map(int, input().split()))\ndef LIST(N=None): return list(MAP()) if N is None else [INT() for i in range(N)]\ndef Yes(): print('Yes')\ndef No(): print('No')\ndef YES(): print('YES')\ndef NO(): print('NO')\nINF = 10**19\nMOD = 10**9 + 7\nEPS = 10**-10\n\ndef RLE(data):\n    from itertools import groupby\n\n    return [(x, len(list(grp))) for x, grp in groupby(data)]\n\n\ndef check(S, T):\n    A = [0] * N\n    for i in range(N):\n        if S[i] != T[i]:\n            A[i] = 1\n    \n    rle = RLE(A)\n    cnt = 0\n    for x, _ in rle:\n        if x:\n            cnt += 1\n    return cnt\n\nfor _ in range(INT()):\n    N = INT()\n    S = input()\n\n    T1 = '01' * (N//2)\n    T2 = '10' * (N//2)\n\n    ans = min(check(S, T1), check(S, T2))\n    print(ans)",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 395
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 30,
+        "dataset_index": 30,
+        "difficulty": "interview",
+        "solution_index": 14,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 26,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "class Solution:\n    def numOfSubarrays(self, arr: List[int]) -> int:\n        \n        N = len(arr)\n        if(N==0):\n            return 0\n        elif(N==1):\n            return abs(arr[0])%2\n        s = 0\n        tot = 0\n        ct_odd = 0\n        ct_even = 0\n        for i in range(N):\n            s += arr[i]\n            if(s%2==1):\n                tot += 1+ct_even\n                ct_odd += 1\n            else:\n                tot += ct_odd\n                ct_even += 1\n        return tot%(10**9+7)\n        \n        '''l1 = 0\n        l2 = 0\n        if(arr[0]%2):\n            l1 += 1\n        else:\n            l2 += 1\n        tot = 0\n        tot += l1\n        \n        for i in range(1,N):\n            l3 = 0\n            l4 = 0\n            if(arr[i]%2):\n                l3 = 1+l2\n                l4 = l1\n            else:\n                l3 = l1\n                l4 = 1+l2\n            l2 = l4\n            l1 = l3\n            tot += l1\n        return tot%(10**9+7)'''",
+      "processed_text": "class Solution:\n    def numOfSubarrays(self, arr: List[int]) -> int:\n        \n        N = len(arr)\n        if(N==0):\n            return 0\n        elif(N==1):\n            return abs(arr[0])%2\n        s = 0\n        tot = 0\n        ct_odd = 0\n        ct_even = 0\n        for i in range(N):\n            s += arr[i]\n            if(s%2==1):\n                tot += 1+ct_even\n                ct_odd += 1\n            else:\n                tot += ct_odd\n                ct_even += 1\n        return tot%(10**9+7)\n        \n        '''l1 = 0\n        l2 = 0\n        if(arr[0]%2):\n            l1 += 1\n        else:\n            l2 += 1\n        tot = 0\n        tot += l1\n        \n        for i in range(1,N):\n            l3 = 0\n            l4 = 0\n            if(arr[i]%2):\n                l3 = 1+l2\n                l4 = l1\n            else:\n                l3 = l1\n                l4 = 1+l2\n            l2 = l4\n            l1 = l3\n            tot += l1\n        return tot%(10**9+7)'''",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 290
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 291,
+        "dataset_index": 291,
+        "difficulty": "interview",
+        "solution_index": 100,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 27,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "from bisect import bisect_right\n\ndef next_higher(start_value, k):\n    d = {3: [162, 378, 756, 1161, 1206, 1611, 1989, 34992, 35208, 35388, 37332, 37548, 37728, 40104, 72972, 73152, 75312, 75492, 75708, 77652, 77832, 77868, 78048, 80208, 80388, 113256, 115596, 115812, 117972, 118152, 118368, 120312, 120492, 120708, 155916],\n         4: [198, 260, 276, 520, 536, 552, 796, 812, 1072, 1108, 1368, 1384, 1644, 1680, 1940, 1956, 2216, 2232, 2492, 10728, 10872, 79536, 109008, 110592, 140064, 193488],",
+      "processed_text": "from bisect import bisect_right\n\ndef next_higher(start_value, k):\n    d = {3: [162, 378, 756, 1161, 1206, 1611, 1989, 34992, 35208, 35388, 37332, 37548, 37728, 40104, 72972, 73152, 75312, 75492, 75708, 77652, 77832, 77868, 78048, 80208, 80388, 113256, 115596, 115812, 117972, 118152, 118368, 120312, 120492, 120708, 155916],\n         4: [198, 260, 276, 520, 536, 552, 796, 812, 1072, 1108, 1368, 1384, 1644, 1680, 1940, 1956, 2216, 2232, 2492, 10728, 10872, 79536, 109008, 110592, 140064, 193488],",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 260
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 3438,
+        "dataset_index": 3438,
+        "difficulty": "introductory",
+        "solution_index": 4,
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 28,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "from math import gcd\nfor _ in range(int(input())):\n    n,a,k,min_k,e = int(input()),[int(i) for i in input().split()],0,0,-1   \n    for j in range(n):\n     if(a[j] != -1):break            \n    for i in range(j,n):\n     if min_k==0:min_k,e = a[i],a[i]+1 \n     else:\n      if min_k < a[i]:min_k = a[i]                \n      if(a[i] == -1):pass\n      else:\n       if(a[i] == e):pass\n       else:\n        if( k == 0):k = e-a[i]\n        else:\n         new_k = e-a[i]\n         if(new_k < 0):k = -1\n         else:k = gcd(k,new_k)\n        if(k<min_k or k<0): k = -1; break\n      if k != 0 and a[i]!=-1: e = a[i]%k+1\n      else:e += 1             \n    if(k == -1):print(\"impossible\")\n    elif k == 0 :print(\"inf\")\n    else:print(k)",
+      "processed_text": "from math import gcd\nfor _ in range(int(input())):\n    n,a,k,min_k,e = int(input()),[int(i) for i in input().split()],0,0,-1   \n    for j in range(n):\n     if(a[j] != -1):break            \n    for i in range(j,n):\n     if min_k==0:min_k,e = a[i],a[i]+1 \n     else:\n      if min_k < a[i]:min_k = a[i]                \n      if(a[i] == -1):pass\n      else:\n       if(a[i] == e):pass\n       else:\n        if( k == 0):k = e-a[i]\n        else:\n         new_k = e-a[i]\n         if(new_k < 0):k = -1\n         else:k = gcd(k,new_k)\n        if(k<min_k or k<0): k = -1; break\n      if k != 0 and a[i]!=-1: e = a[i]%k+1\n      else:e += 1             \n    if(k == -1):print(\"impossible\")\n    elif k == 0 :print(\"inf\")\n    else:print(k)",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 253
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 1478,
+        "dataset_index": 1478,
+        "difficulty": "interview",
+        "solution_index": 2,
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 29,
+      "domain": "code_python",
+      "model_type": "human",
+      "model_id": "codeparrot/apps",
+      "raw_text": "class Solution:\n     def maxProduct(self, nums):\n         \"\"\"\n         :type nums: List[int]\n         :rtype: int\n         \"\"\"\n         def prod(nums):\n             #function to calculate product\n             prod = 1\n             for i in nums:\n                 prod*=i\n             return prod\n         def listsplit(ls1,index):\n             result = []\n             st = -1\n             for i in index:\n                 if i == 0:\n                     st = i\n                 else:\n                     result.append(ls1[st+1:i])\n                     st = i\n             if st<len(ls1)-1:\n                 result.append(ls1[st+1:])\n             return result\n         \n         #main starts here\n         if not nums:\n             return 0\n         if len(nums) == 1:\n             return nums[0]\n         #find zeros: if zeros are included the result would be zeros only\n         result=[]\n         if 0 in nums:\n             zeros = [i for i in range(len(nums)) if nums[i] ==0]\n             sublist = listsplit(nums,zeros)\n             result.append(0)\n         else:\n             sublist = [nums]\n         #find negative numbers. consider even or odd\n         sublist = [i for i in sublist if i]\n         \n         for i in sublist:\n             if prod(i) <0:\n                 #there is negative number in the list",
+      "processed_text": "class Solution:\n     def maxProduct(self, nums):\n         \"\"\"\n         :type nums: List[int]\n         :rtype: int\n         \"\"\"\n         def prod(nums):\n             #function to calculate product\n             prod = 1\n             for i in nums:\n                 prod*=i\n             return prod\n         def listsplit(ls1,index):\n             result = []\n             st = -1\n             for i in index:\n                 if i == 0:\n                     st = i\n                 else:\n                     result.append(ls1[st+1:i])\n                     st = i\n             if st<len(ls1)-1:\n                 result.append(ls1[st+1:])\n             return result\n         \n         #main starts here\n         if not nums:\n             return 0\n         if len(nums) == 1:\n             return nums[0]\n         #find zeros: if zeros are included the result would be zeros only\n         result=[]\n         if 0 in nums:\n             zeros = [i for i in range(len(nums)) if nums[i] ==0]\n             sublist = listsplit(nums,zeros)\n             result.append(0)\n         else:\n             sublist = [nums]\n         #find negative numbers. consider even or odd\n         sublist = [i for i in sublist if i]\n         \n         for i in sublist:\n             if prod(i) <0:\n                 #there is negative number in the list",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 288
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "codeparrot/apps",
+        "problem_id": 171,
+        "dataset_index": 171,
+        "difficulty": "interview",
+        "solution_index": 0,
+        "was_truncated": true
+      }
+    }
+  ]
+}

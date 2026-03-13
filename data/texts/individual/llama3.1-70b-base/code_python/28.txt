@@ -1,0 +1,9 @@
+results = []
+    
+    for i in range(len(game)):
+        if guess[i] == game[i]:
+            results.append(0)
+        else:
+            results.append(abs(guess[i] - game[i]))
+            
+    return results

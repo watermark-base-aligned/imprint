@@ -1,0 +1,730 @@
+{
+  "domain": "scientific_abstracts",
+  "model_type": "human",
+  "model_id": "allenai/peS2o",
+  "generation_params": null,
+  "num_generations": 30,
+  "num_degenerate": 0,
+  "generations": [
+    {
+      "id": 0,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Assessment of removal efficiency of pharmaceutical products from wastewater in sewage treatment plants: A case of the sewerage systems Ghana limited, Accra\n\nPharmaceuticals put the environment at high risk when found in products of wastewater treatment plants, hence need to be removed efficiently. This study quantified selected pharmaceutically active compounds (PhACs) (diclofenac, aspirin, paracetamol, and ibuprofen) in wastewater and evaluated its removal efficiency from wastewater treatment plant (WWTP). Samples were taken from the WWTP of the Sewerage Systems Ghana Limited (SSGL) for 18 consecutive days. Both effluents and influents were tested in the laboratory to determine the concentrations of the various pharmaceutical products. The results reveal diclofenac as the PhAC with the highest concentration in the influent with an average of 121.31 μg/ml. Paracetamol recorded an average of 65.54 μg/ml, then ibuprofen with an average of 19.54 μg/ml. Aspirin was the PhAC with the lowest concentration in the influent with an average of 0.27 μg/ml. Further assessment was also done on the trickling filter (biological filter) which is part of the process plant at the secondary stage to assess how the trickling filter aids in the removal of these selected pharmaceuticals. The average removal efficiency found were; diclofenac 74%, aspirin 93%, paracetamol 98%, and ibuprofen 99%. The technologies suggested for improvement, particularly for diclofenac, based on comprehensive literature were phototransformation and sorption of diclofenac onto sludge which occurs via absorption and adsorption, that can be adopted by the management of the WWTP at SSGL to help increase the removal efficiency of the selected PhACs.",
+      "processed_text": "Assessment of removal efficiency of pharmaceutical products from wastewater in sewage treatment plants: A case of the sewerage systems Ghana limited, Accra\n\nPharmaceuticals put the environment at high risk when found in products of wastewater treatment plants, hence need to be removed efficiently. This study quantified selected pharmaceutically active compounds (PhACs) (diclofenac, aspirin, paracetamol, and ibuprofen) in wastewater and evaluated its removal efficiency from wastewater treatment plant (WWTP). Samples were taken from the WWTP of the Sewerage Systems Ghana Limited (SSGL) for 18 consecutive days. Both effluents and influents were tested in the laboratory to determine the concentrations of the various pharmaceutical products. The results reveal diclofenac as the PhAC with the highest concentration in the influent with an average of 121.31 μg/ml. Paracetamol recorded an average of 65.54 μg/ml, then ibuprofen with an average of 19.54 μg/ml. Aspirin was the PhAC with the lowest concentration in the influent with an average of 0.27 μg/ml. Further assessment was also done on the trickling filter (biological filter) which is part of the process plant at the secondary stage to assess how the trickling filter aids in the removal of these selected pharmaceuticals. The average removal efficiency found were; diclofenac 74%, aspirin 93%, paracetamol 98%, and ibuprofen 99%. The technologies suggested for improvement, particularly for diclofenac, based on comprehensive literature were phototransformation and sorption of diclofenac onto sludge which occurs via absorption and adsorption, that can be adopted by the management of the WWTP at SSGL to help increase the removal efficiency of the selected PhACs.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 384
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "244084805",
+        "source": "s2orc/train",
+        "created": "2021-11-01T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 1,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Injection Pharyngoplasty With a Hyaluronic Acid and Dextranomer Copolymer to Treat Velopharyngeal Insufficiency in Adults\n\nObjective To describe the treatment of adult velopharyngeal insufficiency (VPI) with injection of a hyaluronic acid and dextranomer copolymer (Dx/HA). Patients and Methods This was a retrospective case series of 25 consecutively treated adults with VPI who underwent Dx/HA injection pharyngoplasty in a multidisciplinary clinic from January 1, 2011, to December 31, 2014. Data recorded included etiology of VPI, perceptual analysis of resonance, nasalance scores, and estimation of velopharyngeal gap characteristics on video nasendoscopy before and after the intervention. Statistical comparisons were made using a 2-tailed Wilcoxon signed rank test and the Kruskal-Wallis test. Results Patients had VPI due to a neurologic etiology, due to a benign anatomic etiology, or acquired after treatment for a head and neck malignancy. Injections were performed with local anesthesia, monitored anesthesia care, or general anesthesia. There were statistically significant improvements in speech resonance, nasalance, and velopharyngeal gap size after treatment. Patients with neurologic or benign anatomic etiologies of their VPI had more significant improvement than those with VPI after treatment of malignancy. Nineteen of the 25 patients required only 1 injection to achieve their final result. Conclusion Injection pharyngoplasty with a readily available Dx/HA is an effective treatment for VPI that allows for titration to complete velopharyngeal closure under local anesthesia or light sedation. It is most effective in patients with nonmalignant etiologies of VPI and in those with good lateral wall motion.",
+      "processed_text": "Injection Pharyngoplasty With a Hyaluronic Acid and Dextranomer Copolymer to Treat Velopharyngeal Insufficiency in Adults\n\nObjective To describe the treatment of adult velopharyngeal insufficiency (VPI) with injection of a hyaluronic acid and dextranomer copolymer (Dx/HA). Patients and Methods This was a retrospective case series of 25 consecutively treated adults with VPI who underwent Dx/HA injection pharyngoplasty in a multidisciplinary clinic from January 1, 2011, to December 31, 2014. Data recorded included etiology of VPI, perceptual analysis of resonance, nasalance scores, and estimation of velopharyngeal gap characteristics on video nasendoscopy before and after the intervention. Statistical comparisons were made using a 2-tailed Wilcoxon signed rank test and the Kruskal-Wallis test. Results Patients had VPI due to a neurologic etiology, due to a benign anatomic etiology, or acquired after treatment for a head and neck malignancy. Injections were performed with local anesthesia, monitored anesthesia care, or general anesthesia. There were statistically significant improvements in speech resonance, nasalance, and velopharyngeal gap size after treatment. Patients with neurologic or benign anatomic etiologies of their VPI had more significant improvement than those with VPI after treatment of malignancy. Nineteen of the 25 patients required only 1 injection to achieve their final result. Conclusion Injection pharyngoplasty with a readily available Dx/HA is an effective treatment for VPI that allows for titration to complete velopharyngeal closure under local anesthesia or light sedation. It is most effective in patients with nonmalignant etiologies of VPI and in those with good lateral wall motion.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 387
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "52279565",
+        "source": "s2orc/train",
+        "created": "2017-08-02T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 2,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Chronology of Onset of Mental Disorders and Physical Diseases in Mental-Physical Comorbidity - A National Representative Survey of Adolescents\n\nBackground The objective was to estimate temporal associations between mental disorders and physical diseases in adolescents with mental-physical comorbidities. Methods This article bases upon weighted data (N = 6483) from the National Comorbidity Survey Adolescent Supplement (participant age: 13–18 years), a nationally representative United States cohort. Onset of Diagnostic and Statistical Manual of Mental Disorders, Fourth Edition lifetime mental disorders was assessed with the fully structured World Health Organization Composite International Diagnostic Interview, complemented by parent report. Onset of lifetime medical conditions and doctor-diagnosed diseases was assessed by self-report. Results The most substantial temporal associations with onset of mental disorders preceding onset of physical diseases included those between affective disorders and arthritis (hazard ratio (HR) = 3.36, 95%-confidence interval (CI) = 1.95 to 5.77) and diseases of the digestive system (HR = 3.39, CI = 2.30 to 5.00), between anxiety disorders and skin diseases (HR = 1.53, CI = 1.21 to 1.94), and between substance use disorders and seasonal allergies (HR = 0.33, CI = 0.17 to 0.63). The most substantial temporal associations with physical diseases preceding mental disorders included those between heart diseases and anxiety disorders (HR = 1.89, CI = 1.41 to 2.52), epilepsy and eating disorders (HR = 6.27, CI = 1.58 to 24.96), and heart diseases and any mental disorder (HR = 1.39, CI = 1.11 to 1.74). Conclusions Findings suggest that mental disorders are antecedent risk factors of certain physical diseases in early life, but also vice versa.",
+      "processed_text": "Chronology of Onset of Mental Disorders and Physical Diseases in Mental-Physical Comorbidity - A National Representative Survey of Adolescents\n\nBackground The objective was to estimate temporal associations between mental disorders and physical diseases in adolescents with mental-physical comorbidities. Methods This article bases upon weighted data (N = 6483) from the National Comorbidity Survey Adolescent Supplement (participant age: 13–18 years), a nationally representative United States cohort. Onset of Diagnostic and Statistical Manual of Mental Disorders, Fourth Edition lifetime mental disorders was assessed with the fully structured World Health Organization Composite International Diagnostic Interview, complemented by parent report. Onset of lifetime medical conditions and doctor-diagnosed diseases was assessed by self-report. Results The most substantial temporal associations with onset of mental disorders preceding onset of physical diseases included those between affective disorders and arthritis (hazard ratio (HR) = 3.36, 95%-confidence interval (CI) = 1.95 to 5.77) and diseases of the digestive system (HR = 3.39, CI = 2.30 to 5.00), between anxiety disorders and skin diseases (HR = 1.53, CI = 1.21 to 1.94), and between substance use disorders and seasonal allergies (HR = 0.33, CI = 0.17 to 0.63). The most substantial temporal associations with physical diseases preceding mental disorders included those between heart diseases and anxiety disorders (HR = 1.89, CI = 1.41 to 2.52), epilepsy and eating disorders (HR = 6.27, CI = 1.58 to 24.96), and heart diseases and any mental disorder (HR = 1.39, CI = 1.11 to 1.74). Conclusions Findings suggest that mental disorders are antecedent risk factors of certain physical diseases in early life, but also vice versa.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 399
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "10888355",
+        "source": "s2orc/train",
+        "created": "2016-10-21T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 3,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Antibiotics Act with vB_AbaP_AGC01 Phage against Acinetobacter baumannii in Human Heat-Inactivated Plasma Blood and Galleria mellonella Models\n\nIncreasing multidrug resistance has led to renewed interest in phage-based therapy. A combination of the bacteriophages and antibiotics presents a promising approach enhancing the phage therapy effectiveness. First, phage candidates for therapy should be deeply characterized. Here we characterize the bacteriophage vB_AbaP_AGC01 that poses antibacterial activity against clinical Acinetobacter baumannii strains. Moreover, besides genomic and phenotypic analysis our study aims to analyze phage–antibiotic combination effectiveness with the use of ex vivo and in vivo models. The phage AGC01 efficiently adsorbs to A. baumannii cells and possesses a bacteriolytic lifecycle resulting in high production of progeny phages (317 ± 20 PFU × cell−1). The broad host range (50.27%, 93 out of 185 strains) against A. baumannii isolates and the inability of AGC01 to infect other bacterial species show its high specificity. Genomic analysis revealed a high similarity of the AGC01 genome sequence with that of the Friunavirus genus from a subfamily of Autographivirinae. The AGC01 is able to significantly reduce the A. baumannii cell count in a human heat-inactivated plasma blood model (HIP-B), both alone and in combination with antibiotics (gentamicin (GEN), ciprofloxacin (CIP), and meropenem (MER)). The synergistic action was observed when a combination of phage treatment with CIP or MER was used. The antimicrobial activity of AGC01 and phage-antibiotic combinations was confirmed using an in vivo larva model. This study shows the greatest increase in survival of G.",
+      "processed_text": "Antibiotics Act with vB_AbaP_AGC01 Phage against Acinetobacter baumannii in Human Heat-Inactivated Plasma Blood and Galleria mellonella Models\n\nIncreasing multidrug resistance has led to renewed interest in phage-based therapy. A combination of the bacteriophages and antibiotics presents a promising approach enhancing the phage therapy effectiveness. First, phage candidates for therapy should be deeply characterized. Here we characterize the bacteriophage vB_AbaP_AGC01 that poses antibacterial activity against clinical Acinetobacter baumannii strains. Moreover, besides genomic and phenotypic analysis our study aims to analyze phage–antibiotic combination effectiveness with the use of ex vivo and in vivo models. The phage AGC01 efficiently adsorbs to A. baumannii cells and possesses a bacteriolytic lifecycle resulting in high production of progeny phages (317 ± 20 PFU × cell−1). The broad host range (50.27%, 93 out of 185 strains) against A. baumannii isolates and the inability of AGC01 to infect other bacterial species show its high specificity. Genomic analysis revealed a high similarity of the AGC01 genome sequence with that of the Friunavirus genus from a subfamily of Autographivirinae. The AGC01 is able to significantly reduce the A. baumannii cell count in a human heat-inactivated plasma blood model (HIP-B), both alone and in combination with antibiotics (gentamicin (GEN), ciprofloxacin (CIP), and meropenem (MER)). The synergistic action was observed when a combination of phage treatment with CIP or MER was used. The antimicrobial activity of AGC01 and phage-antibiotic combinations was confirmed using an in vivo larva model. This study shows the greatest increase in survival of G.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 391
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "220045485",
+        "source": "s2orc/train",
+        "created": "2020-06-01T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 4,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Eating for hunger or pleasure: a Serotonin Model\n\nZili Yan, Yanlin He, Xing Cai, Gang Shu*, and Yong Xu* 1 Children’s Nutrition Research Center, Department of Pediatrics, Baylor College of Medicine, Houston, TX 77030, USA 2 Brain Glycemic and Metabolism Control Department, Pennington Biomedical Research Center, Louisiana State University, Baton Rouge, LA 70808, USA 3 State Key Laboratory of Genetic Resources and Evolution, Kunming Institute of Zoology, Chinese Academy of Sciences, Kunming 650201, China 4 Guangdong Laboratory of Lingnan Modern Agriculture and Guangdong Province Key Laboratory of Animal Nutritional Regulation, College of Animal Science, South China Agricultural University, Guangzhou 510642, China 5 Department of Molecular and Cellular Biology, Baylor College of Medicine, Houston, TX 77030, USA * Correspondence to: Yong Xu, E-mail: yongx@bcm.edu; Gang Shu, E-mail: shugang@scau.edu.cn\n\nObesity, resulting from an imbalance between energy intake and expenditure, represents a major health crisis to our society, due to its alarmingly high prevalence and comorbidities, including diabetes, cardiovascular diseases, cancer, and COVID-19. Better understanding the neurobiological mechanisms for feeding behavior is essential for developing rational strategies to combat obesity and related comorbidities.\nAgouti-related peptide (AgRP) neurons located in the arcuate nucleus of the hypothalamus (ARH) have received perhaps the most attention as a master regulator of feeding behavior. It is well known that AgRP neurons are regulated by multiple hormones that reflect the body's energy storage or nutritional state, e.g., leptin, insulin, ghrelin, and asprosin (Yang and Xu, 2020).",
+      "processed_text": "Eating for hunger or pleasure: a Serotonin Model\n\nZili Yan, Yanlin He, Xing Cai, Gang Shu*, and Yong Xu* 1 Children’s Nutrition Research Center, Department of Pediatrics, Baylor College of Medicine, Houston, TX 77030, USA 2 Brain Glycemic and Metabolism Control Department, Pennington Biomedical Research Center, Louisiana State University, Baton Rouge, LA 70808, USA 3 State Key Laboratory of Genetic Resources and Evolution, Kunming Institute of Zoology, Chinese Academy of Sciences, Kunming 650201, China 4 Guangdong Laboratory of Lingnan Modern Agriculture and Guangdong Province Key Laboratory of Animal Nutritional Regulation, College of Animal Science, South China Agricultural University, Guangzhou 510642, China 5 Department of Molecular and Cellular Biology, Baylor College of Medicine, Houston, TX 77030, USA * Correspondence to: Yong Xu, E-mail: yongx@bcm.edu; Gang Shu, E-mail: shugang@scau.edu.cn\n\nObesity, resulting from an imbalance between energy intake and expenditure, represents a major health crisis to our society, due to its alarmingly high prevalence and comorbidities, including diabetes, cardiovascular diseases, cancer, and COVID-19. Better understanding the neurobiological mechanisms for feeding behavior is essential for developing rational strategies to combat obesity and related comorbidities.\nAgouti-related peptide (AgRP) neurons located in the arcuate nucleus of the hypothalamus (ARH) have received perhaps the most attention as a master regulator of feeding behavior. It is well known that AgRP neurons are regulated by multiple hormones that reflect the body's energy storage or nutritional state, e.g., leptin, insulin, ghrelin, and asprosin (Yang and Xu, 2020).",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 379
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "237411625",
+        "source": "s2orc/train",
+        "created": "2021-09-01T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 5,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Compositions, Random Sums and Continued Random Fractions of Poisson and Fractional Poisson Processes\n\nIn this paper we consider the relation between random sums and compositions of different processes. In particular, for independent Poisson processes $N_\\alpha(t)$, $N_\\beta(t)$, $t>0$, we show that $N_\\alpha(N_\\beta(t)) \\overset{\\text{d}}{=} \\sum_{j=1}^{N_\\beta(t)} X_j$, where the $X_j$s are Poisson random variables. We present a series of similar cases, the most general of which is the one in which the outer process is Poisson and the inner one is a nonlinear fractional birth process. We highlight generalisations of these results where the external process is infinitely divisible. A section of the paper concerns compositions of the form $N_\\alpha(\\tau_k^\\nu)$, $\\nu \\in (0,1]$, where $\\tau_k^\\nu$ is the inverse of the fractional Poisson process, and we show how these compositions can be represented as random sums. Furthermore we study compositions of the form $\\Theta(N(t))$, $t>0$, which can be represented as random products. The last section is devoted to studying continued fractions of Cauchy random variables with a Poisson number of levels. We evaluate the exact distribution and derive the scale parameter in terms of ratios of Fibonacci numbers.\n\n\nIntroduction\nPublications in the field of probability have devoted considerable attention to compositions of different processes, as e.g. Brownian motions, fractional Brownian motions and telegraph processes. Also, more general cases as stable processes, combined in different ways have been investigated and the p.d.e. connections analysed. In the present paper we focus our attention on the composition of point processes, e.g. Poisson processes, fractional Poisson processes, and others.",
+      "processed_text": "Compositions, Random Sums and Continued Random Fractions of Poisson and Fractional Poisson Processes\n\nIn this paper we consider the relation between random sums and compositions of different processes. In particular, for independent Poisson processes $N_\\alpha(t)$, $N_\\beta(t)$, $t>0$, we show that $N_\\alpha(N_\\beta(t)) \\overset{\\text{d}}{=} \\sum_{j=1}^{N_\\beta(t)} X_j$, where the $X_j$s are Poisson random variables. We present a series of similar cases, the most general of which is the one in which the outer process is Poisson and the inner one is a nonlinear fractional birth process. We highlight generalisations of these results where the external process is infinitely divisible. A section of the paper concerns compositions of the form $N_\\alpha(\\tau_k^\\nu)$, $\\nu \\in (0,1]$, where $\\tau_k^\\nu$ is the inverse of the fractional Poisson process, and we show how these compositions can be represented as random sums. Furthermore we study compositions of the form $\\Theta(N(t))$, $t>0$, which can be represented as random products. The last section is devoted to studying continued fractions of Cauchy random variables with a Poisson number of levels. We evaluate the exact distribution and derive the scale parameter in terms of ratios of Fibonacci numbers.\n\n\nIntroduction\nPublications in the field of probability have devoted considerable attention to compositions of different processes, as e.g. Brownian motions, fractional Brownian motions and telegraph processes. Also, more general cases as stable processes, combined in different ways have been investigated and the p.d.e. connections analysed. In the present paper we focus our attention on the composition of point processes, e.g. Poisson processes, fractional Poisson processes, and others.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 383
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "119125415",
+        "source": "s2orc/train",
+        "created": "2011-07-14T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 6,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Emotional responses and coping strategies of medical students during the COVID-19 pandemic\n\nObjectives: To assess the emotional responses and coping strategies of medical students during the lockdown and social distancing measures implemented during the coronavirus disease -19 (COVID-19) pandemic. Methods: This cross‑sectional study is based on data collected from undergraduate medical students at the College of Medicine, Alfaisal University Riyadh, Saudi Arabia, during the fall semester of academic year 2020-2021. All the participants completed a self-administered online questionnaire consisting of 3 parts: demographic information, emotional response scale, and 14-item, adapted brief coping orientation to problems experienced inventory to determine the use of avoidant or approach coping strategies. Coping and emotional response scores were compared using t-test. Linear regression analysis was also performed. Results: A total of 261 students from all years were included. Overall scores were higher for avoidant coping strategies. The use of avoidant coping strategies was significantly higher in females (p=0.03) and in preclinical students (p<0.001). Preclinical students had a higher mean score for anger (p=0.002). Conversely, students in the clinical phase had higher scores for anxiety (p=0.005) and sadness (p=0.027). The regression analysis of emotional responses and coping strategies suggests that avoidant coping is a predictor of anger (p=0.003) and sadness (p=0.005). Conclusion: Interventions to train medical students in the use of more productive and effective coping strategies may reduce negative emotional responses linked to the present COVID-19 pandemic and in the future.\n\nSaudi Med J 2022; Vol. 43 (1) https://smj.org.sa N ovel coronavirus disease -19  initially appeared in December 2019 in the city of Wuhan, China.",
+      "processed_text": "Emotional responses and coping strategies of medical students during the COVID-19 pandemic\n\nObjectives: To assess the emotional responses and coping strategies of medical students during the lockdown and social distancing measures implemented during the coronavirus disease -19 (COVID-19) pandemic. Methods: This cross‑sectional study is based on data collected from undergraduate medical students at the College of Medicine, Alfaisal University Riyadh, Saudi Arabia, during the fall semester of academic year 2020-2021. All the participants completed a self-administered online questionnaire consisting of 3 parts: demographic information, emotional response scale, and 14-item, adapted brief coping orientation to problems experienced inventory to determine the use of avoidant or approach coping strategies. Coping and emotional response scores were compared using t-test. Linear regression analysis was also performed. Results: A total of 261 students from all years were included. Overall scores were higher for avoidant coping strategies. The use of avoidant coping strategies was significantly higher in females (p=0.03) and in preclinical students (p<0.001). Preclinical students had a higher mean score for anger (p=0.002). Conversely, students in the clinical phase had higher scores for anxiety (p=0.005) and sadness (p=0.027). The regression analysis of emotional responses and coping strategies suggests that avoidant coping is a predictor of anger (p=0.003) and sadness (p=0.005). Conclusion: Interventions to train medical students in the use of more productive and effective coping strategies may reduce negative emotional responses linked to the present COVID-19 pandemic and in the future.\n\nSaudi Med J 2022; Vol. 43 (1) https://smj.org.sa N ovel coronavirus disease -19  initially appeared in December 2019 in the city of Wuhan, China.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 380
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "245907365",
+        "source": "s2orc/train",
+        "created": "2022-01-01T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 7,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Monitoring and Prediction of Exhaustion Threshold during Aerobic Exercise Based on Physiological System using Artificial Neural Network\n\nMovements in sports are the main criteria of the physical exercise, and it is a combination of muscle contraction and the human skeleton which reflected in musculoskeletal systems. However, the most affected movements were muscle activation due to aerobic exercise such as walking; jumping and running required a repetitive motion. Muscle contraction during aerobic exercise is related to the oxygen consumption in order to endure the repetition of movement in a period of time. Therefore, it depends on the demand and supply by the muscle and oxygen respectively. Based on the blood circulation in the systemic and pulmonary system, oxygen (O2) was exchanged with carbon dioxide (CO2) at two places; in the respiratory system by alveolus membrane tissue [1] and bundle of muscle tissue. These organs were functioned to ensure that volume of oxygen capacity in the physiological is equal to remain the balance condition. Fatigue is a maximum condition of exercise when the level of oxygen was decreased while the lactic acid produced greater. This lactic acid production will reduce the ability of muscle to contract as performing the physical exercise [2].\n\n\nIntroduction\nMovements in sports are the main criteria of the physical exercise, and it is a combination of muscle contraction and the human skeleton which reflected in musculoskeletal systems. However, the most affected movements were muscle activation due to aerobic exercise such as walking; jumping and running required a repetitive motion. Muscle contraction during aerobic exercise is related to the oxygen consumption in order to endure the repetition of movement in a period of time. Therefore, it depends on the demand and supply by the muscle and oxygen respectively. Based on the blood circulation in the systemic and pulmonary system, oxygen (O2) was exchanged with carbon dioxide (CO2) at two places; in the respiratory system by alveolus membrane tissue [1] and bundle of muscle tissue.",
+      "processed_text": "Monitoring and Prediction of Exhaustion Threshold during Aerobic Exercise Based on Physiological System using Artificial Neural Network\n\nMovements in sports are the main criteria of the physical exercise, and it is a combination of muscle contraction and the human skeleton which reflected in musculoskeletal systems. However, the most affected movements were muscle activation due to aerobic exercise such as walking; jumping and running required a repetitive motion. Muscle contraction during aerobic exercise is related to the oxygen consumption in order to endure the repetition of movement in a period of time. Therefore, it depends on the demand and supply by the muscle and oxygen respectively. Based on the blood circulation in the systemic and pulmonary system, oxygen (O2) was exchanged with carbon dioxide (CO2) at two places; in the respiratory system by alveolus membrane tissue [1] and bundle of muscle tissue. These organs were functioned to ensure that volume of oxygen capacity in the physiological is equal to remain the balance condition. Fatigue is a maximum condition of exercise when the level of oxygen was decreased while the lactic acid produced greater. This lactic acid production will reduce the ability of muscle to contract as performing the physical exercise [2].\n\n\nIntroduction\nMovements in sports are the main criteria of the physical exercise, and it is a combination of muscle contraction and the human skeleton which reflected in musculoskeletal systems. However, the most affected movements were muscle activation due to aerobic exercise such as walking; jumping and running required a repetitive motion. Muscle contraction during aerobic exercise is related to the oxygen consumption in order to endure the repetition of movement in a period of time. Therefore, it depends on the demand and supply by the muscle and oxygen respectively. Based on the blood circulation in the systemic and pulmonary system, oxygen (O2) was exchanged with carbon dioxide (CO2) at two places; in the respiratory system by alveolus membrane tissue [1] and bundle of muscle tissue.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 389
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "86765455",
+        "source": "s2orc/train",
+        "created": "2018-05-16T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 8,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Crystal structure of 3-acetoxy-2-methylbenzoic acid\n\nIn the title molecule, C10H10O4, the carboxylic acid group is twisted by 11.37 (15)° from the plane of the benzene ring and the acetoxy group is twisted from this plane by 86.60 (17)°. In the crystal, molecules are linked by pairs of O—H⋯O hydrogen bonds, forming inversion dimers with the expected R 2 2(8) graph-set motif.\n\n\nS1. Comment\nCrystal structures of 2-acetoxy-3-methylbenzoic acid (3-methyl aspirin) (Chiari et al., 1981) and 2-acetoxy-6-methylbenzoic acid (6-methyl aspirin) have already been reported in the literature (Fronczek et al. 1982). Aspirin is a unique drug as it is effective against pain, it has anti-pyretic and anti-inflammatory properties, and it is widely used during heart attacks or strokes. The crystal and molecular structure of aspirin has been reported by Wheatley in 1964. We report herein on the crystal structure of the title molecule.\nThe molecular structure of the title compound is shown in Fig. 1. There are some very definite angular distortions within the molecule, both in the benzene ring and the carboxyl group, but more particularly, in the acetyl group. The internal angle at C3 (123.6 (3)°) is greater than 120° (the expected value in terms of hybridization principles), and that at C2 is less (116.2 (2)°).",
+      "processed_text": "Crystal structure of 3-acetoxy-2-methylbenzoic acid\n\nIn the title molecule, C10H10O4, the carboxylic acid group is twisted by 11.37 (15)° from the plane of the benzene ring and the acetoxy group is twisted from this plane by 86.60 (17)°. In the crystal, molecules are linked by pairs of O—H⋯O hydrogen bonds, forming inversion dimers with the expected R 2 2(8) graph-set motif.\n\n\nS1. Comment\nCrystal structures of 2-acetoxy-3-methylbenzoic acid (3-methyl aspirin) (Chiari et al., 1981) and 2-acetoxy-6-methylbenzoic acid (6-methyl aspirin) have already been reported in the literature (Fronczek et al. 1982). Aspirin is a unique drug as it is effective against pain, it has anti-pyretic and anti-inflammatory properties, and it is widely used during heart attacks or strokes. The crystal and molecular structure of aspirin has been reported by Wheatley in 1964. We report herein on the crystal structure of the title molecule.\nThe molecular structure of the title compound is shown in Fig. 1. There are some very definite angular distortions within the molecule, both in the benzene ring and the carboxyl group, but more particularly, in the acetyl group. The internal angle at C3 (123.6 (3)°) is greater than 120° (the expected value in terms of hybridization principles), and that at C2 is less (116.2 (2)°).",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 363
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "35514635",
+        "source": "s2orc/train",
+        "created": "2015-06-13T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 9,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Repurposing Drugs in Oncology (ReDO)—nitroglycerin as an anti-cancer agent\n\nNitroglycerin (NTG), a drug that has been in clinical use for more than a century, has a range of actions which make it of particular interest in an oncological setting. It is generally accepted that the main mechanism of action of NTG is via the production of nitric oxide (NO), which improves cardiac oxygenation via multiple mechanisms including improved blood flow (vasodilation), decreased platelet aggregation, increased erythrocyte O2 release and decreased mitochondrial utilization of oxygen. Its vasoactive properties mean that it has the potential to exploit more fully the enhanced permeability and retention effect in delivering anti-cancer drugs to tumour tissues. Moreover NTG can reduce HIF-1α levels in hypoxic tumour tissues and this may have anti-angiogenic, pro-apoptotic and anti-efflux effects. Additionally NTG may enhance anti-tumour immunity. Pre-clinical and clinical data on these anti-cancer properties of NTG are summarised and discussed. While there is evidence of a positive action as a monotherapy in prostate cancer, there are mixed results in NSCLC where initially positive results have yet to be fully replicated. Based on the evidence presented, a case is made that further exploration of the clinical benefits that may accrue to cancer patients is warranted. Additionally, it is proposed that NTG may synergise with a number of other drugs, including other repurposed drugs, and these are discussed in the supplementary material appended to this paper.\n\n\nIntroduction\nNitroglycerin (NTG), also called glyceryl trinitrate, is an organic nitrate with potent vasodilatory effects.",
+      "processed_text": "Repurposing Drugs in Oncology (ReDO)—nitroglycerin as an anti-cancer agent\n\nNitroglycerin (NTG), a drug that has been in clinical use for more than a century, has a range of actions which make it of particular interest in an oncological setting. It is generally accepted that the main mechanism of action of NTG is via the production of nitric oxide (NO), which improves cardiac oxygenation via multiple mechanisms including improved blood flow (vasodilation), decreased platelet aggregation, increased erythrocyte O2 release and decreased mitochondrial utilization of oxygen. Its vasoactive properties mean that it has the potential to exploit more fully the enhanced permeability and retention effect in delivering anti-cancer drugs to tumour tissues. Moreover NTG can reduce HIF-1α levels in hypoxic tumour tissues and this may have anti-angiogenic, pro-apoptotic and anti-efflux effects. Additionally NTG may enhance anti-tumour immunity. Pre-clinical and clinical data on these anti-cancer properties of NTG are summarised and discussed. While there is evidence of a positive action as a monotherapy in prostate cancer, there are mixed results in NSCLC where initially positive results have yet to be fully replicated. Based on the evidence presented, a case is made that further exploration of the clinical benefits that may accrue to cancer patients is warranted. Additionally, it is proposed that NTG may synergise with a number of other drugs, including other repurposed drugs, and these are discussed in the supplementary material appended to this paper.\n\n\nIntroduction\nNitroglycerin (NTG), also called glyceryl trinitrate, is an organic nitrate with potent vasodilatory effects.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 356
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "2546965",
+        "source": "s2orc/train",
+        "created": "2015-08-27T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 10,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "A protocol to isolate and qualify purified human preantral follicles in cases of acute leukemia, for future clinical applications\n\nBackground Autotransplantation of cryopreserved ovarian cortex can be associated with a risk of cancer cell reseeding. This issue could be eliminated by grafting isolated preantral follicles. Collagenase NB6 is an enzyme produced under good manufacturing practices (GMP) in compliance with requirements for tissue engineering and transplantation in humans and thus can be used to isolate preantral follicles from ovarian tissue in the framework of further clinical applications. Multicolor flow cytometry is an effective tool to evaluate the potential contamination of follicular suspensions by leukemic cells. Methods The efficiency of collagenase NB6 was evaluated in comparison to collagenase type IA and Liberase DH, in terms of yield, morphology and viability. A short-term in vitro culture of follicles isolated with collagenase NB6 was conducted for 3 days in a fibrin matrix. A modelization procedure was carried out to detect the presence of leukemic cells in follicular suspensions using multicolor flow cytometry (MFC). Results No statistical differences were found between collagenase NB6, Liberase DH (p = 0.386) and collagenase type IA (p = 0.171) regarding the number of human preantral follicles isolated. The mean diameter of isolated follicles was significantly lower with collagenase NB6 (p < 0.0001). The survival rate of isolated follicles was 93.4% (n = 272) using collagenase NB6 versus 94.9% (n = 198) with Liberase DH and 92.6% (n = 298) using collagenase type IA.",
+      "processed_text": "A protocol to isolate and qualify purified human preantral follicles in cases of acute leukemia, for future clinical applications\n\nBackground Autotransplantation of cryopreserved ovarian cortex can be associated with a risk of cancer cell reseeding. This issue could be eliminated by grafting isolated preantral follicles. Collagenase NB6 is an enzyme produced under good manufacturing practices (GMP) in compliance with requirements for tissue engineering and transplantation in humans and thus can be used to isolate preantral follicles from ovarian tissue in the framework of further clinical applications. Multicolor flow cytometry is an effective tool to evaluate the potential contamination of follicular suspensions by leukemic cells. Methods The efficiency of collagenase NB6 was evaluated in comparison to collagenase type IA and Liberase DH, in terms of yield, morphology and viability. A short-term in vitro culture of follicles isolated with collagenase NB6 was conducted for 3 days in a fibrin matrix. A modelization procedure was carried out to detect the presence of leukemic cells in follicular suspensions using multicolor flow cytometry (MFC). Results No statistical differences were found between collagenase NB6, Liberase DH (p = 0.386) and collagenase type IA (p = 0.171) regarding the number of human preantral follicles isolated. The mean diameter of isolated follicles was significantly lower with collagenase NB6 (p < 0.0001). The survival rate of isolated follicles was 93.4% (n = 272) using collagenase NB6 versus 94.9% (n = 198) with Liberase DH and 92.6% (n = 298) using collagenase type IA.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 379
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "28719565",
+        "source": "s2orc/train",
+        "created": "2018-01-05T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 11,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Urocortin-1 Mediated Cardioprotection Involves XIAP and CD40-Ligand Recovery: Role of EPAC2 and ERK1/2\n\nAims Urocortin-1 (Ucn-1) is an endogenous peptide that protects heart from ischemia and reperfusion (I/R) injuries. Ucn-1 is known to prevent cardiac cell death, but its role in the transcription of specific genes related to survival signaling pathway has not been fully defined. The aim of this study was to investigate the molecular signaling implicated in the improvement of cardiac myocytes survival induced by Ucn-1. Methods and Results Ucn-1 administration before ischemia and at the onset of reperfusion, in rat hearts perfused in Langendorff system, fully recovered heart contractility and other hemodynamic parameters. Ucn-1 enhanced cell viability and decreased lactate dehydrogenase (LDH) release in adult cardiac myocytes subjected to simulated I/R. Annexin V-FITC/PI staining indicated that Ucn-1 promoted cell survival and decreased cell necrosis through Epac2 (exchange protein directly activated by cAMP) and ERK1/2 (extracellular signal–regulated kinases 1/2) activation. We determined that Ucn-1 shifted cell death from necrosis to apoptosis and activated caspases 9 and 3/7. Furthermore, mini-array, RT-qPCR and protein analyses of apoptotic genes showed that Ucn-1 upregulated the expression of CD40lg, Xiap and BAD in cells undergoing I/R, involving Epac2 and ERK1/2 activation. Conclusions Our data indicate that Ucn-1 efficiently protected hearts from I/R damage by increasing the cell survival and stimulated apoptotic genes, CD40lg, Xiap and BAD, overexpression through the activation of Epac2 and ERK1/2.",
+      "processed_text": "Urocortin-1 Mediated Cardioprotection Involves XIAP and CD40-Ligand Recovery: Role of EPAC2 and ERK1/2\n\nAims Urocortin-1 (Ucn-1) is an endogenous peptide that protects heart from ischemia and reperfusion (I/R) injuries. Ucn-1 is known to prevent cardiac cell death, but its role in the transcription of specific genes related to survival signaling pathway has not been fully defined. The aim of this study was to investigate the molecular signaling implicated in the improvement of cardiac myocytes survival induced by Ucn-1. Methods and Results Ucn-1 administration before ischemia and at the onset of reperfusion, in rat hearts perfused in Langendorff system, fully recovered heart contractility and other hemodynamic parameters. Ucn-1 enhanced cell viability and decreased lactate dehydrogenase (LDH) release in adult cardiac myocytes subjected to simulated I/R. Annexin V-FITC/PI staining indicated that Ucn-1 promoted cell survival and decreased cell necrosis through Epac2 (exchange protein directly activated by cAMP) and ERK1/2 (extracellular signal–regulated kinases 1/2) activation. We determined that Ucn-1 shifted cell death from necrosis to apoptosis and activated caspases 9 and 3/7. Furthermore, mini-array, RT-qPCR and protein analyses of apoptotic genes showed that Ucn-1 upregulated the expression of CD40lg, Xiap and BAD in cells undergoing I/R, involving Epac2 and ERK1/2 activation. Conclusions Our data indicate that Ucn-1 efficiently protected hearts from I/R damage by increasing the cell survival and stimulated apoptotic genes, CD40lg, Xiap and BAD, overexpression through the activation of Epac2 and ERK1/2.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 395
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "18564945",
+        "source": "s2orc/train",
+        "created": "2016-02-03T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 12,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "CAD/CAM splint based on soft tissue 3D simulation for treatment of facial asymmetry\n\nBackground Most cases of facial asymmetry involve yaw deformity, and determination of the yaw correction level is very difficult. Methods We use three-dimensional soft tissue simulation to determine the yaw correction level. This three-dimensional simulation is based on the addition of cephalometric prediction to gradual yaw correction. Optimal yaw correction is determined visually, and an intermediate splint is fabricated with computer-aided design and computer-aided manufacturing. Application of positioning devices and the performance of horseshoe osteotomy are advisable. Results With this procedure, accurate repositioning of jaws was confirmed and patients obtained fairly good facial contour. Conclusions This procedure is a promising method for a widespread, predictable treatment of facial asymmetry.\n\n\nBackground\nManagement of facial asymmetry is very challenging. Treatment followed by two-dimensional (2D) analysis alone, such as cephalometric prediction, can achieve midline correction. However, it is insufficient for facial contour correction. Three-dimensional (3D) models and/or 3D simulation are often used to overcome this issue. However, these bone-level simulations also have some limitations. Most cases of asymmetry require correction of yaw, and changes in yaw have a significant influence on the facial contour. Evaluation of facial contour is not sufficient only from the frontal and lateral directions; it should also be performed from the oblique direction. Our strategy for facial asymmetry is as follows. Using soft tissue simulation, gradual changes in yaw are evaluated from various angles to determine the optimal correction of yaw. Based on the determined movement, an intermediate splint is made with computer-aided design and computeraided manufacturing (CAD/CAM). We developed 3D positioning devices [1,2] to maintain the original position of the mandible during surgery.",
+      "processed_text": "CAD/CAM splint based on soft tissue 3D simulation for treatment of facial asymmetry\n\nBackground Most cases of facial asymmetry involve yaw deformity, and determination of the yaw correction level is very difficult. Methods We use three-dimensional soft tissue simulation to determine the yaw correction level. This three-dimensional simulation is based on the addition of cephalometric prediction to gradual yaw correction. Optimal yaw correction is determined visually, and an intermediate splint is fabricated with computer-aided design and computer-aided manufacturing. Application of positioning devices and the performance of horseshoe osteotomy are advisable. Results With this procedure, accurate repositioning of jaws was confirmed and patients obtained fairly good facial contour. Conclusions This procedure is a promising method for a widespread, predictable treatment of facial asymmetry.\n\n\nBackground\nManagement of facial asymmetry is very challenging. Treatment followed by two-dimensional (2D) analysis alone, such as cephalometric prediction, can achieve midline correction. However, it is insufficient for facial contour correction. Three-dimensional (3D) models and/or 3D simulation are often used to overcome this issue. However, these bone-level simulations also have some limitations. Most cases of asymmetry require correction of yaw, and changes in yaw have a significant influence on the facial contour. Evaluation of facial contour is not sufficient only from the frontal and lateral directions; it should also be performed from the oblique direction. Our strategy for facial asymmetry is as follows. Using soft tissue simulation, gradual changes in yaw are evaluated from various angles to determine the optimal correction of yaw. Based on the determined movement, an intermediate splint is made with computer-aided design and computeraided manufacturing (CAD/CAM). We developed 3D positioning devices [1,2] to maintain the original position of the mandible during surgery.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 372
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "1736315",
+        "source": "s2orc/train",
+        "created": "2016-01-27T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 13,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Maternal opioid use is reflected on leukocyte telomere length of male newborns\n\nOpioid use accelerates normal aging in adults that raises a question on whether it may trans-generationally affect aging and aging biomarkers in the offspring of users as well? In the present research, we investigated the relative telomere length in umbilical cord blood of newborns born to opioid consuming mothers compared to normal controls. Telomere length shortening is a known biomarker of aging and aging related diseases. Its measure at birth or early in life is considered as a predictor of individual health in adulthood. Here, we performed a case-control study to investigate whether maternal opioid use affects newborns relative telomere length (RTL). 57 mother-newborn dyads were included in this study, 30 neonates with opioid using mothers (OM), and 27 with not-opioid using mothers (NOM)). RTL was measured in leukocyte cells genomic DNA using real-time PCR. The correlation of maternal opioid use with neonates telomer length was assessed using logistic regression analysis. The results displayed a significant association between odds ratio of long RTL and maternal opioid use when sensitivity analysis was performed by neonate sex; where the data indicates significantly increased odds ratio of long leukocyte RTL in association with maternal opioid use in male neonates only. Further work is necessary to assess this association in larger samples and test the potential underlying mechanisms for this observation.\n\n\nIntroduction\nOpioids are substances that bind to opioid receptors in different tissues such as brain and exert potent physiological effects, most importantly pain reduction and euphoria [1]. Today, the high rate of illicit opioid use in women is a critical public health concern, not only for women, but also for the risks it poses to their offspring, since opioids cross the placental and bloodbrain barriers [2].",
+      "processed_text": "Maternal opioid use is reflected on leukocyte telomere length of male newborns\n\nOpioid use accelerates normal aging in adults that raises a question on whether it may trans-generationally affect aging and aging biomarkers in the offspring of users as well? In the present research, we investigated the relative telomere length in umbilical cord blood of newborns born to opioid consuming mothers compared to normal controls. Telomere length shortening is a known biomarker of aging and aging related diseases. Its measure at birth or early in life is considered as a predictor of individual health in adulthood. Here, we performed a case-control study to investigate whether maternal opioid use affects newborns relative telomere length (RTL). 57 mother-newborn dyads were included in this study, 30 neonates with opioid using mothers (OM), and 27 with not-opioid using mothers (NOM)). RTL was measured in leukocyte cells genomic DNA using real-time PCR. The correlation of maternal opioid use with neonates telomer length was assessed using logistic regression analysis. The results displayed a significant association between odds ratio of long RTL and maternal opioid use when sensitivity analysis was performed by neonate sex; where the data indicates significantly increased odds ratio of long leukocyte RTL in association with maternal opioid use in male neonates only. Further work is necessary to assess this association in larger samples and test the potential underlying mechanisms for this observation.\n\n\nIntroduction\nOpioids are substances that bind to opioid receptors in different tissues such as brain and exert potent physiological effects, most importantly pain reduction and euphoria [1]. Today, the high rate of illicit opioid use in women is a critical public health concern, not only for women, but also for the risks it poses to their offspring, since opioids cross the placental and bloodbrain barriers [2].",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 371
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "245277405",
+        "source": "s2orc/train",
+        "created": "2021-12-17T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 14,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Centrality of Religiosity as a Resource for Therapy Outcome?\n\n: The present intervention study tested the following hypothesis: the inﬂuence of one’s personal religious construct system is more intense and broader on therapy outcome if it stays central within the personality or becomes more central throughout psychotherapeutic in-treatment. The clinic concept included standard psychotherapy and religious contents. In a pre–post design, participants ( N = 208) completed measures of centrality of religiosity and mental health. The hypothesis was tested by treating centrality of religiosity as a categorical variable with reference to a typological distinction. The results indicate that therapy outcome is statistically signiﬁcantly higher for the groups in which the religious construct system stayed or became more central throughout psychotherapeutic treatment in comparison to the groups with a subordinate position of the religious construct system. These results suggest that the importance and intensity of an individual’s religiosity can play an important role in answering the question of whether religiosity is a resource for improved therapy outcome.\n\n\nIntroduction\nIn the last decade, the number of studies in the field of religion and mental health has exploded. The integration of religiosity in psychotherapeutic treatment is currently discussed as a resource for improved therapy outcomes (Grom 2012;Paukert et al. 2011). Different from Anglo-American studies (Koenig and Larson 2001;Paukert et al. 2011;Worthington and Sandage 2002), the results of surveys in Germany are not that clear (Allemand and Znoj 2004;Danner 2010;Kirsten 2008;Kögler 2006). In general, stronger effects on mental health are found with intrinsically motivated religiosity. Due to its importance, it has an influence on an individual's perceptions, interpretations, and behavior .",
+      "processed_text": "Centrality of Religiosity as a Resource for Therapy Outcome?\n\n: The present intervention study tested the following hypothesis: the inﬂuence of one’s personal religious construct system is more intense and broader on therapy outcome if it stays central within the personality or becomes more central throughout psychotherapeutic in-treatment. The clinic concept included standard psychotherapy and religious contents. In a pre–post design, participants ( N = 208) completed measures of centrality of religiosity and mental health. The hypothesis was tested by treating centrality of religiosity as a categorical variable with reference to a typological distinction. The results indicate that therapy outcome is statistically signiﬁcantly higher for the groups in which the religious construct system stayed or became more central throughout psychotherapeutic treatment in comparison to the groups with a subordinate position of the religious construct system. These results suggest that the importance and intensity of an individual’s religiosity can play an important role in answering the question of whether religiosity is a resource for improved therapy outcome.\n\n\nIntroduction\nIn the last decade, the number of studies in the field of religion and mental health has exploded. The integration of religiosity in psychotherapeutic treatment is currently discussed as a resource for improved therapy outcomes (Grom 2012;Paukert et al. 2011). Different from Anglo-American studies (Koenig and Larson 2001;Paukert et al. 2011;Worthington and Sandage 2002), the results of surveys in Germany are not that clear (Allemand and Znoj 2004;Danner 2010;Kirsten 2008;Kögler 2006). In general, stronger effects on mental health are found with intrinsically motivated religiosity. Due to its importance, it has an influence on an individual's perceptions, interpretations, and behavior .",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 385
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "216284355",
+        "source": "s2orc/train",
+        "created": "2020-03-01T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 15,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Preparing Undergraduate Students for Mentorship With Youth of Marginalized Identities: A Model for Food Systems Education\n\nUndergraduate programs in sustainability and food systems studies increasingly recognize the importance of building equity competencies for students within these programs. Experiential learning opportunities in these programs often place students in internships or service learning in racially, ethnically, and socioeconomically diverse communities. Many community-based organizations focus on youth development and empowerment through mentorship. Learning in these contexts can be mutually beneficial for mentors, youth and community organizations working in partnership toward a shared goal. Intentional preparation of mentors for these experiences is germane, particularly when mentoring youth with marginalized identities. Mentoring in the U.S. historically and currently rests on deficit-oriented discourses that position youth of marginalized identities as needing help, and that help is often provided by white and privileged saviors. Many programs intentionally or unintentionally employ assimilation models with white middle/upper class ideologies and expectations for success, which further lift dominant identities while marginalizing the youth of focus. These models also displace focus from systemic inequities, while placing blame on individuals. Building equity-based competencies with undergraduate mentors is necessary to avoid these downfalls that perpetuate harmful practices and discourses. Through intergenerational mentorship and urban agriculture, GNM works to advance environmental, social and racial justice in North Minneapolis. The GNM partnership was originally initiated by community members that wished to build pathways to the University and workforce for youth through agriculture, food systems, and natural resource sciences. In this study, we highlight results from our experience preparing undergraduate mentors through Growing North Minneapolis, an urban agriculture program and community-driven collaboration between North Minneapolis community elders and the University of Minnesota, focusing on youth and their communities. This case study serves as a model for building equity-based competencies in undergraduate programs.",
+      "processed_text": "Preparing Undergraduate Students for Mentorship With Youth of Marginalized Identities: A Model for Food Systems Education\n\nUndergraduate programs in sustainability and food systems studies increasingly recognize the importance of building equity competencies for students within these programs. Experiential learning opportunities in these programs often place students in internships or service learning in racially, ethnically, and socioeconomically diverse communities. Many community-based organizations focus on youth development and empowerment through mentorship. Learning in these contexts can be mutually beneficial for mentors, youth and community organizations working in partnership toward a shared goal. Intentional preparation of mentors for these experiences is germane, particularly when mentoring youth with marginalized identities. Mentoring in the U.S. historically and currently rests on deficit-oriented discourses that position youth of marginalized identities as needing help, and that help is often provided by white and privileged saviors. Many programs intentionally or unintentionally employ assimilation models with white middle/upper class ideologies and expectations for success, which further lift dominant identities while marginalizing the youth of focus. These models also displace focus from systemic inequities, while placing blame on individuals. Building equity-based competencies with undergraduate mentors is necessary to avoid these downfalls that perpetuate harmful practices and discourses. Through intergenerational mentorship and urban agriculture, GNM works to advance environmental, social and racial justice in North Minneapolis. The GNM partnership was originally initiated by community members that wished to build pathways to the University and workforce for youth through agriculture, food systems, and natural resource sciences. In this study, we highlight results from our experience preparing undergraduate mentors through Growing North Minneapolis, an urban agriculture program and community-driven collaboration between North Minneapolis community elders and the University of Minnesota, focusing on youth and their communities. This case study serves as a model for building equity-based competencies in undergraduate programs.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 372
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "247440265",
+        "source": "s2orc/train",
+        "created": "2022-03-15T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 16,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Chiral Bogoliubons in Nonlinear Bosonic Systems\n\nWe present a versatile scheme for creating topological Bogoliubov excitations in weakly interacting bosonic systems. Our proposal relies on a background stationary field that consists of a Kagome vortex lattice, which breaks time-reversal symmetry and induces a periodic potential for Bogoliubov excitations. In analogy to the Haldane model, no external magnetic field or net flux is required. We construct a generic model based on the two-dimensional (2D) nonlinear Schr\\\"odinger equation and demonstrate the emergence of topological gaps crossed by chiral Bogoliubov edge modes. Our scheme can be realized in a wide variety of physical systems ranging from nonlinear optical systems to exciton-polariton condensates.\n\nIntroduction.-The quantum Hall effect is one of the most celebrated results of modern condensed matter physics [1]. The robustness of the Hall conductance can be traced back to the non-trivial topology of the underlying electronic band structure [2], which ensures the existence of chiral edge modes and thus eliminates backscattering. Recently there was a surge of interest in the possibility to exploit such topology to create chiral bosonic modes in driven-dissipative systems -with possible applications for one-way transport of photons [3][4][5][6][7][8][9][10][11][12], polaritons [13][14][15], excitons [15,16], magnons [17,18], and phonons [19,20]. A common thread through these seemingly diverse ideas has been to induce topology by external manipulations of a single-particle band structure, with interactions playing a negligible role. Exceptions from this non-interacting paradigm are proposals that combine strong interactions with externally induced artificial gauge fields to create non-equilibrium analogs of bosonic fractional quantum Hall states [21][22][23][24].",
+      "processed_text": "Chiral Bogoliubons in Nonlinear Bosonic Systems\n\nWe present a versatile scheme for creating topological Bogoliubov excitations in weakly interacting bosonic systems. Our proposal relies on a background stationary field that consists of a Kagome vortex lattice, which breaks time-reversal symmetry and induces a periodic potential for Bogoliubov excitations. In analogy to the Haldane model, no external magnetic field or net flux is required. We construct a generic model based on the two-dimensional (2D) nonlinear Schr\\\"odinger equation and demonstrate the emergence of topological gaps crossed by chiral Bogoliubov edge modes. Our scheme can be realized in a wide variety of physical systems ranging from nonlinear optical systems to exciton-polariton condensates.\n\nIntroduction.-The quantum Hall effect is one of the most celebrated results of modern condensed matter physics [1]. The robustness of the Hall conductance can be traced back to the non-trivial topology of the underlying electronic band structure [2], which ensures the existence of chiral edge modes and thus eliminates backscattering. Recently there was a surge of interest in the possibility to exploit such topology to create chiral bosonic modes in driven-dissipative systems -with possible applications for one-way transport of photons [3][4][5][6][7][8][9][10][11][12], polaritons [13][14][15], excitons [15,16], magnons [17,18], and phonons [19,20]. A common thread through these seemingly diverse ideas has been to induce topology by external manipulations of a single-particle band structure, with interactions playing a negligible role. Exceptions from this non-interacting paradigm are proposals that combine strong interactions with externally induced artificial gauge fields to create non-equilibrium analogs of bosonic fractional quantum Hall states [21][22][23][24].",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 388
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "5606695",
+        "source": "s2orc/train",
+        "created": "2015-03-30T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 17,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Fidelity approach to the disordered quantum XY model\n\nWe study the random XY spin chain in a transverse field by analyzing the susceptibility of the ground state fidelity, numerically evaluated through a standard mapping of the model onto quasi-free fermions. It is found that the fidelity susceptibility and its scaling properties provide useful information about the phase diagram. In particular it is possible to determine the Ising critical line and the Griffiths phase regions, in agreement with previous analytical and numerical results.\n\nIntroduction.-In the last few years concepts borrowed from quantum information theory have proven useful in characterizing the critical behavior of quantum manybody systems [1]. In particular, a geometric approach to the study of quantum phase transitions (QPTs), i.e. the fidelity analysis, has been shown to be an effective way of characterizing distinct phases of quantum systems [2,3,4,5,6,7,8]. Previously, the fidelity approach has been applied to a variety of homogeneous systems. In this work we extend these studies to disordered quantum systems. Specifically, we investigate the behavior of the fidelity susceptibility of the disordered XY model in a transverse field. It is well known that the presence of quenched disorder can have drastic effects on critical properties. The appearance of new universality classes and novel states of matter such as the Griffiths phase are two important examples [9,10,11,12]. The aim of the present work is to show what can be inferred about the physics of the disordered quantum system from the properties of the fidelity susceptibility.\nThe Hamiltonian of the disordered XY chain is given by where σ {x,y,z} i are Pauli spin matrices, and γ i and λ i are sets of independent random coupling and field variables with distributions π(γ i ) and ρ(λ i ). Note that due to gauge symmetry the Hamiltonian (1) can be chosen to have only positive couplings and fields.",
+      "processed_text": "Fidelity approach to the disordered quantum XY model\n\nWe study the random XY spin chain in a transverse field by analyzing the susceptibility of the ground state fidelity, numerically evaluated through a standard mapping of the model onto quasi-free fermions. It is found that the fidelity susceptibility and its scaling properties provide useful information about the phase diagram. In particular it is possible to determine the Ising critical line and the Griffiths phase regions, in agreement with previous analytical and numerical results.\n\nIntroduction.-In the last few years concepts borrowed from quantum information theory have proven useful in characterizing the critical behavior of quantum manybody systems [1]. In particular, a geometric approach to the study of quantum phase transitions (QPTs), i.e. the fidelity analysis, has been shown to be an effective way of characterizing distinct phases of quantum systems [2,3,4,5,6,7,8]. Previously, the fidelity approach has been applied to a variety of homogeneous systems. In this work we extend these studies to disordered quantum systems. Specifically, we investigate the behavior of the fidelity susceptibility of the disordered XY model in a transverse field. It is well known that the presence of quenched disorder can have drastic effects on critical properties. The appearance of new universality classes and novel states of matter such as the Griffiths phase are two important examples [9,10,11,12]. The aim of the present work is to show what can be inferred about the physics of the disordered quantum system from the properties of the fidelity susceptibility.\nThe Hamiltonian of the disordered XY chain is given by where σ {x,y,z} i are Pauli spin matrices, and γ i and λ i are sets of independent random coupling and field variables with distributions π(γ i ) and ρ(λ i ). Note that due to gauge symmetry the Hamiltonian (1) can be chosen to have only positive couplings and fields.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 392
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "30298315",
+        "source": "s2orc/train",
+        "created": "2008-08-29T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 18,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Diphlorethohydroxycarmalol, Isolated from Ishige okamurae, Increases Prostaglandin E2 through the Expression of Cyclooxygenase-1 and -2 in HaCaT Human Keratinocytes\n\nProstaglandin (PG) E2, the most abundant prostaglandin in the human body, is synthesized from arachidonic acid via the actions of cyclooxygenase (COX) enzymes. PGE2 exerts homeostatic, cytoprotective, inflammatory, and in some cases anti-inflammatory effects. Also, it has been reported that PGE2 is involved in hair growth. Diphlorethohydroxycarmalol (DPHC) is a phlorotannin compound isolated from the brown algae Ishige okamurae, with various biological activities in vitro and in vivo. In this study, the biological effect and mechanism of action of DPHC on prostaglandin synthesis in HaCaT human keratinocytes was examined. The results showed that, in these cells, DPHC significantly and dose-dependently induced PGE2 synthesis by increasing the protein and mRNA levels of COX-1 and COX-2. Interestingly, DPHC-induced COX-1 expression preceded that of COX-2. Also, while both rofecoxib and indomethacin inhibited PGE2 production, the latter was seems to be the more potent. From above results, we can expect that DPHC has some beneficial effects via increasing of PGE2 production.\n\n\nAbstract\nshowed moderate growth stimulatory effects on early anagen hair follicles in mouse and PG analog, latanoprost, stimulated an eyelashes growth in human (Johnstone and Albert, 2002;Sasaki et al., 2005). Also, Hoggaat et al.",
+      "processed_text": "Diphlorethohydroxycarmalol, Isolated from Ishige okamurae, Increases Prostaglandin E2 through the Expression of Cyclooxygenase-1 and -2 in HaCaT Human Keratinocytes\n\nProstaglandin (PG) E2, the most abundant prostaglandin in the human body, is synthesized from arachidonic acid via the actions of cyclooxygenase (COX) enzymes. PGE2 exerts homeostatic, cytoprotective, inflammatory, and in some cases anti-inflammatory effects. Also, it has been reported that PGE2 is involved in hair growth. Diphlorethohydroxycarmalol (DPHC) is a phlorotannin compound isolated from the brown algae Ishige okamurae, with various biological activities in vitro and in vivo. In this study, the biological effect and mechanism of action of DPHC on prostaglandin synthesis in HaCaT human keratinocytes was examined. The results showed that, in these cells, DPHC significantly and dose-dependently induced PGE2 synthesis by increasing the protein and mRNA levels of COX-1 and COX-2. Interestingly, DPHC-induced COX-1 expression preceded that of COX-2. Also, while both rofecoxib and indomethacin inhibited PGE2 production, the latter was seems to be the more potent. From above results, we can expect that DPHC has some beneficial effects via increasing of PGE2 production.\n\n\nAbstract\nshowed moderate growth stimulatory effects on early anagen hair follicles in mouse and PG analog, latanoprost, stimulated an eyelashes growth in human (Johnstone and Albert, 2002;Sasaki et al., 2005). Also, Hoggaat et al.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 382
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "16493475",
+        "source": "s2orc/train",
+        "created": "2012-11-01T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 19,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Lightweight Secure Authentication and Key Distribution Scheme for Vehicular Cloud Computing\n\n: A vehicular ad-hoc network (VANET) is the basic block in building an intelligent transportation system that improves the trafﬁc ﬂow and makes needed information conveniently accessible. VANET depends on a dense exchange of sensed data between vehicles and Road Side Units (RSUs). A large amount of sensed data requires a huge computation and storage capabilities, which is provided by the vehicular cloud computing (VCC). However, the security problems of data conﬁdentiality, access control, vehicles’ authentication, and conductors’ privacy in VCC are issues that need to be solved. In this paper, we propose an efﬁcient algorithm to ensure VCC security and privacy. We use Pseudo-ID instead of vehicles’ real ID to provide conductors’ privacy, Identiﬁer-Based Signature mechanism is used to guarantee vehicles’ authentication, and Ciphertext-Policy Attribute-Based Encryption (CP-ABE) algorithm is used for key distribution. Our liGhtweight secURe AutheNticaTion and keY distribution scheme for vehicular cloud computing (GUARANTY) ensures a secure keys distribution to minimize the encryption and decryption computation cost. Vehicles use a symmetrical cryptography in their communication. We analyze the security of our algorithm using AVISPA tool. We use this tool to simulate insiders and outsiders attacks. We evaluate our algorithm’s performance in terms of computation delay and reception rate.\n\n\nIntroduction\nThe technological development has affected all aspects of our daily life, particularly the communication area, which is evolving very rapidly due to the advances in wireless technology. This lead to the introduction of vehicular ad-hoc network (VANET), which has resulted in reducing the problem of road accidents. VANET is a network of vehicles that are able to self-organized.",
+      "processed_text": "Lightweight Secure Authentication and Key Distribution Scheme for Vehicular Cloud Computing\n\n: A vehicular ad-hoc network (VANET) is the basic block in building an intelligent transportation system that improves the trafﬁc ﬂow and makes needed information conveniently accessible. VANET depends on a dense exchange of sensed data between vehicles and Road Side Units (RSUs). A large amount of sensed data requires a huge computation and storage capabilities, which is provided by the vehicular cloud computing (VCC). However, the security problems of data conﬁdentiality, access control, vehicles’ authentication, and conductors’ privacy in VCC are issues that need to be solved. In this paper, we propose an efﬁcient algorithm to ensure VCC security and privacy. We use Pseudo-ID instead of vehicles’ real ID to provide conductors’ privacy, Identiﬁer-Based Signature mechanism is used to guarantee vehicles’ authentication, and Ciphertext-Policy Attribute-Based Encryption (CP-ABE) algorithm is used for key distribution. Our liGhtweight secURe AutheNticaTion and keY distribution scheme for vehicular cloud computing (GUARANTY) ensures a secure keys distribution to minimize the encryption and decryption computation cost. Vehicles use a symmetrical cryptography in their communication. We analyze the security of our algorithm using AVISPA tool. We use this tool to simulate insiders and outsiders attacks. We evaluate our algorithm’s performance in terms of computation delay and reception rate.\n\n\nIntroduction\nThe technological development has affected all aspects of our daily life, particularly the communication area, which is evolving very rapidly due to the advances in wireless technology. This lead to the introduction of vehicular ad-hoc network (VANET), which has resulted in reducing the problem of road accidents. VANET is a network of vehicles that are able to self-organized.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 383
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "233246745",
+        "source": "s2orc/train",
+        "created": "2021-01-01T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 20,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "A New Family of High-Order Ehrlich-Type Iterative Methods\n\n: One of the famous third-order iterative methods for ﬁnding simultaneously all the zeros of a polynomial was introduced by Ehrlich in 1967. In this paper, we construct a new family of high-order iterative methods as a combination of Ehrlich’s iteration function and an arbitrary iteration function. We call these methods Ehrlich’s methods with correction . The paper provides a detailed local convergence analysis of presented iterative methods for a large class of iteration functions. As a consequence, we obtain two types of local convergence theorems as well as semilocal convergence theorems (with computer veriﬁable initial condition). As special cases of the main results, we study the convergence of several particular iterative methods. The paper ends with some experiments that show the applicability of our semilocal convergence theorems. show the applicability of our semilocal convergence theorem.\n\n\nIntroduction\nIn 1967, Ehrlich [1] introduced one of the most famous iterative methods for calculating all zeros of a polynomial simultaneously. It has a third order of convergence (if all zeros of the polynomial are simple). Historical notes and recent convergence results on Ehrlich's method can be found in [2,3].\nIn 1977, Nourein [4] constructed a fourth-order improved Ehrlich method by combining Ehrlich's iterative function with Newton's iterative function. Nowadays this method is known as Ehrlich's method with Newton's correction. The convergence and computational efficiency of this method have been studied by many authors (see [5][6][7][8][9] and references therein). The latest convergence results for Ehrlich's method with Newton's correction can be seen in [9].",
+      "processed_text": "A New Family of High-Order Ehrlich-Type Iterative Methods\n\n: One of the famous third-order iterative methods for ﬁnding simultaneously all the zeros of a polynomial was introduced by Ehrlich in 1967. In this paper, we construct a new family of high-order iterative methods as a combination of Ehrlich’s iteration function and an arbitrary iteration function. We call these methods Ehrlich’s methods with correction . The paper provides a detailed local convergence analysis of presented iterative methods for a large class of iteration functions. As a consequence, we obtain two types of local convergence theorems as well as semilocal convergence theorems (with computer veriﬁable initial condition). As special cases of the main results, we study the convergence of several particular iterative methods. The paper ends with some experiments that show the applicability of our semilocal convergence theorems. show the applicability of our semilocal convergence theorem.\n\n\nIntroduction\nIn 1967, Ehrlich [1] introduced one of the most famous iterative methods for calculating all zeros of a polynomial simultaneously. It has a third order of convergence (if all zeros of the polynomial are simple). Historical notes and recent convergence results on Ehrlich's method can be found in [2,3].\nIn 1977, Nourein [4] constructed a fourth-order improved Ehrlich method by combining Ehrlich's iterative function with Newton's iterative function. Nowadays this method is known as Ehrlich's method with Newton's correction. The convergence and computational efficiency of this method have been studied by many authors (see [5][6][7][8][9] and references therein). The latest convergence results for Ehrlich's method with Newton's correction can be seen in [9].",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 365
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "238845625",
+        "source": "s2orc/train",
+        "created": "2021-08-05T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 21,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Transplacental Transmission of Leishmania infantum as a Means for Continued Disease Incidence in North America\n\nBackground Dogs are the predominant domestic reservoir for human L. infantum infection. Zoonotic visceral leishmaniasis (ZVL) is an emerging problem in some U.S. dog breeds, with an annual quantitative PCR prevalence of greater than 20% within an at-risk Foxhound population. Although classically Leishmania is transmitted by infected sand flies and phlebotomine sand flies exist in the United States, means of ongoing L. infantum transmission in U.S. dogs is currently unknown. Possibilities include vertical (transplacental/transmammary) and horizontal/venereal transmission. Several reports have indicated that endemic ZVL may be transmitted vertically. Aims Our aims for this present study were to establish whether vertical/transplacental transmission was occurring in this population of Leishmania-infected US dogs and determine the effect that this means of transmission has on immune recognition of Leishmania. Methodology A pregnant L. infantum-infected dam donated to Iowa State University gave birth in-house to 12 pups. Eight pups humanely euthanized at the time of birth and four pups and the dam humanely euthanized three months post-partum were studied via L. infantum-kinetoplast specific quantitative PCR (kqPCR), gross and histopathological assessment and CD4+ T cell proliferation assay. Key Results This novel report describes disseminated L. infantum parasites as identified by kqPCR in 8 day old pups born to a naturally-infected, seropositive U.S. dog with no travel history. This is the first report of vertical transmission of L. infantum in naturally-infected dogs in North America, emphasizing that this novel means of transmission could possibly sustain infection within populations.",
+      "processed_text": "Transplacental Transmission of Leishmania infantum as a Means for Continued Disease Incidence in North America\n\nBackground Dogs are the predominant domestic reservoir for human L. infantum infection. Zoonotic visceral leishmaniasis (ZVL) is an emerging problem in some U.S. dog breeds, with an annual quantitative PCR prevalence of greater than 20% within an at-risk Foxhound population. Although classically Leishmania is transmitted by infected sand flies and phlebotomine sand flies exist in the United States, means of ongoing L. infantum transmission in U.S. dogs is currently unknown. Possibilities include vertical (transplacental/transmammary) and horizontal/venereal transmission. Several reports have indicated that endemic ZVL may be transmitted vertically. Aims Our aims for this present study were to establish whether vertical/transplacental transmission was occurring in this population of Leishmania-infected US dogs and determine the effect that this means of transmission has on immune recognition of Leishmania. Methodology A pregnant L. infantum-infected dam donated to Iowa State University gave birth in-house to 12 pups. Eight pups humanely euthanized at the time of birth and four pups and the dam humanely euthanized three months post-partum were studied via L. infantum-kinetoplast specific quantitative PCR (kqPCR), gross and histopathological assessment and CD4+ T cell proliferation assay. Key Results This novel report describes disseminated L. infantum parasites as identified by kqPCR in 8 day old pups born to a naturally-infected, seropositive U.S. dog with no travel history. This is the first report of vertical transmission of L. infantum in naturally-infected dogs in North America, emphasizing that this novel means of transmission could possibly sustain infection within populations.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 377
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "17646145",
+        "source": "s2orc/train",
+        "created": "2011-04-01T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 22,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Energy Consumption in Indian Non-Ferrous Industries: Need for Bench Marking of Data\n\nBeing an energy-intensive industry, the energy usage pattern in the non-ferrous metal industry merits close observation with the intention to bring down specific energy consumption for all metals. United Nations Industrial Development Organization (UNIDO) has taken up extensive programmes for international benchmarking, based on data available from individual industries of various countries. Major producers of non-ferrous metals across the globe have initiated measures to reduce energy consumption per unit weight of product at important production steps and have gained substantial benefits. Adoption of superior technology has been shown to also mitigate emission of toxic gases. Extensive Reports and Reviews, particularly from the European Union countries and organizations such as International Alumin ium Institute, have made available extensive verifiable data on the energy usage by the member countries. However, although the non-ferrous metal sector in India has been on expansion mode, the industry in general is reluctant to publish data on energy usage in various plants and measures to mitigate emissions. The actions of concerned government agencies in this direction are neither transparent nor available in public domain. Extensive and verifiable data for each step of production can identify Best Practice Technology (BPT) as a first step, based on which subsequently benchmarking standards for energy consumption can be arrived at.\n\n\nIntroduction\nThere has been growing global concern on the rise in energy consumption in industrial sectors in particular, and the resulting adverse impact on environment. With current industrial growth average temperature of earth's surface is expect ed to rise by 2°C by 2030 and th e associat ed un des irab le effects are unav o idab le. Th is concern is reflected in a number of Energy Surveys based on statistical data collected fro m various industrial sectors conducted by individual countries.",
+      "processed_text": "Energy Consumption in Indian Non-Ferrous Industries: Need for Bench Marking of Data\n\nBeing an energy-intensive industry, the energy usage pattern in the non-ferrous metal industry merits close observation with the intention to bring down specific energy consumption for all metals. United Nations Industrial Development Organization (UNIDO) has taken up extensive programmes for international benchmarking, based on data available from individual industries of various countries. Major producers of non-ferrous metals across the globe have initiated measures to reduce energy consumption per unit weight of product at important production steps and have gained substantial benefits. Adoption of superior technology has been shown to also mitigate emission of toxic gases. Extensive Reports and Reviews, particularly from the European Union countries and organizations such as International Alumin ium Institute, have made available extensive verifiable data on the energy usage by the member countries. However, although the non-ferrous metal sector in India has been on expansion mode, the industry in general is reluctant to publish data on energy usage in various plants and measures to mitigate emissions. The actions of concerned government agencies in this direction are neither transparent nor available in public domain. Extensive and verifiable data for each step of production can identify Best Practice Technology (BPT) as a first step, based on which subsequently benchmarking standards for energy consumption can be arrived at.\n\n\nIntroduction\nThere has been growing global concern on the rise in energy consumption in industrial sectors in particular, and the resulting adverse impact on environment. With current industrial growth average temperature of earth's surface is expect ed to rise by 2°C by 2030 and th e associat ed un des irab le effects are unav o idab le. Th is concern is reflected in a number of Energy Surveys based on statistical data collected fro m various industrial sectors conducted by individual countries.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 364
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "55617605",
+        "source": "s2orc/train",
+        "created": "2013-01-07T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 23,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Students’ Continuance Intention to Experience Virtual and Remote Labs in Engineering and Scientific Education\n\n— Virtual and Remote Labs (VRLs) had been widely used in Engineering and Scientific Education in recent years. The purpose of this study was to explore the students’ satisfaction of VRLs and their continuance intention to experience VRLs in future study. The VRL developed by Unity3D PRO was integrated into an undergraduate course named “Introduction to computer science”. 240 college students from China Three Gorges University took the course and had the virtual and remote laboratory experience for 16 weeks. Students’ satisfaction and continuance intention were investigated by a three-part questionnaire based on the Expectation-Confirmation Model and Flow Theory. SPSS 19.0 was used for the quantitative analysis. The results indicated that the flow experience of students in VRL was at general level while the female students’ perception of flow was higher than the males. Correlation analysis found that the flow experience had an extremely significant correlation with the students’ perceived usefulness, confirmation, satisfaction and continuous intention. Stepwise regression analysis found that flow experience, perceived usefulness and satisfaction were all positive predictor of the students’ continuance intention. Finally, some sug-gestions for integrating VRLs in engineering and scientific education were provided.\n\n\nIntroduction\nAs we all know, the experimentation played an important role in engineering and scientific education. With the rapid development of information and technology, new types of labs based on computer were emerging. According to the difference of experimentation environments, there were four types of labs: hands-on lab, a mono-user virtual lab, remote lab and multi-user virtual lab [1]. In the traditional hands-on lab, all the experimental resources were local accessed and the environments were real. In the mono-user virtual lab, the experimentation interface worked on a simulated, virtual and physically non-existent resource and the whole environment was software-simulated.",
+      "processed_text": "Students’ Continuance Intention to Experience Virtual and Remote Labs in Engineering and Scientific Education\n\n— Virtual and Remote Labs (VRLs) had been widely used in Engineering and Scientific Education in recent years. The purpose of this study was to explore the students’ satisfaction of VRLs and their continuance intention to experience VRLs in future study. The VRL developed by Unity3D PRO was integrated into an undergraduate course named “Introduction to computer science”. 240 college students from China Three Gorges University took the course and had the virtual and remote laboratory experience for 16 weeks. Students’ satisfaction and continuance intention were investigated by a three-part questionnaire based on the Expectation-Confirmation Model and Flow Theory. SPSS 19.0 was used for the quantitative analysis. The results indicated that the flow experience of students in VRL was at general level while the female students’ perception of flow was higher than the males. Correlation analysis found that the flow experience had an extremely significant correlation with the students’ perceived usefulness, confirmation, satisfaction and continuous intention. Stepwise regression analysis found that flow experience, perceived usefulness and satisfaction were all positive predictor of the students’ continuance intention. Finally, some sug-gestions for integrating VRLs in engineering and scientific education were provided.\n\n\nIntroduction\nAs we all know, the experimentation played an important role in engineering and scientific education. With the rapid development of information and technology, new types of labs based on computer were emerging. According to the difference of experimentation environments, there were four types of labs: hands-on lab, a mono-user virtual lab, remote lab and multi-user virtual lab [1]. In the traditional hands-on lab, all the experimental resources were local accessed and the environments were real. In the mono-user virtual lab, the experimentation interface worked on a simulated, virtual and physically non-existent resource and the whole environment was software-simulated.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 385
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "203707635",
+        "source": "s2orc/train",
+        "created": "2019-09-16T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 24,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "A mutation affecting basal body duplication and cell shape in Paramecium.\n\nThe thermosensitive mutant sm19 of Paramecium tetraurelia undergoes a progressive reduction in cell length and basal body number over successive divisions at the nonpermissive temperature of 35 degrees C. In spite of these defects, sm19 cells retain the same generation time as wild-type cells at 35 degrees C. Cytological observations at both electron and light microscopy levels reveal no other perturbation than the rarefaction of basal bodies and the rare (3%) absence of one or two microtubules in basal bodies or ciliary axonemes. The temperature- sensitive period, during the last 30 min of the cell cycle, corresponds to the phase of basal body duplication. Upon transfer back to the permissive temperature, all basal bodies are normally duplicated. The mutational defect is transiently restored by microinjection of wild- type cytoplasm or of a soluble proteic fraction from wild-type cell homogenates. Altogether, the cytological and physiological data support the conclusion that the sm19+ gene codes for a diffusible product required for the initiation of basal body duplication and would thus be the first identified gene involved in this process. Our data also indicate that in Paramecium basal body number is not coupled with control of the cell cycle, but helps determine the shape of the cell via the organization of the cytoskeleton.\n\nAbstract. The thermosensitive mutant sm19 of Paramecium tetraurelia undergoes a progressive reduction in cell length and basal body number over successive divisions at the nonpermissive temperature of 35°C. In spite of these defects, sin19 cells retain the same generation time as wild-type cells at 35°C.",
+      "processed_text": "A mutation affecting basal body duplication and cell shape in Paramecium.\n\nThe thermosensitive mutant sm19 of Paramecium tetraurelia undergoes a progressive reduction in cell length and basal body number over successive divisions at the nonpermissive temperature of 35 degrees C. In spite of these defects, sm19 cells retain the same generation time as wild-type cells at 35 degrees C. Cytological observations at both electron and light microscopy levels reveal no other perturbation than the rarefaction of basal bodies and the rare (3%) absence of one or two microtubules in basal bodies or ciliary axonemes. The temperature- sensitive period, during the last 30 min of the cell cycle, corresponds to the phase of basal body duplication. Upon transfer back to the permissive temperature, all basal bodies are normally duplicated. The mutational defect is transiently restored by microinjection of wild- type cytoplasm or of a soluble proteic fraction from wild-type cell homogenates. Altogether, the cytological and physiological data support the conclusion that the sm19+ gene codes for a diffusible product required for the initiation of basal body duplication and would thus be the first identified gene involved in this process. Our data also indicate that in Paramecium basal body number is not coupled with control of the cell cycle, but helps determine the shape of the cell via the organization of the cytoskeleton.\n\nAbstract. The thermosensitive mutant sm19 of Paramecium tetraurelia undergoes a progressive reduction in cell length and basal body number over successive divisions at the nonpermissive temperature of 35°C. In spite of these defects, sin19 cells retain the same generation time as wild-type cells at 35°C.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 359
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "17016215",
+        "source": "s2orc/train",
+        "created": "1987-03-01T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 25,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Structural basis for the neutralization and specificity of Staphylococcal enterotoxin B against its MHC Class II binding site\n\nStaphylococcal enterotoxin (SE) B is among the potent toxins produced by Staphylococcus aureus that cause toxic shock syndrome (TSS), which can result in multi-organ failure and death. Currently, neutralizing antibodies have been shown to be effective immunotherapeutic agents against this toxin, but the structural basis of the neutralizing mechanism is still unknown. In this study, we generated a neutralizing monoclonal antibody, 3E2, against SEB, and analyzed the crystal structure of the SEB-3E2 Fab complex. Crystallographic analysis suggested that the neutralizing epitope overlapped with the MHC II molecule binding site on SEB, and thus 3E2 could inhibit SEB function by preventing interaction with the MHC II molecule. Mutagenesis studies were done on SEB, as well as the related Staphylococcus aureus toxins SEA and SEC. These studies revealed that tyrosine (Y)46 and lysine (K)71 residues of SEB are essential to specific antibody–antigen recognition and neutralization. Substitution of Y at SEA glutamine (Q)49, which corresponds to SEB Y46, increased both 3E2’s binding to SEA in vitro and the neutralization of SEA in vivo. These results suggested that SEB Y46 is responsible for distinguishing SEB from SEA. These findings may be helpful for the development of antibody-based therapy for SEB-induced TSS.\n\n\nIntroduction\nStaphylococcal enterotoxin B (SEB) is one of the most potent superantigens (SAgs) secreted by Staphylococcus aureus.",
+      "processed_text": "Structural basis for the neutralization and specificity of Staphylococcal enterotoxin B against its MHC Class II binding site\n\nStaphylococcal enterotoxin (SE) B is among the potent toxins produced by Staphylococcus aureus that cause toxic shock syndrome (TSS), which can result in multi-organ failure and death. Currently, neutralizing antibodies have been shown to be effective immunotherapeutic agents against this toxin, but the structural basis of the neutralizing mechanism is still unknown. In this study, we generated a neutralizing monoclonal antibody, 3E2, against SEB, and analyzed the crystal structure of the SEB-3E2 Fab complex. Crystallographic analysis suggested that the neutralizing epitope overlapped with the MHC II molecule binding site on SEB, and thus 3E2 could inhibit SEB function by preventing interaction with the MHC II molecule. Mutagenesis studies were done on SEB, as well as the related Staphylococcus aureus toxins SEA and SEC. These studies revealed that tyrosine (Y)46 and lysine (K)71 residues of SEB are essential to specific antibody–antigen recognition and neutralization. Substitution of Y at SEA glutamine (Q)49, which corresponds to SEB Y46, increased both 3E2’s binding to SEA in vitro and the neutralization of SEA in vivo. These results suggested that SEB Y46 is responsible for distinguishing SEB from SEA. These findings may be helpful for the development of antibody-based therapy for SEB-induced TSS.\n\n\nIntroduction\nStaphylococcal enterotoxin B (SEB) is one of the most potent superantigens (SAgs) secreted by Staphylococcus aureus.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 374
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "35217165",
+        "source": "s2orc/train",
+        "created": "2014-01-01T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 26,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "OGLE-2002-BLG-360: from a gravitational microlensing candidate to an overlooked red transient\n\nOGLE-2002-BLG-360 was discovered as a microlensing candidate by the OGLE-III project. The subsequent light curve however clearly showed that the brightening of the object could not have resulted from the gravitational microlensing phenomenon. We aim to explain the nature of OGLE-2002-BLG-360 and its eruption observed in 2002--2006. The observational data primarily come from the archives of the OGLE project, which monitored the object in 2001--2009. The archives of the MACHO and MOA projects also provided us with additional data obtained in 1995--99 and 2000--2005, respectively. These data allowed us to analyse the light curve of the object during its eruption, as well as the potential variability of its progenitor. In the archives of several infrared surveys, namely 2MASS, MSX, Spitzer, AKARI, WISE, and VVV, we found measurements of the object, which allowed us to study the spectral energy distribution (SED) of the object. We constructed a simple model of a star surrounded by a dusty envelope, which was used to interpret the observed SED. Our analysis of the data clearly shows that OGLE-2002-BLG-360 was most probably a red transient, i.e. an object similar in nature to V838 Mon, whose eruption was observed in 2002. The SED in all phases, i.e. progenitor, eruption, and remnant, was dominated by infrared emission, which we interpret as evidence of dust formation in an intense mass outflow. Since 2009 the object has been completely embedded in dust.",
+      "processed_text": "OGLE-2002-BLG-360: from a gravitational microlensing candidate to an overlooked red transient\n\nOGLE-2002-BLG-360 was discovered as a microlensing candidate by the OGLE-III project. The subsequent light curve however clearly showed that the brightening of the object could not have resulted from the gravitational microlensing phenomenon. We aim to explain the nature of OGLE-2002-BLG-360 and its eruption observed in 2002--2006. The observational data primarily come from the archives of the OGLE project, which monitored the object in 2001--2009. The archives of the MACHO and MOA projects also provided us with additional data obtained in 1995--99 and 2000--2005, respectively. These data allowed us to analyse the light curve of the object during its eruption, as well as the potential variability of its progenitor. In the archives of several infrared surveys, namely 2MASS, MSX, Spitzer, AKARI, WISE, and VVV, we found measurements of the object, which allowed us to study the spectral energy distribution (SED) of the object. We constructed a simple model of a star surrounded by a dusty envelope, which was used to interpret the observed SED. Our analysis of the data clearly shows that OGLE-2002-BLG-360 was most probably a red transient, i.e. an object similar in nature to V838 Mon, whose eruption was observed in 2002. The SED in all phases, i.e. progenitor, eruption, and remnant, was dominated by infrared emission, which we interpret as evidence of dust formation in an intense mass outflow. Since 2009 the object has been completely embedded in dust.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 363
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "55036605",
+        "source": "s2orc/train",
+        "created": "2013-04-05T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 27,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Agent Orange and Cancer: An Overview for Clinicians\n\nApproximately 3 million Americans served in the armed forces in Vietnam during the Vietnam War. Some of them (as well as some Vietnamese combatants and civilians, and members of the armed forces of other nations) were exposed to defoliant mixtures, including Agent Orange. Evidence suggests some lasting health effects from these exposures, including certain cancers. This article reviews the evidence on cancer risk after Agent Orange exposure. Data sources include studies of Vietnam veterans, workers occupationally exposed to herbicides or dioxins (since dioxins contaminated the herbicide mixtures used in Vietnam), and Vietnamese populations. The article then reviews clinical issues that arise when caring for cancer patients who may have sustained Agent Orange exposure, or others concerned about such exposure to Agent Orange, such as available benefits programs and sources of information and counseling.\n\n\nINTRODUCTION\nApproximately 3 million Americans served in the armed forces in Vietnam during the 1960s and early 1970s, the time of the Vietnam War. During that time, the military applied large amounts of defoliant mixtures, including so-called Agent Orange, with resultant exposure of some troops. To this day, three decades after US forces withdrew from Vietnam, questions remain about the lasting health consequences, including cancer risk, of those exposures among veterans. As the veteran population ages, and as epidemiologic studies continue, further evidence continues to emerge. Most recently, in early 2003, a new conclusion was reached: that Agent Orange exposure is associated with chronic lymphocytic leukemia among veterans. This decision triggered various benefits for exposed veterans with that disease.\nThis article offers a brief overview of the health evidence on Agent Orange and cancer, to help clinicians serve Vietnam veteran patients and their family members.",
+      "processed_text": "Agent Orange and Cancer: An Overview for Clinicians\n\nApproximately 3 million Americans served in the armed forces in Vietnam during the Vietnam War. Some of them (as well as some Vietnamese combatants and civilians, and members of the armed forces of other nations) were exposed to defoliant mixtures, including Agent Orange. Evidence suggests some lasting health effects from these exposures, including certain cancers. This article reviews the evidence on cancer risk after Agent Orange exposure. Data sources include studies of Vietnam veterans, workers occupationally exposed to herbicides or dioxins (since dioxins contaminated the herbicide mixtures used in Vietnam), and Vietnamese populations. The article then reviews clinical issues that arise when caring for cancer patients who may have sustained Agent Orange exposure, or others concerned about such exposure to Agent Orange, such as available benefits programs and sources of information and counseling.\n\n\nINTRODUCTION\nApproximately 3 million Americans served in the armed forces in Vietnam during the 1960s and early 1970s, the time of the Vietnam War. During that time, the military applied large amounts of defoliant mixtures, including so-called Agent Orange, with resultant exposure of some troops. To this day, three decades after US forces withdrew from Vietnam, questions remain about the lasting health consequences, including cancer risk, of those exposures among veterans. As the veteran population ages, and as epidemiologic studies continue, further evidence continues to emerge. Most recently, in early 2003, a new conclusion was reached: that Agent Orange exposure is associated with chronic lymphocytic leukemia among veterans. This decision triggered various benefits for exposed veterans with that disease.\nThis article offers a brief overview of the health evidence on Agent Orange and cancer, to help clinicians serve Vietnam veteran patients and their family members.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 359
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "33647665",
+        "source": "s2orc/train",
+        "created": "2003-07-01T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 28,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "The Effect of Mulch types with Dose of N, P, and K Fertilizer in Summed Dominan ratio and biomass weed Arabica (Coffea Arabica L.) Coffee in Indonesia\n\nThis research was compiled based on Factorial Randomized Group Design (RBD) consisting of 2 factors with 3 groups to obtain 36 experimental units. Each unit consists of 12 plants, 3 plants are taken as samples, so that 432 plants in total with 144 plants as samples. The first fator is the treatment of various types of mulch with 4 levels, namely A1 = no mulch, A2 = mulch rice husk, A3 = mulch banana stem and A4 = black silver plastic mulch. The second factor is the treatment of N, P and K anoragnik fertilizer with 3 levels, namely B1 = 15 g N, 15 g P2O5, 15 g K2O, B2 = 20 g N, 20 g P2O5, 20 g K2O and B3 = 25 g N, 25 g P2O5, 25 g K2O. The results of the study that the treatment of various types of mulch showed the dominant weeds in the cultivation of Arabica coffee in Indonesia was Borreria alata, followed by Elausine indica and Ageratum conyzoides. While the lowest weed biomass was obtained in black silver plastic mulch or N, P and K 15g: 15g: 15g. Keywords— Weed, SDR, Biomass Weed.\n\n\nI. INTRODUCTION\nCoffee is one of the plantation commodities that has its own appeal, various processed coffee products create a taste and aroma that is attractive to fans. Coffee is also one of the mainstay commodities for export-producing estates and a source of income for farmers in Indonesia.",
+      "processed_text": "The Effect of Mulch types with Dose of N, P, and K Fertilizer in Summed Dominan ratio and biomass weed Arabica (Coffea Arabica L.) Coffee in Indonesia\n\nThis research was compiled based on Factorial Randomized Group Design (RBD) consisting of 2 factors with 3 groups to obtain 36 experimental units. Each unit consists of 12 plants, 3 plants are taken as samples, so that 432 plants in total with 144 plants as samples. The first fator is the treatment of various types of mulch with 4 levels, namely A1 = no mulch, A2 = mulch rice husk, A3 = mulch banana stem and A4 = black silver plastic mulch. The second factor is the treatment of N, P and K anoragnik fertilizer with 3 levels, namely B1 = 15 g N, 15 g P2O5, 15 g K2O, B2 = 20 g N, 20 g P2O5, 20 g K2O and B3 = 25 g N, 25 g P2O5, 25 g K2O. The results of the study that the treatment of various types of mulch showed the dominant weeds in the cultivation of Arabica coffee in Indonesia was Borreria alata, followed by Elausine indica and Ageratum conyzoides. While the lowest weed biomass was obtained in black silver plastic mulch or N, P and K 15g: 15g: 15g. Keywords— Weed, SDR, Biomass Weed.\n\n\nI. INTRODUCTION\nCoffee is one of the plantation commodities that has its own appeal, various processed coffee products create a taste and aroma that is attractive to fans. Coffee is also one of the mainstay commodities for export-producing estates and a source of income for farmers in Indonesia.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 395
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "91272065",
+        "source": "s2orc/train",
+        "created": "2019-01-14T00:00:00.000Z",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 29,
+      "domain": "scientific_abstracts",
+      "model_type": "human",
+      "model_id": "allenai/peS2o",
+      "raw_text": "Developmental biology teaching - the importance of a practical approach\n\nThe huge growth in knowledge in many areas of biological sciences over the past few decades has created a major dilemma for those of us in higher education, for not only must we adequately and efficiently convey these new facts and concepts to our students, we must also ensure that they understand and appreciate them. The field of developmental biology has witnessed such a massive growth in knowledge since the mid-1980s, driven mainly by advances in cell and molecular biology, and the development of new imaging techniques and tools. Ensuring that students fully appreciate the four-dimensional nature of embryonic development and morphogenesis is a particular issue, and one that I argue can only be properly learned via direct exposure to embryos via laboratory practicals.\n\nDevelopmental biology is a subject with a long and rich history, and also one in which there have been tremendous and rapid advances over the past few decades. Indeed, it has recently been suggested that these advances, especially those in genetics and genomics and cell (particularly stem cell) biology, have been so great as to require a fundamental shift in developmental biology itself (St Johnstone, 2015). The British Society for Developmental Biology (BSDB) has twice in recent years considered renaming itself the \"British Society of Developmental and Stem Cell Biology\" (Stem Cells in Developmental Biology: a debate at the BSDB) and the flagship journal Development made a conscious effort to \"…become an important player in the stem cell field\" (Pourquié, 2012). Regardless of these apparent insecurities and image problems, the undoubted growth in knowledge regarding the embryonic development of an evergrowing number of species and the associated explosion of new facts and concepts, together with an extensive historical body of work, raises the issue of how best to convey these facts and concepts to undergraduate students.",
+      "processed_text": "Developmental biology teaching - the importance of a practical approach\n\nThe huge growth in knowledge in many areas of biological sciences over the past few decades has created a major dilemma for those of us in higher education, for not only must we adequately and efficiently convey these new facts and concepts to our students, we must also ensure that they understand and appreciate them. The field of developmental biology has witnessed such a massive growth in knowledge since the mid-1980s, driven mainly by advances in cell and molecular biology, and the development of new imaging techniques and tools. Ensuring that students fully appreciate the four-dimensional nature of embryonic development and morphogenesis is a particular issue, and one that I argue can only be properly learned via direct exposure to embryos via laboratory practicals.\n\nDevelopmental biology is a subject with a long and rich history, and also one in which there have been tremendous and rapid advances over the past few decades. Indeed, it has recently been suggested that these advances, especially those in genetics and genomics and cell (particularly stem cell) biology, have been so great as to require a fundamental shift in developmental biology itself (St Johnstone, 2015). The British Society for Developmental Biology (BSDB) has twice in recent years considered renaming itself the \"British Society of Developmental and Stem Cell Biology\" (Stem Cells in Developmental Biology: a debate at the BSDB) and the flagship journal Development made a conscious effort to \"…become an important player in the stem cell field\" (Pourquié, 2012). Regardless of these apparent insecurities and image problems, the undoubted growth in knowledge regarding the embryonic development of an evergrowing number of species and the associated explosion of new facts and concepts, together with an extensive historical body of work, raises the issue of how best to convey these facts and concepts to undergraduate students.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 377
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/peS2o",
+        "config": "v2",
+        "doc_id": "14534205",
+        "source": "s2orc/train",
+        "created": "2015-05-26T00:00:00.000Z",
+        "was_truncated": true
+      }
+    }
+  ]
+}

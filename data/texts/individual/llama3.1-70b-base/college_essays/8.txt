@@ -1,0 +1,17 @@
+of the sample is 56 years, which shows the median age of the respondents.
+
+Central Tendency and Dispersion Measures
+
+Introduction
+
+In research, it is important to understand and be able to differentiate measures of central tendency from measures of dispersion. These measures can be calculated using various formulas with the use of a calculator. Further, use of statistical software such as SPSS, R, Excel and others can help one to calculate the measures within a short time. This paper will explore how to use SPSS to calculate measures of central tendency and dispersion.
+
+What is a Measure of Central Tendency?
+
+Measures of central tendency are the characteristics of a probability distribution used to provide summary description of the set of data. There are three commonly used measures of central tendency, namely; mean, median and mode.
+
+The mean, also called an average, is the most commonly used measure of central tendency. It is calculated by summing up all the values in the data set and dividing the sum by the total number of the items in the data set. For instance, when trying to compute the age of a population using the mean, we will first sum up the age of all the people in the data set and divide the sum by the total number of the people (Shrum, 2011, p. 18).
+
+For example, suppose there are 5 people in the sample where their ages are 45, 34, 67, 34 and 65 years, respectively. To find their mean age, we will first sum up their ages i.e., 245 years, and then divide the sum with the total number of people, which is 5 people, giving us 49 years. Therefore, the mean age is 49 years.
+
+The median is the middle score when all the values in the data set are arranged in a sequence from the lowest to highest or vice versa.

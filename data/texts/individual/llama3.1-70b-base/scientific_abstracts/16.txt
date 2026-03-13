@@ -1,0 +1,20 @@
+the sg model on the cylinder using the renormalization - group ( rg ) equations proposed by m . 
+ the sg model on the cylinder has a symmetry which may imply a phase transition . 
+ we apply the rg equations to this model , and obtain the critical coupling of the phase transition . 
+ we estimate the temperature dependence of the critical coupling using the correspondence with the topological theory . 
+ i am grateful to m . 
+ hori , who sent me preprint [ 7 ] , and with whom i discussed it . 
+ my thanks are also due to h . 
+ for correspondence and discussions , and to h . 
+ it is a pleasure to thank h . 
+ as far as i know , , , and belong to the soryo group and this experiment was completed on the soryo paper , and has been published in j . 
+ we constructed a cylindrical domain wall in an adjoint scalar field using the monte carlo method . 
+ we tried to extract the effective gauge coupling , using the monte carlo method . 
+ we determined the effective gauge coupling in the large - x region . 
+ and we found that in the large x region , the gauge theory is in the confining phase . 
+ as you pointed out , i think many people use monte carlo simulations to calculate some qft problems . 
+ and why do you think they use a computer for monte carlo simulations ? 
+ a . 
+ i think they use a computer for monte carlo simulations because it is very difficult to calculate things exactly . 
+ i think they use a computer for monte carlo simulations because it is more efficient than manual calculations . 
+ a monte carlo simulation is an approximation method that allows one to calculate a quantity without having to calculate all the possibilities , and a monte carlo simulation would use this property to be more efficient than manual calculations .

@@ -1,0 +1,12 @@
+radiative zone to shrink while the central convection zone grows , until they meet and merge into one deep convective zone . 
+ thereafter the core remains fully convective and the convective envelope retreats towards the surface . 
+ this process , when thought to have occurred in the past , has been associated with a step in the lithium abundances observed in the halo stars , the so - called Spite plateau . 
+ we have modeled this process using a full stellar evolution code and have found that the growth of the convective core is not a smooth process , but proceeds in a series of minor stellar catastrophes where the H2 abundance drops discontinuously at the point of merger . 
+ during these dips , a drop in the convective efficiency causes the core to temporarily retreat . 
+ this cyclic process continues for about half a million years until the abundance of @xmath1 is so depleted that the radiative region disappears . 
+ What caused the catastrophe that happened after the merger of the 2 zones ?
+ A. After the merger , the @xmath0 grew .
+ B. After the merger , there was a decrease in @xmath1 in the core .
+ C. After the merger , the H2 abundance increased .
+ D. None of the above choices .
+ E. After the merger , the radiative zone grew .

@@ -1,0 +1,20 @@
+paren_string = paren_string.replace(" ", "")
+    res = []
+    item = ""
+    open_paren = 0
+    for char in paren_string:
+        item += char
+        if char == '(':
+            open_paren += 1
+        if char == ')':
+            open_paren -= 1
+            if open_paren == 0:
+                res.append(item)
+                item = ""
+    return res
+
+
+if __name__ == '__main__':
+    import doctest
+
+    doctest.testmod()

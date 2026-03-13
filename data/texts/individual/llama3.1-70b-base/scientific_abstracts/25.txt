@@ -1,0 +1,15 @@
+) , the galaxy 's rotation curve , and the ionized gas in the two supergiant h@xmath2 regions ( sh2rs ) hh and k . 
+ the global h@xmath0 and [ ] velocity fields look nearly identical . 
+ they show overall solid body rotation with average amplitudes of respectively . 
+ the major axes of both fields have an orientation of i.a . 
+ the north - south velocity differences are more than twice as large as those measured for the rotation of the stellar component . 
+ the global velocity field shows some asymmetries , most notably in the north east where there is a region of especially high velocity h@xmath0 and [ ] emission , and in the west where there is a sharp velocity gradient in the h@xmath0 emission . 
+ we find that a circular velocity field of magnitude best approximates the observed kinematics . 
+ we find no evidence for ( neutral ) halo gas with velocities different from the disk . 
+ in total , the dig comprises about 40 \% of the galaxy 's total h@xmath0 luminosity . 
+ and accounts for 80 \% of the dig 's h@xmath0 luminosity . 
+ we argue that there are two possible origins for the dig , stellar photoionization and shock ionization by supernovae and stellar winds . 
+ we favour a scenario in which the latter processes are responsible for a significant fraction of the dig 's ionizing flux . 
+ we analyse the emission line kinematics of hh and k , the most prominent sh2rs in the galaxy . 
+ within hh , the [ ] emission line is observed to be much broader than the h@xmath0 emission line , hinting at the presence of a highly turbulent medium . 
+ the h@xmath0 gas in hh is kinematically distinct from the gas in the vicinity of the giant star forming complex lmc 4 , which is also located in .

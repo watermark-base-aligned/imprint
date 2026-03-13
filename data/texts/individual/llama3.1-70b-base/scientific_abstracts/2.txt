@@ -1,0 +1,4 @@
+using the latest observational data of the cosmic microwave background radiation and supernovae type ia , the best fit values of the mentioned parameters are found to be @xmath1 and @xmath0 respectively . 
+ with this results , the equation of state parameter can cross the phantom divide line @xmath2 today , the coincidence problem can be alleviated , and the big rip singularity can be avoided . 
+ it is found that as long as a very small but positive viscosity appears , the universe with an initial isotropic state will evolve to the same final state regardless of its initial anisotropic value . 
+ this result is consistent with the cosmic no - hair theorem .

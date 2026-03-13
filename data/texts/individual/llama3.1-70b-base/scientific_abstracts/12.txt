@@ -1,0 +1,4 @@
+in the $ lmc $ , and m - star $ tfs $ are similarly constant with metallicity . 
+ observations of stars at a range of @xmath0 may well be key to distinguishing between competing models of dust - driven winds . 
+ the @xmath0 dependence of dust - driven mass loss may also explain the ubiquity of carbon - star $ atrs $ in metal - poor populations . 
+ dust - driven winds thus appear more viable than pulsation for stars with $ t $ of the order of $ 3000 $ @xmathk .

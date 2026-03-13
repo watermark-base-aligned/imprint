@@ -1,0 +1,25 @@
+[project]
+name = "alignment-watermark"
+version = "0.1.0"
+description = "Testing whether alignment acts as an implicit watermark for AI text detection"
+requires-python = ">=3.10"
+dependencies = [
+    "datasets>=2.14.0,<3.0.0",
+    "transformers>=4.40.0",
+    "tiktoken>=0.7.0",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0.0",
+    "tqdm>=4.66.0",
+    "huggingface-hub>=0.24.0",
+    "modal>=0.66.0",
+    "requests>=2.31.0",
+    "openai>=1.0.0",
+    "vllm>=0.6.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["scripts"]

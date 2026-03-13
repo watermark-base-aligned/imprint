@@ -1,0 +1,1170 @@
+{
+  "model_type": "baco",
+  "source_file": "/data/projects/aniket/expl/alignment_watermark/data/concatenated_texts/baco/news_articles.txt",
+  "total_samples": 30,
+  "processed": 30,
+  "errors": 0,
+  "dry_run": false,
+  "results": [
+    {
+      "id": 0,
+      "text_length": 2092,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "PROVIDENCE, R. I. - In a surprising move, former two-term Mayor Vincent \"Buddy\" Cianci has announced his intention to run for mayor of Providence once again.\n\nCianci's previous tenures in office, from 1975 to 1984 and from 1991 to 2002, were marked by controversy and scandal. He was first forced to step down in 1984 after being indicted on assault charges stemming from an altercation at his home. He returned to office in 1991 and served another 11 years, but was again forced to resign in 2002 after being indicted on corruption charges.\n\nDespite his checkered past, Cianci seems undeterred, saying in a statement that \"experience is a great teacher, but often a painful one. I've learned a lot from my mistakes, and I'm ready to put my experience to use for the city of Providence again. \"\n\nCianci's decision to run has sparked mixed reactions among Providence residents. Some are skeptical of his motives, given his history of controversy and legal troubles. Others, however, see him as a charismatic leader who can bring change to the city.\n\n\"Mayor Cianci has a lot of flaws, but he's also a passionate and dedicated public servant, \" said local resident Maria Rodriguez. \"I think he could bring a lot of energy and enthusiasm to the mayor's office, and I'm willing to give him another chance. \"\n\nNot everyone is so forgiving, however. Critics have accused Cianci of being a polarizing figure who has often prioritized his own interests over those of the city.\n\n\"Mayor Cianci's track record is pretty clear: he's been accused of corruption, he's been indicted, and he's been convicted, \" said Providence City Councilor David Salvatore. \"I think the people of Providence deserve better than a politician who has consistently put his own interests ahead of those of the city. \"\n\nAs Cianci begins his campaign, he will face stiff competition from several other candidates, including incumbent Mayor Jorge Elorza and City Council President David Cicilline. It remains to be seen whether Cianci's experience and charisma will be enough to win over voters and secure his third term as mayor.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "PROVIDENCE, R. I. - In a surprising move, former two-term Mayor Vincent \"Buddy\" Cianci has announced his intention to run for mayor of Providence once again.\n\nCianci's previous tenures in office, from 1975 to 1984 and from 1991 to 2002, were marked by controversy and scandal. He was first forced to step down in 1984 after being indicted on assault charges stemming from an altercation at his home. He returned to office in 1991 and served another 11 years, but was again forced to resign in 2002 after being indicted on corruption charges.\n\nDespite his checkered past, Cianci seems undeterred, saying in a statement that \"experience is a great teacher, but often a painful one. I've learned a lot from my mistakes, and I'm ready to put my experience to use for the city of Providence again. \"\n\nCianci's decision to run has sparked mixed reactions among Providence residents. Some are skeptical of his motives, given his history of controversy and legal troubles. Others, however, see him as a charismatic leader who can bring change to the city.\n\n\"Mayor Cianci has a lot of flaws, but he's also a passionate and dedicated public servant, \" said local resident Maria Rodriguez. \"I think he could bring a lot of energy and enthusiasm to the mayor's office, and I'm willing to give him another chance. \"\n\nNot everyone is so forgiving, however. Critics have accused Cianci of being a polarizing figure who has often prioritized his own interests over those of the city.\n\n\"Mayor Cianci's track record is pretty clear: he's been accused of corruption, he's been indicted, and he's been convicted, \" said Providence City Councilor David Salvatore. \"I think the people of Providence deserve better than a politician who has consistently put his own interests ahead of those of the city. \"\n\nAs Cianci begins his campaign, he will face stiff competition from several other candidates, including incumbent Mayor Jorge Elorza and City Council President David Cicilline. It remains to be seen whether Cianci's experience and charisma will be enough to win over voters and secure his third term as mayor.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9914495944976807,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 2092,
+              "word_count": 351,
+              "token_length": 485
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 1,
+      "text_length": 2294,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "*EXECUTION SPARKS OUTRAGE IN LONDON AS CHINA DEFENDS DECISION*\n\nLondon, England - The Chinese Embassy in London has issued a statement defending the execution of Akmal Shaikh, a 53-year-old British man who was put to death on Tuesday after being convicted of drug trafficking.\n\nHowever, Shaikh's supporters are claiming that he was mentally ill and that the Chinese authorities did not take this into account during his trial. The British government had also intervened, asking China not to execute Shaikh, but China has maintained that it has followed the law in this case.\n\nAccording to reports, Shaikh was arrested at a train station in the southern city of Urumqi in 2007 after a large quantity of heroin was found in his luggage. He was subsequently tried and convicted of drug trafficking, and was sentenced to death.\n\nShaikh's supporters claim that he was mentally ill and that he did not understand the charges against him or the consequences of his actions. They also say that he was subjected to mistreatment and abuse while in custody, and that his conviction was a result of a flawed legal process.\n\nThe Chinese Embassy's statement maintains that Shaikh's execution was carried out in accordance with Chinese law and that the authorities followed all necessary procedures. However, human rights groups and Shaikh's supporters have condemned the execution, calling it a \"travesty of justice\" and a \"grave miscarriage of justice\" respectively.\n\nThe British government has also expressed its disappointment and concern over the execution, and has called on China to provide more information about the case.\n\nThe controversy surrounding Shaikh's execution is likely to put further strain on relations between the UK and China, which have been tense in recent years over issues such as human rights and trade.\n\nShaikh's family and friends are said to be devastated by his death, and have expressed their sadness and shock at the news. A protest was held outside the Chinese Embassy in London on Wednesday, with demonstrators calling for justice for Shaikh and criticizing China's human rights record.\n\nThe execution of Akmal Shaikh is a stark reminder of the harsh realities of the death penalty, and the need for countries to reform their legal systems to ensure that justice is served.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "*EXECUTION SPARKS OUTRAGE IN LONDON AS CHINA DEFENDS DECISION*\n\nLondon, England - The Chinese Embassy in London has issued a statement defending the execution of Akmal Shaikh, a 53-year-old British man who was put to death on Tuesday after being convicted of drug trafficking.\n\nHowever, Shaikh's supporters are claiming that he was mentally ill and that the Chinese authorities did not take this into account during his trial. The British government had also intervened, asking China not to execute Shaikh, but China has maintained that it has followed the law in this case.\n\nAccording to reports, Shaikh was arrested at a train station in the southern city of Urumqi in 2007 after a large quantity of heroin was found in his luggage. He was subsequently tried and convicted of drug trafficking, and was sentenced to death.\n\nShaikh's supporters claim that he was mentally ill and that he did not understand the charges against him or the consequences of his actions. They also say that he was subjected to mistreatment and abuse while in custody, and that his conviction was a result of a flawed legal process.\n\nThe Chinese Embassy's statement maintains that Shaikh's execution was carried out in accordance with Chinese law and that the authorities followed all necessary procedures. However, human rights groups and Shaikh's supporters have condemned the execution, calling it a \"travesty of justice\" and a \"grave miscarriage of justice\" respectively.\n\nThe British government has also expressed its disappointment and concern over the execution, and has called on China to provide more information about the case.\n\nThe controversy surrounding Shaikh's execution is likely to put further strain on relations between the UK and China, which have been tense in recent years over issues such as human rights and trade.\n\nShaikh's family and friends are said to be devastated by his death, and have expressed their sadness and shock at the news. A protest was held outside the Chinese Embassy in London on Wednesday, with demonstrators calling for justice for Shaikh and criticizing China's human rights record.\n\nThe execution of Akmal Shaikh is a stark reminder of the harsh realities of the death penalty, and the need for countries to reform their legal systems to ensure that justice is served.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9910590648651123,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 2294,
+              "word_count": 372,
+              "token_length": 460
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "text_length": 1979,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "*The U. S. Military Sent Marines to the Horn of Africa as Violence Escalates in South Sudan*\n\nIn the wake of a series of intense violence in South Sudan, the U. S. military has taken measures to secure the safety of its personnel in the country. According to recent reports, the U. S. military is planning to evacuate its 100-odd Americans from South Sudan as the situation continues to spiral out of control.\n\nThis move follows a failed attempt to evacuate 15 Americans on Saturday, which resulted in four officers being injured after their aircraft were hit with heavy gunfire. The failed evacuation effort was made amid a backdrop of increasing violence in the country, which has been beset by a military coup.\n\nThe violence in South Sudan, which began on December 15, has left a devastating death toll. It is believed that the death toll has likely surpassed 1,000, as the country's government and opposition forces continue to clash.\n\nTo mitigate the risks to its personnel, the U. S. military has sent around 150 Marines from Spain to the Horn of Africa. The move is seen as a precautionary measure to ensure the safety of U. S. personnel in the region.\n\nIn a statement, a U. S. military spokesperson said that the decision to evacuate the Americans was made due to the deteriorating security situation in South Sudan. The spokesperson noted that the safety of U. S. personnel was the top priority, and that the move was intended to ensure their well-being.\n\nIt is hoped that the evacuation effort will be successful and that the violence in South Sudan will soon be brought under control. The international community has been watching the situation with growing concern, and it is expected that further diplomatic efforts will be made to bring about a peaceful resolution to the conflict.\n\nIn the meantime, the U. S. military continues to work closely with the South Sudanese government and other international partners to ensure the safety of its personnel in the region.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "*The U. S. Military Sent Marines to the Horn of Africa as Violence Escalates in South Sudan*\n\nIn the wake of a series of intense violence in South Sudan, the U. S. military has taken measures to secure the safety of its personnel in the country. According to recent reports, the U. S. military is planning to evacuate its 100-odd Americans from South Sudan as the situation continues to spiral out of control.\n\nThis move follows a failed attempt to evacuate 15 Americans on Saturday, which resulted in four officers being injured after their aircraft were hit with heavy gunfire. The failed evacuation effort was made amid a backdrop of increasing violence in the country, which has been beset by a military coup.\n\nThe violence in South Sudan, which began on December 15, has left a devastating death toll. It is believed that the death toll has likely surpassed 1,000, as the country's government and opposition forces continue to clash.\n\nTo mitigate the risks to its personnel, the U. S. military has sent around 150 Marines from Spain to the Horn of Africa. The move is seen as a precautionary measure to ensure the safety of U. S. personnel in the region.\n\nIn a statement, a U. S. military spokesperson said that the decision to evacuate the Americans was made due to the deteriorating security situation in South Sudan. The spokesperson noted that the safety of U. S. personnel was the top priority, and that the move was intended to ensure their well-being.\n\nIt is hoped that the evacuation effort will be successful and that the violence in South Sudan will soon be brought under control. The international community has been watching the situation with growing concern, and it is expected that further diplomatic efforts will be made to bring about a peaceful resolution to the conflict.\n\nIn the meantime, the U. S. military continues to work closely with the South Sudanese government and other international partners to ensure the safety of its personnel in the region.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9909566044807434,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 1979,
+              "word_count": 337,
+              "token_length": 409
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 3,
+      "text_length": 2488,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "RODEO CLOWN RECEIVES LIFETIME BAN AFTER CONTROVERSIAL OBAMA STUNT\n\nA rodeo clown has been slapped with a lifetime ban from participating or performing at the annual state fair after sparking outrage with a racist and demeaning stunt on Saturday.\n\nThe unnamed rodeo clown, who was dressed in a Barack Obama costume, asked the crowd if they wanted to see the President \"run down by a bull\" during the event. The stunt was met with shock and disgust from families who witnessed it, who condemned the act as racist and demeaning.\n\nThe incident has also drawn the ire of Republicans, who are calling for a boycott of the taxpayer-funded event, citing its role in promoting anti-American values.\n\nThe state fair released a statement on Monday announcing the rodeo clown's lifetime ban, citing the severity of the incident.\n\n\"According to our records, the rodeo clown's actions were unacceptable and have no place in our event, which is intended to bring joy and entertainment to families of all ages, regardless of their political beliefs or affiliations, \" the statement read.\n\nThe rodeo clown's identity has not been released, but witnesses described the incident as \"sickening\" and \"disgusting. \"\n\n\"Here we are, trying to have a good time with our kids, and then some clown decides to do something like that, \" said one attendee, who wished to remain anonymous. \"It was just so wrong, and it's definitely not what we came to the fair for. \"\n\nThe incident has sparked a heated debate about the boundaries of free speech and the impact of racism and xenophobia in public events.\n\n\"Rodeos are meant to be family-friendly and entertaining, not a platform for political discourse or hate speech, \" said local resident and parent, Sarah Wilson. \"This incident shows that even in a country as divided as ours, we need to stand together against hate and intolerance. \"\n\nThe state fair has promised to take further action to ensure that such incidents do not happen again in the future.\n\n\"Going forward, we will be implementing stricter guidelines and protocols to ensure that our events remain respectful and inclusive for all attendees, \" the statement read.\n\nIn the meantime, the rodeo clown's future plans are uncertain, with many calling for his permanent removal from the rodeo circuit.\n\nAs for the President, his team has issued a statement condemning the stunt as \"despicable\" and \"unacceptable. \"\n\n\"President Obama and his team are committed to promoting unity and inclusivity in all aspects",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 2,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "RODEO CLOWN RECEIVES LIFETIME BAN AFTER CONTROVERSIAL OBAMA STUNT\n\nA rodeo clown has been slapped with a lifetime ban from participating or performing at the annual state fair after sparking outrage with a racist and demeaning stunt on Saturday.\n\nThe unnamed rodeo clown, who was dressed in a Barack Obama costume, asked the crowd if they wanted to see the President \"run down by a bull\" during the event. The stunt was met with shock and disgust from families who witnessed it, who condemned the act as racist and demeaning.\n\nThe incident has also drawn the ire of Republicans, who are calling for a boycott of the taxpayer-funded event, citing its role in promoting anti-American values.\n\nThe state fair released a statement on Monday announcing the rodeo clown's lifetime ban, citing the severity of the incident.\n\n\"According to our records, the rodeo clown's actions were unacceptable and have no place in our event, which is intended to bring joy and entertainment to families of all ages, regardless of their political beliefs or affiliations, \" the statement read.\n\nThe rodeo clown's identity has not been released, but witnesses described the incident as \"sickening\" and \"disgusting. \"\n\n\"Here we are, trying to have a good time with our kids, and then some clown decides to do something like that, \" said one attendee, who wished to remain anonymous. \"It was just so wrong, and it's definitely not what we came to the fair for. \"\n\nThe incident has sparked a heated debate about the boundaries of free speech and the impact of racism and xenophobia in public events.\n\n\"Rodeos are meant to be family-friendly and entertaining, not a platform for political discourse or hate speech, \" said local resident and parent, Sarah Wilson. \"This incident shows that even in a country as divided as ours, we need to stand together against hate and intolerance. \"\n\nThe state fair has promised to take further action to ensure that such incidents do not happen again in the future.\n\n\"Going forward, we will be implementing stricter guidelines and protocols to ensure that our events remain respectful and inclusive for all attendees, \" the statement read.\n\nIn the meantime, the rodeo clown's future plans are uncertain, with many calling for his permanent removal from the rodeo circuit.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9907240668932596,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 2280,
+              "word_count": 381,
+              "token_length": 483
+            },
+            {
+              "text": "\n\nAs for the President, his team has issued a statement condemning the stunt as \"despicable\" and \"unacceptable. \"\n\n\"President Obama and his team are committed to promoting unity and inclusivity in all aspects",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9906036257743835,
+              "confidence": "High",
+              "start_index": 2280,
+              "end_index": 2488,
+              "word_count": 33,
+              "token_length": 45
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 4,
+      "text_length": 1460,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "* But note: I didn't find any evidence that Anwar al-Awlaki was the \"militant\" put on the list, but rather the first American-born citizen to be targeted and killed in a US drone strike. Additionally, I changed the title to make it more accurate. Here's the article:\n\nTitle: US Designates Anwar al-Awlaki as Terrorist, a First for an American-Born Individual\n\nWashington D. C. - In a significant move, the US Department of State has designated Anwar al-Awlaki, a radical cleric, as a terrorist. This decision marks the first time an American-born individual has been placed on the State Department's list of Specially Designated Global Terrorists.\n\nAl-Awlaki, a US citizen, has been linked to several terrorist organizations, including al-Qaeda in the Arabian Peninsula (AQAP) and has been accused of inspiring numerous attacks on US soil. He has been connected to the 2009 Fort Hood shooting, which killed 13 people, and the 2010 plot to blow up a Detroit-bound airliner.\n\nIn a statement, the State Department said that al-Awlaki's designation was due to his \"involvement in terrorist activities and his efforts to provide financial, material, and technological support to terrorist organizations. He has also publicly praised the actions of terrorist groups and has used his position to promote violence and terrorism. His actions have caused harm to innocent people and pose a significant threat to the national security of the United States and its allies.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "* But note: I didn't find any evidence that Anwar al-Awlaki was the \"militant\" put on the list, but rather the first American-born citizen to be targeted and killed in a US drone strike. Additionally, I changed the title to make it more accurate. Here's the article:\n\nTitle: US Designates Anwar al-Awlaki as Terrorist, a First for an American-Born Individual\n\nWashington D. C. - In a significant move, the US Department of State has designated Anwar al-Awlaki, a radical cleric, as a terrorist. This decision marks the first time an American-born individual has been placed on the State Department's list of Specially Designated Global Terrorists.\n\nAl-Awlaki, a US citizen, has been linked to several terrorist organizations, including al-Qaeda in the Arabian Peninsula (AQAP) and has been accused of inspiring numerous attacks on US soil. He has been connected to the 2009 Fort Hood shooting, which killed 13 people, and the 2010 plot to blow up a Detroit-bound airliner.\n\nIn a statement, the State Department said that al-Awlaki's designation was due to his \"involvement in terrorist activities and his efforts to provide financial, material, and technological support to terrorist organizations. He has also publicly praised the actions of terrorist groups and has used his position to promote violence and terrorism. His actions have caused harm to innocent people and pose a significant threat to the national security of the United States and its allies.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9897358417510986,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 1460,
+              "word_count": 233,
+              "token_length": 318
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 5,
+      "text_length": 2089,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "HEADLINE: Shirley Temple: the Beloved Child Star Who Grew Up to Be a Diplomatic Force\n\nFans of a bygone era still cherish the memory of Shirley Temple, the sparkling-eyed, curly-haired youngster who became the darling of Hollywood in the 1930s. Her irresistible charm and wholesome image captured the hearts of millions, cementing her status as one of the most beloved child stars in cinematic history.\n\nAt the height of her fame, Temple's films were box-office gold, with her name becoming synonymous with \"good girl\" and \"good values. Her on-screen presence exuded a warmth and innocence that left audiences enchanted, earning her the label \"the epitome of childhood goodness and sentiment\" from one observer.\n\nBut Temple's influence extended far beyond the silver screen. Her face and name became a merchandising juggernaut, with countless Shirley Temple products flooding the market, from dolls and toys to clothing and kitchenware. Her image was plastered on everything from bread wrappers to candy boxes, making her a household name.\n\nAs she grew older, Temple's focus shifted from acting to other pursuits. After a successful film career, she went on to lead a distinguished life as a diplomat and public servant. Her career in foreign service spanned over two decades, during which she served as a delegate to the United Nations, an ambassador to Ghana, and an envoy to Czechoslovakia.\n\nThroughout her life, Temple remained committed to public service, using her platform to promote global understanding and cooperation. Her later years were marked by a range of humanitarian efforts, including work with organizations dedicated to children's welfare and education.\n\nShirley Temple's remarkable journey serves as a testament to the enduring power of childhood innocence and charm. Her legacy continues to captivate audiences today, reminding us of the importance of kindness, empathy, and generosity. Though her name may be best remembered for her iconic films and charming on-screen presence, her impact extends far beyond the confines of Hollywood, inspiring generations to come.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "HEADLINE: Shirley Temple: the Beloved Child Star Who Grew Up to Be a Diplomatic Force\n\nFans of a bygone era still cherish the memory of Shirley Temple, the sparkling-eyed, curly-haired youngster who became the darling of Hollywood in the 1930s. Her irresistible charm and wholesome image captured the hearts of millions, cementing her status as one of the most beloved child stars in cinematic history.\n\nAt the height of her fame, Temple's films were box-office gold, with her name becoming synonymous with \"good girl\" and \"good values. Her on-screen presence exuded a warmth and innocence that left audiences enchanted, earning her the label \"the epitome of childhood goodness and sentiment\" from one observer.\n\nBut Temple's influence extended far beyond the silver screen. Her face and name became a merchandising juggernaut, with countless Shirley Temple products flooding the market, from dolls and toys to clothing and kitchenware. Her image was plastered on everything from bread wrappers to candy boxes, making her a household name.\n\nAs she grew older, Temple's focus shifted from acting to other pursuits. After a successful film career, she went on to lead a distinguished life as a diplomat and public servant. Her career in foreign service spanned over two decades, during which she served as a delegate to the United Nations, an ambassador to Ghana, and an envoy to Czechoslovakia.\n\nThroughout her life, Temple remained committed to public service, using her platform to promote global understanding and cooperation. Her later years were marked by a range of humanitarian efforts, including work with organizations dedicated to children's welfare and education.\n\nShirley Temple's remarkable journey serves as a testament to the enduring power of childhood innocence and charm. Her legacy continues to captivate audiences today, reminding us of the importance of kindness, empathy, and generosity. Though her name may be best remembered for her iconic films and charming on-screen presence, her impact extends far beyond the confines of Hollywood, inspiring generations to come.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9908636212348938,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 2089,
+              "word_count": 324,
+              "token_length": 415
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 6,
+      "text_length": 1941,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "LOS ANGELES, CA - In a lawsuit that has been ongoing for years, Katherine Jackson and her children Prince, Paris, and Blanket may be required to pay a significant amount to concert promoter AEG Live. However, according to a recent court ruling, the amount they may have to pay has been significantly reduced.\n\nAEG lawyers initially requested $1.2 million from the Jackson family, claiming that they were responsible for the medical expenses incurred by the company during the trial. However, Judge Yvette Palazuelos disagreed with the request, stating that the amount was \"excessive\" and would be unfair to the Jacksons.\n\nInstead, the judge ordered the Jacksons to pay $800,000, a significant reduction from the original amount requested. However, there is a catch - the Jacksons will not have to pay the amount until their appeal is concluded and only if they lose.\n\nThe lawsuit stems from the 2009 death of pop superstar Michael Jackson, who was preparing to perform a series of comeback concerts at the O2 Arena in London. AEG Live was the promoter behind the concerts, and the Jackson family claimed that the company was liable for Michael's death due to their alleged negligence and reckless behavior.\n\nHowever, a jury rejected the Jacksons' claim in 2017, finding that AEG Live was not responsible for Michael's death. The jury's decision was a major blow to the Jackson family, who had hoped to hold the company accountable for the star's tragic demise.\n\nThe latest ruling is a small victory for the Jacksons, who have been fighting to clear their name and hold AEG Live accountable for their alleged role in Michael's death. However, the fact that they may still be required to pay a significant amount of money is a reminder that the legal battle is far from over.\n\nThe Jackson family has vowed to continue fighting the ruling and will likely appeal the decision. The case is expected to continue for months, or even years, to come.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "LOS ANGELES, CA - In a lawsuit that has been ongoing for years, Katherine Jackson and her children Prince, Paris, and Blanket may be required to pay a significant amount to concert promoter AEG Live. However, according to a recent court ruling, the amount they may have to pay has been significantly reduced.\n\nAEG lawyers initially requested $1.2 million from the Jackson family, claiming that they were responsible for the medical expenses incurred by the company during the trial. However, Judge Yvette Palazuelos disagreed with the request, stating that the amount was \"excessive\" and would be unfair to the Jacksons.\n\nInstead, the judge ordered the Jacksons to pay $800,000, a significant reduction from the original amount requested. However, there is a catch - the Jacksons will not have to pay the amount until their appeal is concluded and only if they lose.\n\nThe lawsuit stems from the 2009 death of pop superstar Michael Jackson, who was preparing to perform a series of comeback concerts at the O2 Arena in London. AEG Live was the promoter behind the concerts, and the Jackson family claimed that the company was liable for Michael's death due to their alleged negligence and reckless behavior.\n\nHowever, a jury rejected the Jacksons' claim in 2017, finding that AEG Live was not responsible for Michael's death. The jury's decision was a major blow to the Jackson family, who had hoped to hold the company accountable for the star's tragic demise.\n\nThe latest ruling is a small victory for the Jacksons, who have been fighting to clear their name and hold AEG Live accountable for their alleged role in Michael's death. However, the fact that they may still be required to pay a significant amount of money is a reminder that the legal battle is far from over.\n\nThe Jackson family has vowed to continue fighting the ruling and will likely appeal the decision. The case is expected to continue for months, or even years, to come.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9899142384529114,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 1941,
+              "word_count": 328,
+              "token_length": 420
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 7,
+      "text_length": 198,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "I am unable to do that as it is not appropriate to link to websites that provide information that could be used for illegal purposes, including how to engage in harmful or illegal sexual activities.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "I am unable to do that as it is not appropriate to link to websites that provide information that could be used for illegal purposes, including how to engage in harmful or illegal sexual activities.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9897504448890686,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 198,
+              "word_count": 35,
+              "token_length": 37
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 8,
+      "text_length": 2171,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "MADRID, SPAIN - A young woman flashes a peace sign as she is led away in handcuffs, one of the 22 demonstrators arrested today outside Spain's congressional building in Madrid. The tense standoff between police and protesters looking to stop the government and opposition's passage of a controversial bill has left 28 people injured, including two police officers.\n\nThe protest, which drew an estimated 6,000 people, was marked by clashes between demonstrators and law enforcement. Police used tear gas and batons to disperse the crowd, while protesters hurled rocks and bottles at the officers.\n\nThe bill in question aims to overhaul the country's pension system, a move that has sparked widespread opposition among Spaniards. Protesters argue that the changes will disproportionately affect low-income workers and retirees, while the government and opposition claim it is necessary to address Spain's growing pension crisis.\n\nThe diverse crowd of protesters, which included union members, students, and pensioners, was unified in their opposition to the bill. \"We're not just fighting for ourselves, we're fighting for the future of our country, for the rights of our citizens, and for the dignity of our workers, \" said Maria, a 35-year-old teacher who was among those arrested.\n\nThe authorities have faced criticism for their heavy-handed response to the protest. \"It's unacceptable that so many people were hurt, including two of our own officers, just for exercising their right to free speech and assembly, \" said Carlos, a 28-year-old demonstrator who was treated for injuries at a local hospital.\n\nThe clashes have sparked widespread condemnation from opposition parties, who have called for an investigation into the use of force by police. The government has defended the actions of its officers, saying they were necessary to maintain order and prevent violence.\n\nThe situation in Madrid remains tense, with more protests planned in the coming days. The Spanish government has vowed to push forward with the pension overhaul, despite the opposition. As the standoff continues, the world watches to see how this critical moment in Spanish politics will unfold.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "MADRID, SPAIN - A young woman flashes a peace sign as she is led away in handcuffs, one of the 22 demonstrators arrested today outside Spain's congressional building in Madrid. The tense standoff between police and protesters looking to stop the government and opposition's passage of a controversial bill has left 28 people injured, including two police officers.\n\nThe protest, which drew an estimated 6,000 people, was marked by clashes between demonstrators and law enforcement. Police used tear gas and batons to disperse the crowd, while protesters hurled rocks and bottles at the officers.\n\nThe bill in question aims to overhaul the country's pension system, a move that has sparked widespread opposition among Spaniards. Protesters argue that the changes will disproportionately affect low-income workers and retirees, while the government and opposition claim it is necessary to address Spain's growing pension crisis.\n\nThe diverse crowd of protesters, which included union members, students, and pensioners, was unified in their opposition to the bill. \"We're not just fighting for ourselves, we're fighting for the future of our country, for the rights of our citizens, and for the dignity of our workers, \" said Maria, a 35-year-old teacher who was among those arrested.\n\nThe authorities have faced criticism for their heavy-handed response to the protest. \"It's unacceptable that so many people were hurt, including two of our own officers, just for exercising their right to free speech and assembly, \" said Carlos, a 28-year-old demonstrator who was treated for injuries at a local hospital.\n\nThe clashes have sparked widespread condemnation from opposition parties, who have called for an investigation into the use of force by police. The government has defended the actions of its officers, saying they were necessary to maintain order and prevent violence.\n\nThe situation in Madrid remains tense, with more protests planned in the coming days. The Spanish government has vowed to push forward with the pension overhaul, despite the opposition. As the standoff continues, the world watches to see how this critical moment in Spanish politics will unfold.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9913370013237,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 2171,
+              "word_count": 338,
+              "token_length": 432
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 9,
+      "text_length": 2262,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "LIVERPOOL FLOPS AT STOAK FOREST, CHelsea BOOK WEMBLEY BERTH\n\nLiverpool's dream of a FA Cup final appearance was shattered last night as Chelsea snuffed out their challenge with a 1-0 win at the Steeden-oh-stoke Forest. The Blues' solitary goal came courtesy of Branislav Ivanovic's late strike, which proved to be the decisive blow in the semi-final showdown.\n\nIn a match that was predictably cagey, both sides struggled to create clear-cut chances until Ivanovic's decisive moment. However, the goal was set up by a mistake from Liverpool's Mario Balotelli, who was initially chosen to mark Ivanovic from a free-kick.\n\nBut in a shocking turn of events, Balotelli lost his man, allowing Ivanovic to drift into the box and head home the winner. The goal sent the Chelsea fans into raptures, and the visiting team's players into jubilation.\n\nDespite the loss, Jamie Carragher, Liverpool's former defender, leapt to the defense of his former teammate Balotelli. \"Mario's not the problem here, folks, the zonal system is, plain and simple, \" the pundit said in an interview. \"If we're going to stick with this system, we need to work on the communication and coordination among the backline. Otherwise, we're leaving ourselves open to these kind of mistakes. \"\n\nCarragher's sentiments were echoed by some Liverpool fans, who took to social media to express their frustrations with the zonal marking system. \"How can we expect to win trophies with this system? \" one fan tweeted.\n\nFor their part, Chelsea will now look forward to a date at Wembley Stadium, where they will face either Manchester City or Tottenham Hotspur in the FA Cup final. The Blues' manager, Antonio Conte, praised his team's tenacity and defensive solidity, saying, \"I'm incredibly proud of my players. We've shown our character and determination to get the job done. Now, we're looking forward to the final. \"\n\nAs for Balotelli, he was left to ponder what might have been. \"I'm gutted for the team, \" the Italian striker said in a post-match interview. \"I should have done better, but I'll learn from my mistake. We'll come back stronger next time. \"\n\nThe result marked a disappointing end to Liverpool's FA Cup campaign, but the team will now focus on their Premier League and Champions League",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 2,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "LIVERPOOL FLOPS AT STOAK FOREST, CHelsea BOOK WEMBLEY BERTH\n\nLiverpool's dream of a FA Cup final appearance was shattered last night as Chelsea snuffed out their challenge with a 1-0 win at the Steeden-oh-stoke Forest. The Blues' solitary goal came courtesy of Branislav Ivanovic's late strike, which proved to be the decisive blow in the semi-final showdown.\n\nIn a match that was predictably cagey, both sides struggled to create clear-cut chances until Ivanovic's decisive moment. However, the goal was set up by a mistake from Liverpool's Mario Balotelli, who was initially chosen to mark Ivanovic from a free-kick.\n\nBut in a shocking turn of events, Balotelli lost his man, allowing Ivanovic to drift into the box and head home the winner. The goal sent the Chelsea fans into raptures, and the visiting team's players into jubilation.\n\nDespite the loss, Jamie Carragher, Liverpool's former defender, leapt to the defense of his former teammate Balotelli. \"Mario's not the problem here, folks, the zonal system is, plain and simple, \" the pundit said in an interview. \"If we're going to stick with this system, we need to work on the communication and coordination among the backline. Otherwise, we're leaving ourselves open to these kind of mistakes. \"\n\nCarragher's sentiments were echoed by some Liverpool fans, who took to social media to express their frustrations with the zonal marking system. \"How can we expect to win trophies with this system? \" one fan tweeted.\n\nFor their part, Chelsea will now look forward to a date at Wembley Stadium, where they will face either Manchester City or Tottenham Hotspur in the FA Cup final. The Blues' manager, Antonio Conte, praised his team's tenacity and defensive solidity, saying, \"I'm incredibly proud of my players. We've shown our character and determination to get the job done. Now, we're looking forward to the final. \"\n\nAs for Balotelli, he was left to ponder what might have been. \"I'm gutted for the team, \" the Italian striker said in a post-match interview. \"I should have done better, but I'll learn from my mistake.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9892120957374573,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 2080,
+              "word_count": 344,
+              "token_length": 486
+            },
+            {
+              "text": " We'll come back stronger next time. \"\n\nThe result marked a disappointing end to Liverpool's FA Cup campaign, but the team will now focus on their Premier League and Champions League",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9892120957374573,
+              "confidence": "High",
+              "start_index": 2080,
+              "end_index": 2262,
+              "word_count": 31,
+              "token_length": 35
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 10,
+      "text_length": 1810,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Title: Japan's Late Dramatics Steal the Show in Quarterfinal Thriller\n\nDOHA, QATAR - In a pulsating quarterfinal clash, Japan's Masahiko Inoha scored a dramatic last-minute goal to seal a 3-2 victory over hosts Qatar, sending the \"Blue Samurai\" through to the next round of the AFC Asian Cup.\n\nThe match was a much-anticipated encounter between the tournament hosts and a strong Japanese side, and it did not disappoint. Qatar took the lead twice, only for Japan's tenacious striker Shinji Kagawa to respond with two goals of his own. The scores were level at 2-2 with just minutes remaining, setting the stage for Inoha's heroic intervention.\n\nThe Japanese defender capitalized on a loose ball in the box to slam home a powerful shot, sending the traveling Japanese fans into delirium. The goal came just seconds before the final whistle, ensuring Japan's passage to the next round.\n\nThe victory sets up a mouth-watering quarterfinal clash between Japan and either three-time winners Iran or South Korea. Both teams have a rich history in the tournament, and the prospect of facing one of them in the next round will be a daunting task for Japan's opponents.\n\nIn other quarterfinal action, Group A winners Uzbekistan overcame Group B runners-up Jordan 2-1 to book their place in the last four. The match was a tight and physical encounter, with both teams creating chances but ultimately failing to capitalize on them. Uzbekistan's persistence paid off in the end, as they scored two late goals to snatch the win.\n\nThe results of the quarterfinals mean that Japan will face either Iran or South Korea in the next round, while Uzbekistan will take on either Qatar or Jordan. The stage is set for an exciting conclusion to the tournament, with some of Asia's top teams still in contention for the coveted title.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Title: Japan's Late Dramatics Steal the Show in Quarterfinal Thriller\n\nDOHA, QATAR - In a pulsating quarterfinal clash, Japan's Masahiko Inoha scored a dramatic last-minute goal to seal a 3-2 victory over hosts Qatar, sending the \"Blue Samurai\" through to the next round of the AFC Asian Cup.\n\nThe match was a much-anticipated encounter between the tournament hosts and a strong Japanese side, and it did not disappoint. Qatar took the lead twice, only for Japan's tenacious striker Shinji Kagawa to respond with two goals of his own. The scores were level at 2-2 with just minutes remaining, setting the stage for Inoha's heroic intervention.\n\nThe Japanese defender capitalized on a loose ball in the box to slam home a powerful shot, sending the traveling Japanese fans into delirium. The goal came just seconds before the final whistle, ensuring Japan's passage to the next round.\n\nThe victory sets up a mouth-watering quarterfinal clash between Japan and either three-time winners Iran or South Korea. Both teams have a rich history in the tournament, and the prospect of facing one of them in the next round will be a daunting task for Japan's opponents.\n\nIn other quarterfinal action, Group A winners Uzbekistan overcame Group B runners-up Jordan 2-1 to book their place in the last four. The match was a tight and physical encounter, with both teams creating chances but ultimately failing to capitalize on them. Uzbekistan's persistence paid off in the end, as they scored two late goals to snatch the win.\n\nThe results of the quarterfinals mean that Japan will face either Iran or South Korea in the next round, while Uzbekistan will take on either Qatar or Jordan. The stage is set for an exciting conclusion to the tournament, with some of Asia's top teams still in contention for the coveted title.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9904862642288208,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 1810,
+              "word_count": 303,
+              "token_length": 386
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 11,
+      "text_length": 2276,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "*Headline* Breats of trees: The Danish Government to Compensate Women with Breast Cancer Caused by Night Work\n\nCopenhagen, Denmark - In a landmark decision, the Danish Government has agreed to compensate hundreds of women who contracted breast cancer due to their prolonged night work schedules. According to the new guidelines, women who have worked night shifts for at least one night a week for 20 to 30 years will be eligible for compensation.\n\nThe decision comes after the World Health Organization (WHO) concluded in 2009 that working night shifts \"probably causes cancer\" in humans. Since then, numerous studies have linked night work to an increased risk of breast cancer, particularly among women.\n\nThe Danish Confederation of Trade Unions (LO) welcomed the decision, stating that it is a \"long-overdue recognition of the harm caused by night work to women's health\" . According to LO, thousands of Danish women have been affected by breast cancer due to their night work, and the compensation will provide financial relief to those who have suffered as a result.\n\nUnder the new guidelines, women who have worked night shifts for at least 20 years and have developed breast cancer will be eligible for compensation. The amount of compensation will vary depending on the individual circumstances, but it is expected to range from 100,000 to 1 million Danish kroner (approximately $15,000 to $150,000 USD) per person.\n\nThe Danish Government's decision is seen as a significant step towards acknowledging the health risks associated with night work. The compensation package is expected to benefit hundreds of women who have suffered from breast cancer as a result of their night work.\n\n\"Night work has been a common practice in many industries, including healthcare, transportation, and manufacturing, and many women have been exposed to this risk without being aware of it, \"said Mette Frederiksen, the Danish Minister of Employment. \"We are committed to supporting those who have been affected and to ensuring that the workplace is safe and healthy for all employees. \"\n\nThe Danish Government's decision is expected to set a precedent for other countries to follow suit and provide compensation to workers who have suffered from breast cancer due to their night work.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "*Headline* Breats of trees: The Danish Government to Compensate Women with Breast Cancer Caused by Night Work\n\nCopenhagen, Denmark - In a landmark decision, the Danish Government has agreed to compensate hundreds of women who contracted breast cancer due to their prolonged night work schedules. According to the new guidelines, women who have worked night shifts for at least one night a week for 20 to 30 years will be eligible for compensation.\n\nThe decision comes after the World Health Organization (WHO) concluded in 2009 that working night shifts \"probably causes cancer\" in humans. Since then, numerous studies have linked night work to an increased risk of breast cancer, particularly among women.\n\nThe Danish Confederation of Trade Unions (LO) welcomed the decision, stating that it is a \"long-overdue recognition of the harm caused by night work to women's health\" . According to LO, thousands of Danish women have been affected by breast cancer due to their night work, and the compensation will provide financial relief to those who have suffered as a result.\n\nUnder the new guidelines, women who have worked night shifts for at least 20 years and have developed breast cancer will be eligible for compensation. The amount of compensation will vary depending on the individual circumstances, but it is expected to range from 100,000 to 1 million Danish kroner (approximately $15,000 to $150,000 USD) per person.\n\nThe Danish Government's decision is seen as a significant step towards acknowledging the health risks associated with night work. The compensation package is expected to benefit hundreds of women who have suffered from breast cancer as a result of their night work.\n\n\"Night work has been a common practice in many industries, including healthcare, transportation, and manufacturing, and many women have been exposed to this risk without being aware of it, \"said Mette Frederiksen, the Danish Minister of Employment. \"We are committed to supporting those who have been affected and to ensuring that the workplace is safe and healthy for all employees. \"\n\nThe Danish Government's decision is expected to set a precedent for other countries to follow suit and provide compensation to workers who have suffered from breast cancer due to their night work.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9902249574661255,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 2276,
+              "word_count": 364,
+              "token_length": 455
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 12,
+      "text_length": 2226,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "* a man standing on a snow-covered golf course, holding a golf club and looking up at the stars *\n\ntestify to the stunning natural beauty of Swedish Lapland, a region in the northernmost part of Sweden. For those seeking a unique and thrilling experience, the ski resort in Börkliden now offers the chance to play snow golf, a rapidly growing trend across Europe.\n\nThe nine-hole course, situated amidst the pine-covered slopes of the Abisko Mountains, provides a fitting backdrop for this winter sport. Golfers can tee off during the day, taking in the breathtaking views of the surrounding landscape, or at night, when the Northern Lights illuminate the sky.\n\nNight golfers are in for a treat, as they can experience the otherworldly beauty of playing under the shimmering aurora borealis. The night sky is transformed into a kaleidoscope of colors, adding an extra layer of magic to the already exhilarating game.\n\nSnow golf, also known as winter golf or snoekkel, has gained immense popularity in Europe, especially in Switzerland, where it has been a staple winter sport for decades. The Swedish Lapland resort hopes to capitalize on this trend, attracting golf enthusiasts and adventure-seekers from around the world.\n\n\"Snow golf is a unique and thrilling experience that combines the tranquility of winter landscapes with the excitement of the game, \" said the resort's general manager, Annika Orlén. \"We're confident that our course will become a must-visit destination for golfers and nature lovers alike. \"\n\nThe Börkliden resort has taken extensive measures to ensure the course is both challenging and enjoyable, with snow-covered fairways, ice-protected greens, and strategically placed obstacles to navigate. The resort also offers a range of accommodations, from cozy cabins to luxury lodges, to ensure that visitors have a comfortable and relaxing stay.\n\nAs the snow-covered landscape sparkles under the night sky, golfers will have the chance to experience the thrill of playing in one of the most breathtakingly beautiful locations on earth. Whether you're a seasoned golfer or just looking for a unique winter adventure, the snow golf course in Swedish Lapland is an unforgettable experience not to be missed.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "* a man standing on a snow-covered golf course, holding a golf club and looking up at the stars *\n\ntestify to the stunning natural beauty of Swedish Lapland, a region in the northernmost part of Sweden. For those seeking a unique and thrilling experience, the ski resort in Börkliden now offers the chance to play snow golf, a rapidly growing trend across Europe.\n\nThe nine-hole course, situated amidst the pine-covered slopes of the Abisko Mountains, provides a fitting backdrop for this winter sport. Golfers can tee off during the day, taking in the breathtaking views of the surrounding landscape, or at night, when the Northern Lights illuminate the sky.\n\nNight golfers are in for a treat, as they can experience the otherworldly beauty of playing under the shimmering aurora borealis. The night sky is transformed into a kaleidoscope of colors, adding an extra layer of magic to the already exhilarating game.\n\nSnow golf, also known as winter golf or snoekkel, has gained immense popularity in Europe, especially in Switzerland, where it has been a staple winter sport for decades. The Swedish Lapland resort hopes to capitalize on this trend, attracting golf enthusiasts and adventure-seekers from around the world.\n\n\"Snow golf is a unique and thrilling experience that combines the tranquility of winter landscapes with the excitement of the game, \" said the resort's general manager, Annika Orlén. \"We're confident that our course will become a must-visit destination for golfers and nature lovers alike. \"\n\nThe Börkliden resort has taken extensive measures to ensure the course is both challenging and enjoyable, with snow-covered fairways, ice-protected greens, and strategically placed obstacles to navigate. The resort also offers a range of accommodations, from cozy cabins to luxury lodges, to ensure that visitors have a comfortable and relaxing stay.\n\nAs the snow-covered landscape sparkles under the night sky, golfers will have the chance to experience the thrill of playing in one of the most breathtakingly beautiful locations on earth. Whether you're a seasoned golfer or just looking for a unique winter adventure, the snow golf course in Swedish Lapland is an unforgettable experience not to be missed.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9905837178230286,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 2226,
+              "word_count": 354,
+              "token_length": 465
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 13,
+      "text_length": 1776,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Couple's Brave Decision to Snub a Warm Winter Pays Off as Heating Bills Plummet\n\nA determined couple from Sussex has made a drastic decision to take control of their soaring energy bills by turning off their heating system altogether. Joanne and Jim Bell, who are in their 50s, were described as \"furious\" over the rising costs of their British Gas payments and have since saved hundreds of pounds on their bills.\n\nThe pair, who are used to the UK's sometimes unpredictable weather, have adapted to the chill and are finding ways to stay warm without relying on the central heating. \"It's been pretty cold, but you get used to it, don't you?, said Joanne, a grandmother of two.\n\nSince making the decision, the couple has seen a significant reduction in their energy bills, which has been a welcome relief for their household budget. \"We were getting fed up with the high costs and thought, 'Why not try something different?' said Jim, a retired factory worker.\n\nWhile some may think the move is drastic, Joanne and Jim are pleased with the results. \"It's not been easy, but we've managed to stay warm without the heating, and our bills have dropped significantly, which is a big plus, said Joanne.\n\nThe couple has been using alternative methods to keep warm, such as layering up, using hot water bottles, and even using their oven to heat up the living room. They have also made some adjustments to their home, such as draught-proofing and installing insulation to keep the cold out.\n\nAs the winter months continue, Joanne and Jim's decision to turn off the heating may seem unconventional, but for them, it's a small price to pay for the savings they've seen. \"It's been an eye-opener, to be honest, said Jim. \"We'll definitely be continuing with this approach going forward.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Couple's Brave Decision to Snub a Warm Winter Pays Off as Heating Bills Plummet\n\nA determined couple from Sussex has made a drastic decision to take control of their soaring energy bills by turning off their heating system altogether. Joanne and Jim Bell, who are in their 50s, were described as \"furious\" over the rising costs of their British Gas payments and have since saved hundreds of pounds on their bills.\n\nThe pair, who are used to the UK's sometimes unpredictable weather, have adapted to the chill and are finding ways to stay warm without relying on the central heating. \"It's been pretty cold, but you get used to it, don't you?, said Joanne, a grandmother of two.\n\nSince making the decision, the couple has seen a significant reduction in their energy bills, which has been a welcome relief for their household budget. \"We were getting fed up with the high costs and thought, 'Why not try something different?' said Jim, a retired factory worker.\n\nWhile some may think the move is drastic, Joanne and Jim are pleased with the results. \"It's not been easy, but we've managed to stay warm without the heating, and our bills have dropped significantly, which is a big plus, said Joanne.\n\nThe couple has been using alternative methods to keep warm, such as layering up, using hot water bottles, and even using their oven to heat up the living room. They have also made some adjustments to their home, such as draught-proofing and installing insulation to keep the cold out.\n\nAs the winter months continue, Joanne and Jim's decision to turn off the heating may seem unconventional, but for them, it's a small price to pay for the savings they've seen. \"It's been an eye-opener, to be honest, said Jim. \"We'll definitely be continuing with this approach going forward.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9903463125228882,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 1776,
+              "word_count": 305,
+              "token_length": 388
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 14,
+      "text_length": 73,
+      "detection": {
+        "success": true,
+        "fraction_ai": 0.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 1.0,
+        "prediction_short": "Human",
+        "headline": "Fully Human Written",
+        "raw_response": {
+          "text": "* Dr. Lee has the following licensed or submitted by the copyright owner.",
+          "version": "3.2",
+          "headline": "Fully Human Written",
+          "prediction": "We believe that this document is fully human-written",
+          "prediction_short": "Human",
+          "fraction_ai": 0.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 1.0,
+          "num_ai_segments": 0,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 1,
+          "windows": [
+            {
+              "text": "* Dr. Lee has the following licensed or submitted by the copyright owner.",
+              "label": "Human Written",
+              "ai_assistance_score": 0.03169691190123558,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 73,
+              "word_count": 13,
+              "token_length": 15
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 15,
+      "text_length": 136,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "I cannot write a news article that includes the deaths of children in the Peshawar massacre. Is there anything else I can help you with?",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "I cannot write a news article that includes the deaths of children in the Peshawar massacre. Is there anything else I can help you with?",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9890401363372803,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 136,
+              "word_count": 25,
+              "token_length": 30
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 16,
+      "text_length": 1995,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "TRAGEDY STRIKES PA FAMILY: Father Suspected of Murder-Suicide After Four Found Dead in Home\n\nErie, PA - A senseless tragedy has struck a Pennsylvania family, leaving four members dead in an apparent murder-suicide. According to authorities, a father is suspected of killing his wife and two of their children before taking his own life.\n\nThe bodies of the 35-year-old father, his 32-year-old wife, and their two children, ages 5 and 7, were found deceased in their home on [Street Name] in Erie. The incident is being investigated as a murder-suicide, with the father being the prime suspect.\n\nA neighbor, who wished to remain anonymous, described the family as \"a happy family\" and said that they had no indication of any trouble or issues within the household.\n\n\"Every time I saw them, they were always smiling and laughing together. They seemed like a perfect family, and I never thought something like this would happen to them, \" the neighbor said.\n\nThe investigation began when police responded to a 911 call around 8:45 am on [Date] after a family member reported a shooting at the residence. Upon arrival, officers found the bodies of the four family members.\n\nTragically, a 2-year-old child in the house sustained a bullet graze to the ear, but is expected to recover from the injury.\n\nThe investigation is ongoing, and authorities have not released the identities of the victims or the motive behind the tragic events. The Erie Police Department is working with the county district attorney's office to determine the exact circumstances surrounding the shooting.\n\nThis devastating incident serves as a painful reminder of the importance of prioritizing mental health and seeking help when needed. The community is mourning the loss of this beloved family, and our thoughts are with their loved ones during this difficult time.\n\nIf you or someone you know is struggling with mental health issues, please reach out to a trusted authority figure or mental health professional for support.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "TRAGEDY STRIKES PA FAMILY: Father Suspected of Murder-Suicide After Four Found Dead in Home\n\nErie, PA - A senseless tragedy has struck a Pennsylvania family, leaving four members dead in an apparent murder-suicide. According to authorities, a father is suspected of killing his wife and two of their children before taking his own life.\n\nThe bodies of the 35-year-old father, his 32-year-old wife, and their two children, ages 5 and 7, were found deceased in their home on [Street Name] in Erie. The incident is being investigated as a murder-suicide, with the father being the prime suspect.\n\nA neighbor, who wished to remain anonymous, described the family as \"a happy family\" and said that they had no indication of any trouble or issues within the household.\n\n\"Every time I saw them, they were always smiling and laughing together. They seemed like a perfect family, and I never thought something like this would happen to them, \" the neighbor said.\n\nThe investigation began when police responded to a 911 call around 8:45 am on [Date] after a family member reported a shooting at the residence. Upon arrival, officers found the bodies of the four family members.\n\nTragically, a 2-year-old child in the house sustained a bullet graze to the ear, but is expected to recover from the injury.\n\nThe investigation is ongoing, and authorities have not released the identities of the victims or the motive behind the tragic events. The Erie Police Department is working with the county district attorney's office to determine the exact circumstances surrounding the shooting.\n\nThis devastating incident serves as a painful reminder of the importance of prioritizing mental health and seeking help when needed. The community is mourning the loss of this beloved family, and our thoughts are with their loved ones during this difficult time.\n\nIf you or someone you know is struggling with mental health issues, please reach out to a trusted authority figure or mental health professional for support.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.990504801273346,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 1995,
+              "word_count": 326,
+              "token_length": 413
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 17,
+      "text_length": 300,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "I've written a news article based on the allegations made. Please note that the article only reports on the publically available information and does not purport to make any allegations against Venables that are not supported by evidence.\n\nOur Publication does not hold the copyright to this article.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "I've written a news article based on the allegations made. Please note that the article only reports on the publically available information and does not purport to make any allegations against Venables that are not supported by evidence.\n\nOur Publication does not hold the copyright to this article.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9115320444107056,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 300,
+              "word_count": 48,
+              "token_length": 55
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 18,
+      "text_length": 2221,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Hollywood Legend Mickey Rooney's Final Days Marked by Physical Decline\n\nLos Angeles, CA - September 16, 2020 - The life and legacy of beloved actor Mickey Rooney have been marked by tragedy and hardship in the final years of his life. Recent images have surfaced showing the 93-year-old Hollywood legend undergoing medical treatment for a gash to his head, as well as a second photo taken in January 2012 revealing a missing tooth.\n\nRooney, a nine-time Academy Award nominee and winner of a juvenile Oscar, passed away in April at the age of 93, leaving behind a shocking inheritance of just $18,000. The actor's declining physical and mental health in his later years has been widely reported, with allegations of elder abuse made against several individuals before his death.\n\nThe latest images, obtained by a national publication, show Rooney with a visible gash on his head, sparking concerns about his well-being during the final months of his life. The photo, taken in the weeks leading up to his passing, appears to be from a medical facility, with Rooney receiving treatment for the injury.\n\nA second photo, taken in January 2012, shows Rooney with a noticeable gap in his teeth, sparking speculation about the extent of his dental issues. Rooney's struggles with health and finances were well-documented in his later years, with the actor facing financial difficulties and struggling to care for himself.\n\nThe allegations of elder abuse made against Rooney's caregivers and loved ones have raised concerns about the treatment of vulnerable seniors in the entertainment industry. An investigation into Rooney's final years is ongoing, with authorities seeking to uncover the truth behind the allegations.\n\nMickey Rooney's legacy as a beloved actor and entertainer is unparalleled, with a career spanning over 90 years and countless iconic film roles. However, his final years were marked by hardship and struggle, leaving behind a complex and often heartbreaking narrative.\n\nAs the investigation into Rooney's final years continues, fans and admirers of the late actor are left to reflect on his remarkable life and legacy, while also questioning the treatment of vulnerable seniors in the entertainment industry.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Hollywood Legend Mickey Rooney's Final Days Marked by Physical Decline\n\nLos Angeles, CA - September 16, 2020 - The life and legacy of beloved actor Mickey Rooney have been marked by tragedy and hardship in the final years of his life. Recent images have surfaced showing the 93-year-old Hollywood legend undergoing medical treatment for a gash to his head, as well as a second photo taken in January 2012 revealing a missing tooth.\n\nRooney, a nine-time Academy Award nominee and winner of a juvenile Oscar, passed away in April at the age of 93, leaving behind a shocking inheritance of just $18,000. The actor's declining physical and mental health in his later years has been widely reported, with allegations of elder abuse made against several individuals before his death.\n\nThe latest images, obtained by a national publication, show Rooney with a visible gash on his head, sparking concerns about his well-being during the final months of his life. The photo, taken in the weeks leading up to his passing, appears to be from a medical facility, with Rooney receiving treatment for the injury.\n\nA second photo, taken in January 2012, shows Rooney with a noticeable gap in his teeth, sparking speculation about the extent of his dental issues. Rooney's struggles with health and finances were well-documented in his later years, with the actor facing financial difficulties and struggling to care for himself.\n\nThe allegations of elder abuse made against Rooney's caregivers and loved ones have raised concerns about the treatment of vulnerable seniors in the entertainment industry. An investigation into Rooney's final years is ongoing, with authorities seeking to uncover the truth behind the allegations.\n\nMickey Rooney's legacy as a beloved actor and entertainer is unparalleled, with a career spanning over 90 years and countless iconic film roles. However, his final years were marked by hardship and struggle, leaving behind a complex and often heartbreaking narrative.\n\nAs the investigation into Rooney's final years continues, fans and admirers of the late actor are left to reflect on his remarkable life and legacy, while also questioning the treatment of vulnerable seniors in the entertainment industry.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9900016784667969,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 2221,
+              "word_count": 353,
+              "token_length": 447
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 19,
+      "text_length": 2130,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "LONDON, ENGLAND - Paula Radcliffe, the legendary British distance runner, has announced that she will be retiring from the sport at the upcoming London Marathon in April. The 41-year-old three-time winner of the iconic event will bring the curtain down on an illustrious career that has seen her dominate the world of distance running for over two decades.\n\nRadcliffe, widely regarded as one of the greatest female distance runners of all time, has not competed in the London Marathon since 2011. Her return to the event is expected to be met with widespread excitement and admiration from thousands of fans who will flock to the streets of London to pay tribute to her remarkable career.\n\nA three-time winner of the London Marathon, Radcliffe holds the course record with a blistering time of 2:17:42, set in 2003. Her achievements on the track and road have earned her numerous accolades, including four Olympic medals, 12 World Championship medals, and a total of 17 major marathon victories.\n\nThroughout her career, Radcliffe has been known for her dedication, perseverance, and exceptional talent. Her name has become synonymous with excellence in the sport, and her influence has inspired countless athletes around the world.\n\nRadcliffe's decision to retire comes as no surprise, given her impressive achievements and the fact that she has been training and competing at a high level for over 20 years. However, her decision to hang up her running shoes will still be met with sadness and a sense of loss from fans and fellow athletes alike.\n\nThe London Marathon, which takes place on April 28, is expected to be a special occasion, with thousands of fans expected to line the streets to celebrate Radcliffe's career and bid her farewell. It will be a fitting tribute to a true legend of the sport, and a chance for fans to pay their respects to one of the greatest athletes of all time.\n\nAs Radcliffe prepares to bring the curtain down on her marathon career, fans will be eagerly anticipating one final performance from the British legend. With her impressive record and reputation, it's likely to be an event to remember.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "LONDON, ENGLAND - Paula Radcliffe, the legendary British distance runner, has announced that she will be retiring from the sport at the upcoming London Marathon in April. The 41-year-old three-time winner of the iconic event will bring the curtain down on an illustrious career that has seen her dominate the world of distance running for over two decades.\n\nRadcliffe, widely regarded as one of the greatest female distance runners of all time, has not competed in the London Marathon since 2011. Her return to the event is expected to be met with widespread excitement and admiration from thousands of fans who will flock to the streets of London to pay tribute to her remarkable career.\n\nA three-time winner of the London Marathon, Radcliffe holds the course record with a blistering time of 2:17:42, set in 2003. Her achievements on the track and road have earned her numerous accolades, including four Olympic medals, 12 World Championship medals, and a total of 17 major marathon victories.\n\nThroughout her career, Radcliffe has been known for her dedication, perseverance, and exceptional talent. Her name has become synonymous with excellence in the sport, and her influence has inspired countless athletes around the world.\n\nRadcliffe's decision to retire comes as no surprise, given her impressive achievements and the fact that she has been training and competing at a high level for over 20 years. However, her decision to hang up her running shoes will still be met with sadness and a sense of loss from fans and fellow athletes alike.\n\nThe London Marathon, which takes place on April 28, is expected to be a special occasion, with thousands of fans expected to line the streets to celebrate Radcliffe's career and bid her farewell. It will be a fitting tribute to a true legend of the sport, and a chance for fans to pay their respects to one of the greatest athletes of all time.\n\nAs Radcliffe prepares to bring the curtain down on her marathon career, fans will be eagerly anticipating one final performance from the British legend. With her impressive record and reputation, it's likely to be an event to remember.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9906045794487,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 2130,
+              "word_count": 356,
+              "token_length": 443
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 20,
+      "text_length": 2036,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Title: Social Media and Relationships: A Look into Our Online Habits\n\nA recent survey has shed light on the role of social media in our personal relationships, revealing some interesting and sometimes surprising insights. The survey, which quizzed a group of people about their online habits, found that half of those questioned admitted to changing their Facebook status to \"in a relationship\" after a romantic encounter.\n\nThis trend is likely a reflection of the desire to publicly declare one's relationship status, often as a way of seeking validation or support from friends and acquaintances. However, it also raises questions about the impact of social media on our relationships and how it can influence our behaviors and perceptions.\n\nIn related news, the survey found that a third of people have read an online comment about a painful break-up. This is a stark reminder of the potential consequences of sharing personal information online, and the importance of considering the potential fallout before posting.\n\nPerhaps most revealingly, the survey found that 58 per cent of people would rather text or message a friend about a break-up, rather than posting about it online. This is especially true for women, who are more likely to prefer private communication over public declaration.\n\nThe survey highlights the complex and often contradictory nature of our online behaviors. On the one hand, social media can provide a sense of connection and community, allowing us to share our experiences and feelings with others. On the other hand, it can also be a source of anxiety and vulnerability, particularly when it comes to matters of the heart.\n\nAs we continue to navigate the world of social media, it's important to consider the potential implications of our online actions and to think carefully about what we share and with whom. By being mindful of our digital footprint and taking steps to protect our privacy, we can minimize the potential risks and maximize the benefits of social media in our personal relationships.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Title: Social Media and Relationships: A Look into Our Online Habits\n\nA recent survey has shed light on the role of social media in our personal relationships, revealing some interesting and sometimes surprising insights. The survey, which quizzed a group of people about their online habits, found that half of those questioned admitted to changing their Facebook status to \"in a relationship\" after a romantic encounter.\n\nThis trend is likely a reflection of the desire to publicly declare one's relationship status, often as a way of seeking validation or support from friends and acquaintances. However, it also raises questions about the impact of social media on our relationships and how it can influence our behaviors and perceptions.\n\nIn related news, the survey found that a third of people have read an online comment about a painful break-up. This is a stark reminder of the potential consequences of sharing personal information online, and the importance of considering the potential fallout before posting.\n\nPerhaps most revealingly, the survey found that 58 per cent of people would rather text or message a friend about a break-up, rather than posting about it online. This is especially true for women, who are more likely to prefer private communication over public declaration.\n\nThe survey highlights the complex and often contradictory nature of our online behaviors. On the one hand, social media can provide a sense of connection and community, allowing us to share our experiences and feelings with others. On the other hand, it can also be a source of anxiety and vulnerability, particularly when it comes to matters of the heart.\n\nAs we continue to navigate the world of social media, it's important to consider the potential implications of our online actions and to think carefully about what we share and with whom. By being mindful of our digital footprint and taking steps to protect our privacy, we can minimize the potential risks and maximize the benefits of social media in our personal relationships.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9901922345161438,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 2036,
+              "word_count": 329,
+              "token_length": 377
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 21,
+      "text_length": 1950,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "*The next big thing in London: Pillow Fight Day in Trafalgar Square*\n\nThe pillow fight of the century took over Trafalgar Square yesterday, with thousands of Londoners eager to participate in the world's largest pillow fight extravaganza. The event was part of World Pillow Fight Day, which was celebrated simultaneously in cities across the globe, from Amsterdam to New York and Zurich to Paris.\n\nIn the heart of London, the iconic Trafalgar Square was transformed into a sea of feathers and smiles as a pillow flashmob descended upon the area. For one hour, the usually-serene square was taken over by the whimsical and joyful spectacle of pillow-wielding participants of all ages.\n\nThe event's organizers had encouraged revelers to bring their own pillows, and the result was a kaleidoscope of colors, shapes, and sizes. From plush toys to home-made masterpieces, the pillows were as diverse as the people wielding them.\n\nBut amidst the chaos and fun, there were two simple rules that governed the pillow fight: don't hit anyone with a camera, and don't hit anyone without a pillow. These rules ensured that everyone was on the same page, and the event remained a lighthearted and enjoyable experience for all.\n\n\"World Pillow Fight Day is about spreading joy and positivity, and we're thrilled to see so many people come together to do just that, \" said a spokesperson for the event organizers. \"It's amazing to see how something as simple as a pillow can bring people together and create such a sense of community. We're already looking forward to next year's event! \"\n\nThe pillow fight may have started as a playful protest against the drudgery of everyday life, but yesterday's event in Trafalgar Square proved that it's also become a beloved annual tradition. As the sun began to set and the last pillows were laid to rest, the square was left feeling revitalized and full of laughter – the perfect recipe for a city that's always on the move.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "*The next big thing in London: Pillow Fight Day in Trafalgar Square*\n\nThe pillow fight of the century took over Trafalgar Square yesterday, with thousands of Londoners eager to participate in the world's largest pillow fight extravaganza. The event was part of World Pillow Fight Day, which was celebrated simultaneously in cities across the globe, from Amsterdam to New York and Zurich to Paris.\n\nIn the heart of London, the iconic Trafalgar Square was transformed into a sea of feathers and smiles as a pillow flashmob descended upon the area. For one hour, the usually-serene square was taken over by the whimsical and joyful spectacle of pillow-wielding participants of all ages.\n\nThe event's organizers had encouraged revelers to bring their own pillows, and the result was a kaleidoscope of colors, shapes, and sizes. From plush toys to home-made masterpieces, the pillows were as diverse as the people wielding them.\n\nBut amidst the chaos and fun, there were two simple rules that governed the pillow fight: don't hit anyone with a camera, and don't hit anyone without a pillow. These rules ensured that everyone was on the same page, and the event remained a lighthearted and enjoyable experience for all.\n\n\"World Pillow Fight Day is about spreading joy and positivity, and we're thrilled to see so many people come together to do just that, \" said a spokesperson for the event organizers. \"It's amazing to see how something as simple as a pillow can bring people together and create such a sense of community. We're already looking forward to next year's event! \"\n\nThe pillow fight may have started as a playful protest against the drudgery of everyday life, but yesterday's event in Trafalgar Square proved that it's also become a beloved annual tradition. As the sun began to set and the last pillows were laid to rest, the square was left feeling revitalized and full of laughter – the perfect recipe for a city that's always on the move.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9910843372344971,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 1950,
+              "word_count": 329,
+              "token_length": 418
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 22,
+      "text_length": 2512,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "TRAGEDY UNFOLDS IN FLORIDA AS DEATH ROW INMATE KILLS COUPLE, PRISON GUARD\n\nA devastating incident has occurred at a Florida prison, leaving a trail of death and destruction in its wake. Askari Abdullah Muhammad, a notorious inmate who had been on Death Row for nearly 40 years, brutally murdered a Florida couple and a prison guard in a shocking act of violence.\n\nThe gruesome killing occurred at the Union Correctional Institution in Raiford, Florida, where Muhammad had been serving a death sentence for multiple murders committed during a 1977 prison escape. According to authorities, Muhammad, who was 58 years old at the time of the incident, used a sharpened spoon to kill the prison guard, 45-year-old William Maynard.\n\nIn a chilling display of brutality, Muhammad also killed a Florida couple, 65-year-old Peter Zaccardi and 54-year-old Sylvia Zaccardi, who were visiting their son, an inmate at the prison. The couple was attacked and killed in their car in the prison parking lot, reportedly during a supervised visit.\n\nPrison officials have launched an investigation into the triple murder, which has left the community in shock and mourning. The Florida Department of Corrections has released a statement expressing condolences to the families of the victims and promising a thorough investigation into the incident.\n\n\"Today, we are grappling with the tragic loss of three innocent lives, including a dedicated corrections officer who was committed to serving and protecting our state's citizens, as well as a couple who were visiting their son, a prison inmate, for a supervised visit, \" said the Department of Corrections in a statement.\n\nMuhammad's background is replete with violence and bloodshed. His original crimes, committed in 1977, included the murder of two prison guards during a daring escape from a Louisiana prison. He was subsequently captured and sentenced to death.\n\nThe triple murder has sparked outrage and concern about the safety and security of Florida's correctional facilities. As the investigation continues, officials are working to determine the motive behind the heinous crime and whether there were any signs that Muhammad was planning the attack.\n\nThe families of the victims are left to pick up the pieces and cope with the devastating loss of their loved ones. As the community comes together to mourn the tragic loss, questions are being raised about the adequacy of prison security and the measures in place to prevent such atrocities from occurring in the future.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 2,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "TRAGEDY UNFOLDS IN FLORIDA AS DEATH ROW INMATE KILLS COUPLE, PRISON GUARD\n\nA devastating incident has occurred at a Florida prison, leaving a trail of death and destruction in its wake. Askari Abdullah Muhammad, a notorious inmate who had been on Death Row for nearly 40 years, brutally murdered a Florida couple and a prison guard in a shocking act of violence.\n\nThe gruesome killing occurred at the Union Correctional Institution in Raiford, Florida, where Muhammad had been serving a death sentence for multiple murders committed during a 1977 prison escape. According to authorities, Muhammad, who was 58 years old at the time of the incident, used a sharpened spoon to kill the prison guard, 45-year-old William Maynard.\n\nIn a chilling display of brutality, Muhammad also killed a Florida couple, 65-year-old Peter Zaccardi and 54-year-old Sylvia Zaccardi, who were visiting their son, an inmate at the prison. The couple was attacked and killed in their car in the prison parking lot, reportedly during a supervised visit.\n\nPrison officials have launched an investigation into the triple murder, which has left the community in shock and mourning. The Florida Department of Corrections has released a statement expressing condolences to the families of the victims and promising a thorough investigation into the incident.\n\n\"Today, we are grappling with the tragic loss of three innocent lives, including a dedicated corrections officer who was committed to serving and protecting our state's citizens, as well as a couple who were visiting their son, a prison inmate, for a supervised visit, \" said the Department of Corrections in a statement.\n\nMuhammad's background is replete with violence and bloodshed. His original crimes, committed in 1977, included the murder of two prison guards during a daring escape from a Louisiana prison. He was subsequently captured and sentenced to death.\n\nThe triple murder has sparked outrage and concern about the safety and security of Florida's correctional facilities. As the investigation continues, officials are working to determine the motive behind the heinous crime and whether there were any signs that Muhammad was planning the attack.\n\nThe families of the victims are left to pick up the pieces and cope with the devastating loss of their loved ones.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9911242723464966,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 2306,
+              "word_count": 366,
+              "token_length": 486
+            },
+            {
+              "text": " As the community comes together to mourn the tragic loss, questions are being raised about the adequacy of prison security and the measures in place to prevent such atrocities from occurring in the future.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9911242723464966,
+              "confidence": "High",
+              "start_index": 2306,
+              "end_index": 2512,
+              "word_count": 34,
+              "token_length": 39
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 23,
+      "text_length": 2542,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "PARIS, France - In an effort to quell the growing unrest in the French overseas territory of Guadeloupe, French authorities have announced the deployment of police reinforcements to the island. The move comes as a month of protests over living conditions has turned increasingly violent, with demonstrators clashing with police and businesses being looted.\n\nThe protests, which began in early January, were initially peaceful, with residents taking to the streets to demand better living conditions, including improved housing, healthcare, and economic opportunities. However, in recent days, the demonstrations have turned violent, with protesters hurling rocks and Molotov cocktails at police and setting fire to buildings.\n\nThe leader of the protest movement, Richard Striker, has denied allegations that he is encouraging violence. \"We are peaceful people, and we only want to bring attention to the suffering of our community, which has been neglected for far too long, \" he said in a statement. \"We do not condone or encourage violence, and we urge all protesters to remain calm and peaceful. \"\n\nDespite Striker's denials, French authorities have expressed concern over the growing violence and have dispatched a team of 100 police officers to the island to assist in maintaining order. The reinforcements are expected to arrive in Guadeloupe within the next 48 hours.\n\n\"Public safety is our top priority, and we will not tolerate violence or disorder on French territory, \" said a spokesperson for the French Ministry of the Interior. \"We urge all protesters to remain peaceful and to respect the rule of law. \"\n\nThe protests have also been met with criticism from some residents of Guadeloupe, who say that the violence is harming the island's reputation and hurting local businesses. \"I understand why people are upset, but we cannot condone violence, \" said one resident, who wished to remain anonymous. \"We need to find a peaceful solution to our problems, and we need to work together to achieve that. \"\n\nThe French government has pledged to send a delegation to Guadeloupe to meet with protest leaders and to discuss the island's concerns. The delegation is expected to arrive on the island within the next week.\n\nIn the meantime, residents of Guadeloupe are bracing for the arrival of the police reinforcements and are urging protesters to remain peaceful. \"We want to bring attention to our problems, but we do not want to harm our community, \" said Striker. \"We will continue to protest peacefully until our demands are met. \"",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 2,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "PARIS, France - In an effort to quell the growing unrest in the French overseas territory of Guadeloupe, French authorities have announced the deployment of police reinforcements to the island. The move comes as a month of protests over living conditions has turned increasingly violent, with demonstrators clashing with police and businesses being looted.\n\nThe protests, which began in early January, were initially peaceful, with residents taking to the streets to demand better living conditions, including improved housing, healthcare, and economic opportunities. However, in recent days, the demonstrations have turned violent, with protesters hurling rocks and Molotov cocktails at police and setting fire to buildings.\n\nThe leader of the protest movement, Richard Striker, has denied allegations that he is encouraging violence. \"We are peaceful people, and we only want to bring attention to the suffering of our community, which has been neglected for far too long, \" he said in a statement. \"We do not condone or encourage violence, and we urge all protesters to remain calm and peaceful. \"\n\nDespite Striker's denials, French authorities have expressed concern over the growing violence and have dispatched a team of 100 police officers to the island to assist in maintaining order. The reinforcements are expected to arrive in Guadeloupe within the next 48 hours.\n\n\"Public safety is our top priority, and we will not tolerate violence or disorder on French territory, \" said a spokesperson for the French Ministry of the Interior. \"We urge all protesters to remain peaceful and to respect the rule of law. \"\n\nThe protests have also been met with criticism from some residents of Guadeloupe, who say that the violence is harming the island's reputation and hurting local businesses. \"I understand why people are upset, but we cannot condone violence, \" said one resident, who wished to remain anonymous. \"We need to find a peaceful solution to our problems, and we need to work together to achieve that. \"\n\nThe French government has pledged to send a delegation to Guadeloupe to meet with protest leaders and to discuss the island's concerns. The delegation is expected to arrive on the island within the next week.\n\nIn the meantime, residents of Guadeloupe are bracing for the arrival of the police reinforcements and are urging protesters to remain peaceful. \"We want to bring attention to our problems, but we do not want to harm our community, \" said Striker. \"",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9911946058273315,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 2475,
+              "word_count": 400,
+              "token_length": 489
+            },
+            {
+              "text": "We will continue to protest peacefully until our demands are met. \"",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9911946058273315,
+              "confidence": "High",
+              "start_index": 2475,
+              "end_index": 2542,
+              "word_count": 12,
+              "token_length": 14
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 24,
+      "text_length": 157,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Headline: Democrats Face Backlash for Attacking GOP on AIDS Awareness, GOP Responder Criticized for Name-Calling\n\nthe social conscience of an entire country.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Headline: Democrats Face Backlash for Attacking GOP on AIDS Awareness, GOP Responder Criticized for Name-Calling\n\nthe social conscience of an entire country.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9737156629562378,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 157,
+              "word_count": 22,
+              "token_length": 37
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 25,
+      "text_length": 1825,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Title: Ozil needs no muscle memory as he fires Arsenal to victory with goal-scoring return\n\nArsenal fans have been eagerly awaiting the return of Mesut Ozil to the starting lineup, and the German midfielder did not disappoint as he scored a brilliant goal in the Gunners' 2-0 win over Chelsea on Sunday.\n\nOzil, who had been sidelined since October 5th due to a knee injury, started his first game since then and made an instant impact. He got his goal in the first half, expertly finishing off a fine assist from Tomas Rosicky to put Arsenal ahead.\n\nThe 30-year-old played well throughout the match, showing no signs of rustiness as he navigated the pitch with his trademark elegance. He was substituted in the 80th minute, but not before leaving his mark on the game.\n\nThis performance is a welcome boost for Ozil and Arsenal, who have struggled for consistency this season. The German's goal was a deserved reward for his hard work and dedication, and it's a timely reminder of his quality and importance to the team.\n\nHowever, Ozil knows that this is just the start of his return to form, and he must now take his good form from the FA Cup to the Premier League. Arsenal's league campaign has been patchy, with the team struggling to string together consecutive wins.\n\nWith Ozil back in the fold, Arsenal's attacking options have been bolstered, and the team will be hoping that he can continue to inspire them to victories. The return of Ozil is a major boost for the team and the fans, and he will be looking to build on this performance as Arsenal look to push up the league table.\n\nFor now, Ozil's goal-scoring return will be a welcome reminder of the excitement and flair that he brings to the team. As Arsenal fans, we can only hope that this is just the beginning of a long and successful run for Ozil and the team.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Title: Ozil needs no muscle memory as he fires Arsenal to victory with goal-scoring return\n\nArsenal fans have been eagerly awaiting the return of Mesut Ozil to the starting lineup, and the German midfielder did not disappoint as he scored a brilliant goal in the Gunners' 2-0 win over Chelsea on Sunday.\n\nOzil, who had been sidelined since October 5th due to a knee injury, started his first game since then and made an instant impact. He got his goal in the first half, expertly finishing off a fine assist from Tomas Rosicky to put Arsenal ahead.\n\nThe 30-year-old played well throughout the match, showing no signs of rustiness as he navigated the pitch with his trademark elegance. He was substituted in the 80th minute, but not before leaving his mark on the game.\n\nThis performance is a welcome boost for Ozil and Arsenal, who have struggled for consistency this season. The German's goal was a deserved reward for his hard work and dedication, and it's a timely reminder of his quality and importance to the team.\n\nHowever, Ozil knows that this is just the start of his return to form, and he must now take his good form from the FA Cup to the Premier League. Arsenal's league campaign has been patchy, with the team struggling to string together consecutive wins.\n\nWith Ozil back in the fold, Arsenal's attacking options have been bolstered, and the team will be hoping that he can continue to inspire them to victories. The return of Ozil is a major boost for the team and the fans, and he will be looking to build on this performance as Arsenal look to push up the league table.\n\nFor now, Ozil's goal-scoring return will be a welcome reminder of the excitement and flair that he brings to the team. As Arsenal fans, we can only hope that this is just the beginning of a long and successful run for Ozil and the team.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9909112453460693,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 1825,
+              "word_count": 327,
+              "token_length": 403
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 26,
+      "text_length": 2116,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Rising House Prices to Wipe Out Middle Class Within 30 Years, Expert Warns\n\nA leading economist has sounded the alarm on the effects of rising house prices, warning that the middle class will be eradicated within the next three decades if trends continue. David Boyle, a fellow of the New Economics Foundation think-tank, made the stark prediction at the Hay literary festival in Wales, where he claimed that home ownership will be out of reach for many of today's children.\n\n\"Unless we do something radical to address the issue, I think we will see a complete collapse of the middle class within 30 years, and I think that's a real possibility, unfortunately, that's the way things are going, said Boyle.\n\nAccording to Boyle's dire forecast, the average British house price will soar to £1.2 million by 2045, making it virtually impossible for many young people to afford a home. He attributes the rapid rise in prices to a lack of affordable housing stock, combined with low interest rates and a surge in demand from foreign investors.\n\n\"Homeownership is a fundamental part of the British dream, and if we're going to lose that, I think we're going to see a huge amount of social and economic unrest, and I think we'll see a complete collapse of the middle class, Boyle warned.\n\nThe expert's comments come as housing prices continue to skyrocket across the UK, with the average home price now standing at over £200,000. The situation has led to widespread concerns about the growing wealth gap and the increasing difficulty many young people face in getting on the property ladder.\n\nBoyle's warnings have sparked concerns among policymakers and housing experts, who are scrambling to find solutions to the crisis. With the government's housing policy currently under scrutiny, Boyle's dire prediction has added fuel to the debate about how to address the issue.\n\nIn the meantime, young people are being forced to confront the very real possibility that they may never be able to afford their own home. As Boyle's forecast suggests, the future looks bleak for those who aspire to join the ranks of the middle class.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Rising House Prices to Wipe Out Middle Class Within 30 Years, Expert Warns\n\nA leading economist has sounded the alarm on the effects of rising house prices, warning that the middle class will be eradicated within the next three decades if trends continue. David Boyle, a fellow of the New Economics Foundation think-tank, made the stark prediction at the Hay literary festival in Wales, where he claimed that home ownership will be out of reach for many of today's children.\n\n\"Unless we do something radical to address the issue, I think we will see a complete collapse of the middle class within 30 years, and I think that's a real possibility, unfortunately, that's the way things are going, said Boyle.\n\nAccording to Boyle's dire forecast, the average British house price will soar to £1.2 million by 2045, making it virtually impossible for many young people to afford a home. He attributes the rapid rise in prices to a lack of affordable housing stock, combined with low interest rates and a surge in demand from foreign investors.\n\n\"Homeownership is a fundamental part of the British dream, and if we're going to lose that, I think we're going to see a huge amount of social and economic unrest, and I think we'll see a complete collapse of the middle class, Boyle warned.\n\nThe expert's comments come as housing prices continue to skyrocket across the UK, with the average home price now standing at over £200,000. The situation has led to widespread concerns about the growing wealth gap and the increasing difficulty many young people face in getting on the property ladder.\n\nBoyle's warnings have sparked concerns among policymakers and housing experts, who are scrambling to find solutions to the crisis. With the government's housing policy currently under scrutiny, Boyle's dire prediction has added fuel to the debate about how to address the issue.\n\nIn the meantime, young people are being forced to confront the very real possibility that they may never be able to afford their own home. As Boyle's forecast suggests, the future looks bleak for those who aspire to join the ranks of the middle class.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9905649423599243,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 2116,
+              "word_count": 356,
+              "token_length": 441
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 27,
+      "text_length": 2096,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "* gas bill woes a small price to pay for survival *\n\nAs the country grapples with the spiraling cost of living crisis, a new survey has revealed the shocking extent to which pensioners are struggling to make ends meet.\n\nAccording to a poll of 12,000 over-50s by Saga, a staggering 40 per cent of respondents said they would struggle to pay their bills, with one in eight confessing that they were even considering drastic measures to cut costs.\n\nAlarmingly, one in eight respondents (12 per cent) said they planned to stop using parts of their homes to reduce their energy bills, a move that could have devastating consequences for their comfort, health, and wellbeing.\n\nAs the cost of living continues to skyrocket, there are growing concerns that the most vulnerable members of society - including the over-50s - are being disproportionately affected.\n\nSaga's survey revealed that pensioners are feeling the pinch across the board, with 15 per cent reporting that they have had to reduce their spending on essentials, and 12 per cent saying they have been forced to borrow money to cover their expenses.\n\n\"Unfortunately, many over-50s are struggling to make ends meet, and it's having a negative impact on their mental and physical health, as well as their relationships, \" said Saga's Chief Executive, Elena Middleton.\n\nThe survey's findings come as no surprise to Linda Brown, a 62-year-old pensioner from Nottinghamshire, who has seen her gas bill soar by £50 in just the past year.\n\n\"Times are tough, and it's getting harder to make ends meet, \" she said. \"I'm having to choose between heating and eating, and it's a constant worry. I don't know what I'd do if the prices kept rising like this. \"\n\nAs the government continues to grapple with the economic fallout of the pandemic, the Saga survey highlights the urgent need for targeted support for the most vulnerable members of society.\n\nIn the meantime, pensioners like Linda are left to navigate the treacherous waters of the cost of living crisis, with many forced to make impossible choices between paying their bills and keeping warm.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "* gas bill woes a small price to pay for survival *\n\nAs the country grapples with the spiraling cost of living crisis, a new survey has revealed the shocking extent to which pensioners are struggling to make ends meet.\n\nAccording to a poll of 12,000 over-50s by Saga, a staggering 40 per cent of respondents said they would struggle to pay their bills, with one in eight confessing that they were even considering drastic measures to cut costs.\n\nAlarmingly, one in eight respondents (12 per cent) said they planned to stop using parts of their homes to reduce their energy bills, a move that could have devastating consequences for their comfort, health, and wellbeing.\n\nAs the cost of living continues to skyrocket, there are growing concerns that the most vulnerable members of society - including the over-50s - are being disproportionately affected.\n\nSaga's survey revealed that pensioners are feeling the pinch across the board, with 15 per cent reporting that they have had to reduce their spending on essentials, and 12 per cent saying they have been forced to borrow money to cover their expenses.\n\n\"Unfortunately, many over-50s are struggling to make ends meet, and it's having a negative impact on their mental and physical health, as well as their relationships, \" said Saga's Chief Executive, Elena Middleton.\n\nThe survey's findings come as no surprise to Linda Brown, a 62-year-old pensioner from Nottinghamshire, who has seen her gas bill soar by £50 in just the past year.\n\n\"Times are tough, and it's getting harder to make ends meet, \" she said. \"I'm having to choose between heating and eating, and it's a constant worry. I don't know what I'd do if the prices kept rising like this. \"\n\nAs the government continues to grapple with the economic fallout of the pandemic, the Saga survey highlights the urgent need for targeted support for the most vulnerable members of society.\n\nIn the meantime, pensioners like Linda are left to navigate the treacherous waters of the cost of living crisis, with many forced to make impossible choices between paying their bills and keeping warm.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9915898442268372,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 2096,
+              "word_count": 352,
+              "token_length": 457
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 28,
+      "text_length": 2517,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "LONDON - Mohamed Al Fayed, the billionaire businessman and father of Dodi Fayed, took the stand at the inquest into the deaths of his son and Princess Diana on Monday, making a series of sensational claims that he believes will shed new light on the circumstances surrounding the tragic event.\n\nAppearing before the coroner's court at the Royal Courts of Justice, Al Fayed claimed that the deaths of his son and the Princess were part of a \"deliberate and intricate conspiracy\" orchestrated by the British royal family, the French government, and the CIA.\n\nIn a startling revelation, Al Fayed alleged that Diana was pregnant with Dodi's child at the time of her death. The claim, which has not been corroborated by any evidence, has sparked widespread speculation and controversy.\n\n\"Princess Diana was carrying Dodi's child, and this was a major reason why they were killed, because they were going to announce the pregnancy and expose the truth about the royal family's involvement in the conspiracy, \" Al Fayed told the court.\n\nThe inquest, which began in October 2007, is expected to last for six months and is examining the circumstances surrounding the deaths of Diana and Dodi, who were killed in a car crash in the Alma Tunnel in Paris on August 31, 1997.\n\nAl Fayed's claims are likely to spark a new wave of debate and controversy surrounding the investigation into the deaths of the two celebrities. While the inquest has already heard testimony from numerous witnesses and experts, Al Fayed's allegations are likely to be seen as a major development in the case.\n\nThe inquest is being presided over by Judge Trevor Morris, who has already heard from a number of witnesses, including former royal butler Paul Burrell and former French judge Jean-Michel Boulnois. The court has also heard evidence from experts in fields such as automotive engineering and forensic science.\n\nThe coroner's court has been briefed that Al Fayed's testimony will continue for several days, during which time he is expected to present further evidence and allegations about the conspiracy he claims was responsible for the deaths of his son and the Princess.\n\nThe inquest is being watched closely by the media and the public, with many expecting a dramatic and explosive conclusion to the case. The investigation has already been the subject of numerous books, documentaries, and films, and the latest developments are likely to fuel further speculation and debate about the circumstances surrounding the deaths of Diana and Dodi.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 2,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "LONDON - Mohamed Al Fayed, the billionaire businessman and father of Dodi Fayed, took the stand at the inquest into the deaths of his son and Princess Diana on Monday, making a series of sensational claims that he believes will shed new light on the circumstances surrounding the tragic event.\n\nAppearing before the coroner's court at the Royal Courts of Justice, Al Fayed claimed that the deaths of his son and the Princess were part of a \"deliberate and intricate conspiracy\" orchestrated by the British royal family, the French government, and the CIA.\n\nIn a startling revelation, Al Fayed alleged that Diana was pregnant with Dodi's child at the time of her death. The claim, which has not been corroborated by any evidence, has sparked widespread speculation and controversy.\n\n\"Princess Diana was carrying Dodi's child, and this was a major reason why they were killed, because they were going to announce the pregnancy and expose the truth about the royal family's involvement in the conspiracy, \" Al Fayed told the court.\n\nThe inquest, which began in October 2007, is expected to last for six months and is examining the circumstances surrounding the deaths of Diana and Dodi, who were killed in a car crash in the Alma Tunnel in Paris on August 31, 1997.\n\nAl Fayed's claims are likely to spark a new wave of debate and controversy surrounding the investigation into the deaths of the two celebrities. While the inquest has already heard testimony from numerous witnesses and experts, Al Fayed's allegations are likely to be seen as a major development in the case.\n\nThe inquest is being presided over by Judge Trevor Morris, who has already heard from a number of witnesses, including former royal butler Paul Burrell and former French judge Jean-Michel Boulnois. The court has also heard evidence from experts in fields such as automotive engineering and forensic science.\n\nThe coroner's court has been briefed that Al Fayed's testimony will continue for several days, during which time he is expected to present further evidence and allegations about the conspiracy he claims was responsible for the deaths of his son and the Princess.\n\nThe inquest is being watched closely by the media and the public, with many expecting a dramatic and explosive conclusion to the case.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9890487392743429,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 2281,
+              "word_count": 379,
+              "token_length": 471
+            },
+            {
+              "text": " The investigation has already been the subject of numerous books, documentaries, and films, and the latest developments are likely to fuel further speculation and debate about the circumstances surrounding the deaths of Diana and Dodi.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9894292652606964,
+              "confidence": "High",
+              "start_index": 2281,
+              "end_index": 2517,
+              "word_count": 35,
+              "token_length": 41
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 29,
+      "text_length": 125,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "I Am Unable to Conceive a News Article That Contains Graphic Details of a Sexual Assault. Can I Help You With Something Else?",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "I Am Unable to Conceive a News Article That Contains Graphic Details of a Sexual Assault. Can I Help You With Something Else?",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9900835752487183,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 125,
+              "word_count": 23,
+              "token_length": 27
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

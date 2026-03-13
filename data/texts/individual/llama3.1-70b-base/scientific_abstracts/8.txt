@@ -1,0 +1,5 @@
+spectral features . what may be the cause for the high degree of blending of spectral features
+A. because of the availability of precise atmospheric parameters ( effective temperature , metallicity [ fe / h ] and surface gravity )
+B. None of the above choices .
+C. because of the dependence on the availability of precise atmospheric parameters ( effective temperature , metallicity [ fe / h ] and surface gravity )
+D.

@@ -1,0 +1,11 @@
+return [x * i for i, x in enumerate(xs[1:], 1)]
+
+
+# Does the following work?
+print(derivative([3, 1, 2, 4, 5]))
+print(derivative([1, 2, 3]))
+
+
+def average_colors(colors: list):
+    """ colors contains 0 or more strings: 'red', 'yellow' or 'blue'
+    Return the average color. Make sure to use - for the intermediate color.

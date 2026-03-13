@@ -1,0 +1,9 @@
+change the critical behavior from that of unrestricted dynamical triangulations . 
+ in the two - matrix model formulation of the problem , however , this restriction leads to a novel _ infinite - square - well _ solution of the string equation . 
+ we identify this solution with the conformal field theory with c = 1 , the massless free scalar field . 
+ this provides a solution for the c = 1 problem without using continuum field theory techniques . 
+What type of problem is there with allowing only vertices of coordination numbers 5,6, and 7 in a restricted class of triangulation ?
+A. The conformal field theory problem
+B. None of the above choices .
+C. The novel string equation problem
+D.

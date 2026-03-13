@@ -1,0 +1,210 @@
+if a < b:
+        start, end = a, b
+    else:
+        start, end = b, a
+    return list(filter(lambda i: i % 2 == 0, range(start, end + 1)))
+
+return ''.join(strings)
+
+levels = []
+
+    for group in paren_string.split():
+        depth = 0
+        max_depth = 0
+
+        for c in group:
+            if c == '(':
+                depth += 1
+            else:
+                depth -= 1
+
+            if depth < max_depth:
+                max_depth = depth
+
+        levels.append(max_depth)
+
+    return levels
+
+return list(map(lambda x: x[1], sorted(map(lambda x: (abs(x-min(lst)) + (max(lst)-min(lst)+1)*(x%2==1), x), lst))))
+
+return [x * i for i, x in enumerate(xs[1:], 1)]
+
+
+# Does the following work?
+print(derivative([3, 1, 2, 4, 5]))
+print(derivative([1, 2, 3]))
+
+
+def average_colors(colors: list):
+    """ colors contains 0 or more strings: 'red', 'yellow' or 'blue'
+    Return the average color. Make sure to use - for the intermediate color.
+
+return (all(l[i] <= l[i+1] for i in range(len(l)-1)) or
+        all(l[i] >= l[i+1] for i in range(len(l)-1)))
+
+return list({i for i in numbers if numbers.count(i) == 1})
+
+if n == 0:
+        return 1
+
+    factorial = 1
+    for i in range(n, 0, -1):
+        factorial *= i
+
+    return factorial
+
+filtered_list = [value for value in values if type(value) is int]
+    return filtered_list
+
+total = 0
+    
+    for num in lst:
+        if num % 2 != 0 and num > 0:
+            total += num**2
+    
+    return total
+
+return len([i for i in arr if sum([int(s) for s in str(i)]) > 0])
+
+return (sum(numbers), (reduce(lambda a, b: a*b, numbers)) or 1)
+
+filtered_string = [value for value in strings if substring in value]
+    return filtered_string
+
+if n == 0:
+        return 0
+    if n == 1:
+        return 1
+    return fib(n-1) + fib(n-2)
+
+for i in range(2, int(n ** 0.5) + 1):
+        if n % i == 0:
+            return largest_prime_factor(n // i)
+    return n
+
+result = ""
+    for i, c in enumerate(s):
+        if c.isalpha():
+            result += c.swapcase()
+        else:
+            result += c
+    if len(result) == 0:
+        return s[::-1]
+    return result
+
+primes = set()
+
+    def is_prime(num):
+        if num in primes:
+            return True
+        if num == 2:
+            primes.add(num)
+            return True
+        for i in range(2, num // 2):
+            if num % i == 0:
+                return False
+        primes.add(num)
+        return True
+
+    return " ".join([word for word in sentence.split() if is_prime(len(word))])
+
+return "".join([chr(((ord(ch) - 5 - ord("a")) % 26) + ord("a")) for ch in s])
+
+odd = even = 0
+    for c in str(num):
+        if int(c) % 2 == 0:
+            even += 1
+        else:
+            odd += 1
+    return (even, odd)
+
+# Initialize the counters to count the even and odd palindromes.
+    even_palindromes = 0
+    odd_palindromes = 0
+
+    # Iterate through the range of 1 to n
+    for i in range(1, n+1):
+
+        # Convert the current number to string
+        number = str(i)
+
+        # Get the reverse of the string
+        reversed_number = number[::-1]
+
+        # Check if the reversed string is equal to the original string.
+        if number == reversed_number:
+
+            # Increment the even or odd palindrome counter accordingly.
+
+right_brackets = brackets.count(">")
+    left_brackets = brackets.count("<")
+    if right_brackets == left_brackets:
+        return True
+    else:
+        return False
+
+minimum = nums[0]
+    for i in range(1, len(nums)):
+        if minimum > nums[i]:
+            minimum = nums[i]
+    for i in range(len(nums)):
+        for j in range(i+1, len(nums)):
+            if minimum > nums[i] + nums[j]:
+                minimum = nums[i] + nums[j]
+    return minimum
+
+if a + b > c and a + c > b and b + c > a:
+        s = (a + b + c)/2
+        area = (s * (s - a) * (s - b) * (s - c)) ** 0.5
+        return round(area, 2)
+    return -1
+
+paren_string = paren_string.replace(" ", "")
+    res = []
+    item = ""
+    open_paren = 0
+    for char in paren_string:
+        item += char
+        if char == '(':
+            open_paren += 1
+        if char == ')':
+            open_paren -= 1
+            if open_paren == 0:
+                res.append(item)
+                item = ""
+    return res
+
+
+if __name__ == '__main__':
+    import doctest
+
+    doctest.testmod()
+
+for i in range(len(l)):
+        for j in range(i+1, len(l)):
+            for k in range(j+1, len(l)):
+                if l[i] + l[j] + l[k] == 0:
+                    return True
+    return False
+
+results = []
+    
+    for i in range(len(game)):
+        if guess[i] == game[i]:
+            results.append(0)
+        else:
+            results.append(abs(guess[i] - game[i]))
+            
+    return results
+
+pass
+
+
+if __name__ == '__main__':
+    print('should be [(0, 0), (1, 4), (1, 0), (2, 5), (2, 0)]:\n', get_row([
+      [1,2,3,4,5,6],
+      [1,2,3,4,1,6],
+      [1,2,3,4,5,1]
+    ], 1))
+    print('should be []:\n', get_row([], 1))
+    print('should be [(2, 2)]:\n', get_row([[], [1], [1, 2, 3]], 3))

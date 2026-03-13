@@ -1,0 +1,2 @@
+filtered_list = [value for value in values if type(value) is int]
+    return filtered_list

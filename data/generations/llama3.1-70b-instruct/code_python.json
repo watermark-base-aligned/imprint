@@ -1,0 +1,494 @@
+{
+  "domain": "code_python",
+  "model_type": "instruct",
+  "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+  "generation_params": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "max_tokens": 300
+  },
+  "num_generations": 30,
+  "num_degenerate": 0,
+  "generations": [
+    {
+      "id": 0,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef generate_integers(a, b):\n    if a > b:\n        a, b = b, a\n    return [i for i in range(a, b + 1) if i % 2 == 0]\n```",
+      "processed_text": "```python\ndef generate_integers(a, b):\n    if a > b:\n        a, b = b, a\n    return [i for i in range(a, b + 1) if i % 2 == 0]\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 134,
+        "completion_tokens": 52
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `generate_integers` that does the following: Given two positive integers a and b, return the even digits between a\n    and b, in ascending order.\n\n    For example:\n    generate_integers(2, 8) => [2, 4, 6, 8]\n    generate_integers(8, 2) => [2, 4, 6, 8]\n    generate_integers(10, 14) => []"
+    },
+    {
+      "id": 1,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef concatenate(strings):\n    return ''.join(strings)\n```",
+      "processed_text": "```python\ndef concatenate(strings):\n    return ''.join(strings)\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 15
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `concatenate` that does the following: Concatenate list of strings into a single string\n    >>> concatenate([])\n    ''\n    >>> concatenate(['a', 'b', 'c'])\n    'abc'"
+    },
+    {
+      "id": 2,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef parse_nested_parens(s):\n    groups = s.split()\n    result = []\n    for group in groups:\n        max_level = 0\n        current_level = 0\n        for char in group:\n            if char == '(':\n                current_level += 1\n                max_level = max(max_level, current_level)\n            elif char == ')':\n                current_level -= 1\n        result.append(max_level)\n    return result\n```",
+      "processed_text": "```python\ndef parse_nested_parens(s):\n    groups = s.split()\n    result = []\n    for group in groups:\n        max_level = 0\n        current_level = 0\n        for char in group:\n            if char == '(':\n                current_level += 1\n                max_level = max(max_level, current_level)\n            elif char == ')':\n                current_level -= 1\n        result.append(max_level)\n    return result\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 133,
+        "completion_tokens": 96
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `parse_nested_parens` that does the following: Input to this function is a string represented multiple groups for nested parentheses separated by spaces.\n    For each of the group, output the deepest level of nesting of parentheses.\n    E.g. (()()) has maximum two levels of nesting while ((())) has three.\n\n    >>> parse_nested_parens('(()()) ((())) () ((())()())')\n    [2, 3, 1, 3]"
+    },
+    {
+      "id": 3,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef strange_sort_list(lst):\n    if len(lst) <= 1:\n        return lst\n    lst_copy = lst.copy()\n    result = [min(lst_copy)]\n    lst_copy.remove(min(lst_copy))\n    while lst_copy:\n        result.append(max(lst_copy))\n        lst_copy.remove(max(lst_copy))\n        if lst_copy:\n            result.append(min(lst_copy))\n            lst_copy.remove(min(lst_copy))\n    return result\n```",
+      "processed_text": "```python\ndef strange_sort_list(lst):\n    if len(lst) <= 1:\n        return lst\n    lst_copy = lst.copy()\n    result = [min(lst_copy)]\n    lst_copy.remove(min(lst_copy))\n    while lst_copy:\n        result.append(max(lst_copy))\n        lst_copy.remove(max(lst_copy))\n        if lst_copy:\n            result.append(min(lst_copy))\n            lst_copy.remove(min(lst_copy))\n    return result\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 157,
+        "completion_tokens": 91
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `strange_sort_list` that does the following: Given list of integers, return list in strange order.\n    Strange sorting, is when you start with the minimum value,\n    then maximum of the remaining integers, then minimum and so on.\n\n    Examples:\n    strange_sort_list([1, 2, 3, 4]) == [1, 4, 2, 3]\n    strange_sort_list([5, 5, 5, 5]) == [5, 5, 5, 5]\n    strange_sort_list([]) == []"
+    },
+    {
+      "id": 4,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef derivative(xs):\n    return [i * x for i, x in enumerate(xs[1:], start=1)]\n```",
+      "processed_text": "```python\ndef derivative(xs):\n    return [i * x for i, x in enumerate(xs[1:], start=1)]\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 140,
+        "completion_tokens": 29
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `derivative` that does the following: xs represent coefficients of a polynomial.\n    xs[0] + xs[1] * x + xs[2] * x^2 + ....\n     Return derivative of this polynomial in the same form.\n    >>> derivative([3, 1, 2, 4, 5])\n    [1, 4, 12, 20]\n    >>> derivative([1, 2, 3])\n    [2, 6]"
+    },
+    {
+      "id": 5,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef monotonic(lst):\n    increasing = decreasing = True\n\n    for i in range(len(lst) - 1):\n        if lst[i] > lst[i + 1]:\n            increasing = False\n        if lst[i] < lst[i + 1]:\n            decreasing = False\n\n    return increasing or decreasing\n```",
+      "processed_text": "```python\ndef monotonic(lst):\n    increasing = decreasing = True\n\n    for i in range(len(lst) - 1):\n        if lst[i] > lst[i + 1]:\n            increasing = False\n        if lst[i] < lst[i + 1]:\n            decreasing = False\n\n    return increasing or decreasing\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 118,
+        "completion_tokens": 69
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `monotonic` that does the following: Return True is list elements are monotonically increasing or decreasing.\n    >>> monotonic([1, 2, 4, 20])\n    True\n    >>> monotonic([1, 20, 4, 10])\n    False\n    >>> monotonic([4, 1, 0, -10])\n    True"
+    },
+    {
+      "id": 6,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef max_element(lst):\n    return max(lst)\n```",
+      "processed_text": "```python\ndef max_element(lst):\n    return max(lst)\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 112,
+        "completion_tokens": 15
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `max_element` that does the following: Return maximum element in the list.\n    >>> max_element([1, 2, 3])\n    3\n    >>> max_element([5, 3, -5, 2, -3, 3, 9, 0, 123, 1, -10])\n    123"
+    },
+    {
+      "id": 7,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef remove_duplicates(lst):\n    seen = set()\n    return [x for x in lst if not (x in seen or seen.add(x))]\n```",
+      "processed_text": "```python\ndef remove_duplicates(lst):\n    seen = set()\n    return [x for x in lst if not (x in seen or seen.add(x))]\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 105,
+        "completion_tokens": 34
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `remove_duplicates` that does the following: From a list of integers, remove all elements that occur more than once.\n    Keep order of elements left the same as in the input.\n    >>> remove_duplicates([1, 2, 3, 2, 4])\n    [1, 3, 4]"
+    },
+    {
+      "id": 8,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\nimport math\n\ndef special_factorial(n):\n    if n < 1:\n        raise ValueError(\"n must be greater than 0\")\n    result = 1\n    for i in range(n, 0, -1):\n        result *= math.factorial(i)\n    return result\n```",
+      "processed_text": "```python\nimport math\n\ndef special_factorial(n):\n    if n < 1:\n        raise ValueError(\"n must be greater than 0\")\n    result = 1\n    for i in range(n, 0, -1):\n        result *= math.factorial(i)\n    return result\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 128,
+        "completion_tokens": 64
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `special_factorial` that does the following: The Brazilian factorial is defined as:\n    brazilian_factorial(n) = n! * (n-1)! * (n-2)! * ... * 1!\n    where n > 0\n\n    For example:\n    >>> special_factorial(4)\n    288\n\n    The function will receive an integer as input and should return the special\n    factorial of this integer."
+    },
+    {
+      "id": 9,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef filter_integers(lst):\n    return [x for x in lst if isinstance(x, int)]\n```",
+      "processed_text": "```python\ndef filter_integers(lst):\n    return [x for x in lst if isinstance(x, int)]\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 110,
+        "completion_tokens": 25
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `filter_integers` that does the following: Filter given list of any python values only for integers\n    >>> filter_integers(['a', 3.14, 5])\n    [5]\n    >>> filter_integers([1, 2, 3, 'abc', {}, []])\n    [1, 2, 3]"
+    },
+    {
+      "id": 10,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef double_the_difference(lst):\n    return sum([i**2 for i in lst if isinstance(i, int) and i > 0 and i % 2 != 0])\n```",
+      "processed_text": "```python\ndef double_the_difference(lst):\n    return sum([i**2 for i in lst if isinstance(i, int) and i > 0 and i % 2 != 0])\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 169,
+        "completion_tokens": 42
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `double_the_difference` that does the following: Given a list of numbers, return the sum of squares of the numbers\n    in the list that are odd. Ignore numbers that are negative or not integers.\n    \n    double_the_difference([1, 3, 2, 0]) == 1 + 9 + 0 + 0 = 10\n    double_the_difference([-1, -2, 0]) == 0\n    double_the_difference([9, -2]) == 81\n    double_the_difference([0]) == 0  \n   \n    If the input list is empty, return 0."
+    },
+    {
+      "id": 11,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef count_nums(arr):\n    return sum(sum(map(int, str(abs(i)))) != 0 for i in arr)\n```",
+      "processed_text": "```python\ndef count_nums(arr):\n    return sum(sum(map(int, str(abs(i)))) != 0 for i in arr)\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 155,
+        "completion_tokens": 29
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `count_nums` that does the following: Write a function count_nums which takes an array of integers and returns\n    the number of elements which has a sum of digits > 0.\n    If a number is negative, then its first signed digit will be negative:\n    e.g. -123 has signed digits -1, 2, and 3.\n    >>> count_nums([]) == 0\n    >>> count_nums([-1, 11, -11]) == 1\n    >>> count_nums([1, 1, 2]) == 3"
+    },
+    {
+      "id": 12,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef sum_product(lst):\n    return sum(lst), eval('*'.join(map(str, lst)) if lst else 1)\n```",
+      "processed_text": "```python\ndef sum_product(lst):\n    return sum(lst), eval('*'.join(map(str, lst)) if lst else 1)\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 127,
+        "completion_tokens": 30
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `sum_product` that does the following: For a given list of integers, return a tuple consisting of a sum and a product of all the integers in a list.\n    Empty sum should be equal to 0 and empty product should be equal to 1.\n    >>> sum_product([])\n    (0, 1)\n    >>> sum_product([1, 2, 3, 4])\n    (10, 24)"
+    },
+    {
+      "id": 13,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef filter_by_substring(strings, substring):\n    return [s for s in strings if substring in s]\n```",
+      "processed_text": "```python\ndef filter_by_substring(strings, substring):\n    return [s for s in strings if substring in s]\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 110,
+        "completion_tokens": 27
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `filter_by_substring` that does the following: Filter an input list of strings only for ones that contain given substring\n    >>> filter_by_substring([], 'a')\n    []\n    >>> filter_by_substring(['abc', 'bacd', 'cde', 'array'], 'a')\n    ['abc', 'bacd', 'array']"
+    },
+    {
+      "id": 14,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef strlen(s):\n    return len(s)\n```",
+      "processed_text": "```python\ndef strlen(s):\n    return len(s)\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 70,
+        "completion_tokens": 14
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `strlen` that does the following: Return length of given string\n    >>> strlen('')\n    0\n    >>> strlen('abc')\n    3"
+    },
+    {
+      "id": 15,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef fib(n):\n    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        a, b = 0, 1\n        for _ in range(2, n + 1):\n            a, b = b, a + b\n        return b\n```",
+      "processed_text": "```python\ndef fib(n):\n    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    else:\n        a, b = 0, 1\n        for _ in range(2, n + 1):\n            a, b = b, a + b\n        return b\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 82,
+        "completion_tokens": 75
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `fib` that does the following: Return n-th Fibonacci number.\n    >>> fib(10)\n    55\n    >>> fib(1)\n    1\n    >>> fib(8)\n    21"
+    },
+    {
+      "id": 16,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef largest_prime_factor(n):\n    i = 2\n    while i * i <= n:\n        if n % i:\n            i += 1\n        else:\n            n //= i\n    return n\n```",
+      "processed_text": "```python\ndef largest_prime_factor(n):\n    i = 2\n    while i * i <= n:\n        if n % i:\n            i += 1\n        else:\n            n //= i\n    return n\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 94,
+        "completion_tokens": 49
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `largest_prime_factor` that does the following: Return the largest prime factor of n. Assume n > 1 and is not a prime.\n    >>> largest_prime_factor(13195)\n    29\n    >>> largest_prime_factor(2048)\n    2"
+    },
+    {
+      "id": 17,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\nfrom collections import deque\n\ndef minPath(grid, k):\n    n = len(grid)\n    directions = [(0, 1), (0, -1), (1, 0), (-1, 0)]\n    visited = set()\n    queue = deque([(grid[i][j], i, j, [grid[i][j]]) for i in range(n) for j in range(n)])\n    res = [float('inf')] * k\n    \n    while queue:\n        val, x, y, path = queue.popleft()\n        \n        if len(path) == k:\n            if path < res:\n                res = path\n        elif len(path) < k:\n            for dx, dy in directions:\n                nx, ny = x + dx, y + dy\n                if 0 <= nx < n and 0 <= ny < n and (nx, ny) not in visited:\n                    visited.add((nx, ny))\n                    queue.append((grid[nx][ny], nx, ny, path + [grid[nx][ny]]))\n                    visited.remove((nx, ny))\n                    \n    return res\n```",
+      "processed_text": "```python\nfrom collections import deque\n\ndef minPath(grid, k):\n    n = len(grid)\n    directions = [(0, 1), (0, -1), (1, 0), (-1, 0)]\n    visited = set()\n    queue = deque([(grid[i][j], i, j, [grid[i][j]]) for i in range(n) for j in range(n)])\n    res = [float('inf')] * k\n    \n    while queue:\n        val, x, y, path = queue.popleft()\n        \n        if len(path) == k:\n            if path < res:\n                res = path\n        elif len(path) < k:\n            for dx, dy in directions:\n                nx, ny = x + dx, y + dy\n                if 0 <= nx < n and 0 <= ny < n and (nx, ny) not in visited:\n                    visited.add((nx, ny))\n                    queue.append((grid[nx][ny], nx, ny, path + [grid[nx][ny]]))\n                    visited.remove((nx, ny))\n                    \n    return res\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 426,
+        "completion_tokens": 234
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `minPath` that does the following: Given a grid with N rows and N columns (N >= 2) and a positive integer k, \n    each cell of the grid contains a value. Every integer in the range [1, N * N]\n    inclusive appears exactly once on the cells of the grid.\n\n    You have to find the minimum path of length k in the grid. You can start\n    from any cell, and in each step you can move to any of the neighbor cells,\n    in other words, you can go to cells which share an edge with you current\n    cell.\n    Please note that a path of length k means visiting exactly k cells (not\n    necessarily distinct).\n    You CANNOT go off the grid.\n    A path A (of length k) is considered less than a path B (of length k) if\n    after making the ordered lists of the values on the cells that A and B go\n    through (let's call them lst_A and lst_B), lst_A is lexicographically less\n    than lst_B, in other words, there exist an integer index i (1 <= i <= k)\n    such that lst_A[i] < lst_B[i] and for any j (1 <= j < i) we have\n    lst_A[j] = lst_B[j].\n    It is guaranteed that the answer is unique.\n    Return an ordered list of the values on the cells that the minimum path go through.\n\n    Examples:\n\n        Input: grid = [ [1,2,3], [4,5,6], [7,8,9]], k = 3\n        Output: [1, 2, 1]\n\n        Input: grid = [ [5,9,3], [4,1,6], [7,8,2]], k = 1\n        Output: [1]"
+    },
+    {
+      "id": 18,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef solve(s):\n    if s.isalpha():\n        return s.swapcase()\n    elif any(c.isalpha() for c in s):\n        return s.swapcase()\n    else:\n        return s[::-1]\n```",
+      "processed_text": "```python\ndef solve(s):\n    if s.isalpha():\n        return s.swapcase()\n    elif any(c.isalpha() for c in s):\n        return s.swapcase()\n    else:\n        return s[::-1]\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 140,
+        "completion_tokens": 48
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `solve` that does the following: You are given a string s.\n    if s[i] is a letter, reverse its case from lower to upper or vise versa, \n    otherwise keep it as it is.\n    If the string contains no letters, reverse the string.\n    The function should return the resulted string.\n    Examples\n    solve(\"1234\") = \"4321\"\n    solve(\"ab\") = \"AB\"\n    solve(\"#a@C\") = \"#A@c\""
+    },
+    {
+      "id": 19,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef is_prime(n):\n    if n <= 1:\n        return False\n    if n == 2:\n        return True\n    if n % 2 == 0:\n        return False\n    max_divisor = int(n**0.5) + 1\n    for d in range(3, max_divisor, 2):\n        if n % d == 0:\n            return False\n    return True\n\ndef words_in_sentence(sentence):\n    words = sentence.split()\n    prime_words = [word for word in words if is_prime(len(word))]\n    return ' '.join(prime_words)\n```",
+      "processed_text": "```python\ndef is_prime(n):\n    if n <= 1:\n        return False\n    if n == 2:\n        return True\n    if n % 2 == 0:\n        return False\n    max_divisor = int(n**0.5) + 1\n    for d in range(3, max_divisor, 2):\n        if n % d == 0:\n            return False\n    return True\n\ndef words_in_sentence(sentence):\n    words = sentence.split()\n    prime_words = [word for word in words if is_prime(len(word))]\n    return ' '.join(prime_words)\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 178,
+        "completion_tokens": 131
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `words_in_sentence` that does the following: You are given a string representing a sentence,\n    the sentence contains some words separated by a space,\n    and you have to return a string that contains the words from the original sentence,\n    whose lengths are prime numbers,\n    the order of the words in the new string should be the same as the original one.\n\n    Example 1:\n        Input: sentence = \"This is a test\"\n        Output: \"is\"\n\n    Example 2:\n        Input: sentence = \"lets go for swimming\"\n        Output: \"go for\"\n\n    Constraints:\n        * 1 <= len(sentence) <= 100\n        * sentence contains only letters"
+    },
+    {
+      "id": 20,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef decode_shift(encoded_str):\n    decoded_str = \"\"\n    for char in encoded_str:\n        if char.isalpha():\n            ascii_offset = 97 if char.islower() else 65\n            decoded_str += chr((ord(char) - ascii_offset - 5) % 26 + ascii_offset)\n        else:\n            decoded_str += char\n    return decoded_str\n```",
+      "processed_text": "```python\ndef decode_shift(encoded_str):\n    decoded_str = \"\"\n    for char in encoded_str:\n        if char.isalpha():\n            ascii_offset = 97 if char.islower() else 65\n            decoded_str += chr((ord(char) - ascii_offset - 5) % 26 + ascii_offset)\n        else:\n            decoded_str += char\n    return decoded_str\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 62,
+        "completion_tokens": 81
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `decode_shift` that does the following: returns encoded string by shifting every character by 5 in the alphabet."
+    },
+    {
+      "id": 21,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef even_odd_count(num):\n    even_count = 0\n    odd_count = 0\n    for digit in str(abs(num)):\n        if int(digit) % 2 == 0:\n            even_count += 1\n        else:\n            odd_count += 1\n    return (even_count, odd_count)\n```",
+      "processed_text": "```python\ndef even_odd_count(num):\n    even_count = 0\n    odd_count = 0\n    for digit in str(abs(num)):\n        if int(digit) % 2 == 0:\n            even_count += 1\n        else:\n            odd_count += 1\n    return (even_count, odd_count)\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 98,
+        "completion_tokens": 72
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `even_odd_count` that does the following: Given an integer. return a tuple that has the number of even and odd digits respectively.\n\n     Example:\n        even_odd_count(-12) ==> (1, 1)\n        even_odd_count(123) ==> (1, 2)"
+    },
+    {
+      "id": 22,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef even_odd_palindrome(n):\n    even_palindromes = 0\n    odd_palindromes = 0\n    for i in range(1, n+1):\n        if str(i) == str(i)[::-1]:\n            if i % 2 == 0:\n                even_palindromes += 1\n            else:\n                odd_palindromes += 1\n    return (even_palindromes, odd_palindromes)\n```",
+      "processed_text": "```python\ndef even_odd_palindrome(n):\n    even_palindromes = 0\n    odd_palindromes = 0\n    for i in range(1, n+1):\n        if str(i) == str(i)[::-1]:\n            if i % 2 == 0:\n                even_palindromes += 1\n            else:\n                odd_palindromes += 1\n    return (even_palindromes, odd_palindromes)\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 243,
+        "completion_tokens": 104
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `even_odd_palindrome` that does the following: Given a positive integer n, return a tuple that has the number of even and odd\n    integer palindromes that fall within the range(1, n), inclusive.\n\n    Example 1:\n\n        Input: 3\n        Output: (1, 2)\n        Explanation:\n        Integer palindrome are 1, 2, 3. one of them is even, and two of them are odd.\n\n    Example 2:\n\n        Input: 12\n        Output: (4, 6)\n        Explanation:\n        Integer palindrome are 1, 2, 3, 4, 5, 6, 7, 8, 9, 11. four of them are even, and 6 of them are odd.\n\n    Note:\n        1. 1 <= n <= 10^3\n        2. returned tuple has the number of even and odd integer palindromes respectively."
+    },
+    {
+      "id": 23,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef correct_bracketing(brackets):\n    stack = []\n    for bracket in brackets:\n        if bracket == \"<\":\n            stack.append(bracket)\n        elif bracket == \">\":\n            if not stack:\n                return False\n            stack.pop()\n    return not stack\n```",
+      "processed_text": "```python\ndef correct_bracketing(brackets):\n    stack = []\n    for bracket in brackets:\n        if bracket == \"<\":\n            stack.append(bracket)\n        elif bracket == \">\":\n            if not stack:\n                return False\n            stack.pop()\n    return not stack\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 121,
+        "completion_tokens": 59
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `correct_bracketing` that does the following: brackets is a string of \"<\" and \">\".\n    return True if every opening bracket has a corresponding closing bracket.\n\n    >>> correct_bracketing(\"<\")\n    False\n    >>> correct_bracketing(\"<>\")\n    True\n    >>> correct_bracketing(\"<<><>>\")\n    True\n    >>> correct_bracketing(\"><<>\")\n    False"
+    },
+    {
+      "id": 24,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef minSubArraySum(nums):\n    min_sum = float('inf')\n    current_sum = 0\n\n    for num in nums:\n        current_sum = min(num, current_sum + num)\n        min_sum = min(min_sum, current_sum)\n\n    return min_sum\n```",
+      "processed_text": "```python\ndef minSubArraySum(nums):\n    min_sum = float('inf')\n    current_sum = 0\n\n    for num in nums:\n        current_sum = min(num, current_sum + num)\n        min_sum = min(min_sum, current_sum)\n\n    return min_sum\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 119,
+        "completion_tokens": 61
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `minSubArraySum` that does the following: Given an array of integers nums, find the minimum sum of any non-empty sub-array\n    of nums.\n    Example\n    minSubArraySum([2, 3, 4, 1, 2, 4]) == 1\n    minSubArraySum([-1, -2, -3]) == -6"
+    },
+    {
+      "id": 25,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\nimport math\n\ndef triangle_area(a, b, c):\n    if a + b > c and a + c > b and b + c > a:\n        s = (a + b + c) / 2\n        return round(math.sqrt(s * (s - a) * (s - b) * (s - c)), 2)\n    else:\n        return -1\n```",
+      "processed_text": "```python\nimport math\n\ndef triangle_area(a, b, c):\n    if a + b > c and a + c > b and b + c > a:\n        s = (a + b + c) / 2\n        return round(math.sqrt(s * (s - a) * (s - b) * (s - c)), 2)\n    else:\n        return -1\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 148,
+        "completion_tokens": 86
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `triangle_area` that does the following: Given the lengths of the three sides of a triangle. Return the area of\n    the triangle rounded to 2 decimal points if the three sides form a valid triangle. \n    Otherwise return -1\n    Three sides make a valid triangle when the sum of any two sides is greater \n    than the third side.\n    Example:\n    triangle_area(3, 4, 5) == 6.00\n    triangle_area(1, 2, 10) == -1"
+    },
+    {
+      "id": 26,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef separate_paren_groups(s):\n    s = s.replace(' ', '')\n    groups = []\n    temp = ''\n    count = 0\n    for c in s:\n        temp += c\n        if c == '(':\n            count += 1\n        else:\n            count -= 1\n        if count == 0:\n            groups.append(temp)\n            temp = ''\n    return groups\n```",
+      "processed_text": "```python\ndef separate_paren_groups(s):\n    s = s.replace(' ', '')\n    groups = []\n    temp = ''\n    count = 0\n    for c in s:\n        temp += c\n        if c == '(':\n            count += 1\n        else:\n            count -= 1\n        if count == 0:\n            groups.append(temp)\n            temp = ''\n    return groups\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 137,
+        "completion_tokens": 86
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `separate_paren_groups` that does the following: Input to this function is a string containing multiple groups of nested parentheses. Your goal is to\n    separate those group into separate strings and return the list of those.\n    Separate groups are balanced (each open brace is properly closed) and not nested within each other\n    Ignore any spaces in the input string.\n    >>> separate_paren_groups('( ) (( )) (( )( ))')\n    ['()', '(())', '(()())']"
+    },
+    {
+      "id": 27,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef triples_sum_to_zero(nums):\n    nums.sort()\n    for i in range(len(nums) - 2):\n        left, right = i + 1, len(nums) - 1\n        while left < right:\n            total = nums[i] + nums[left] + nums[right]\n            if total < 0:\n                left += 1\n            elif total > 0:\n                right -= 1\n            else:\n                return True\n    return False\n```",
+      "processed_text": "```python\ndef triples_sum_to_zero(nums):\n    nums.sort()\n    for i in range(len(nums) - 2):\n        left, right = i + 1, len(nums) - 1\n        while left < right:\n            total = nums[i] + nums[left] + nums[right]\n            if total < 0:\n                left += 1\n            elif total > 0:\n                right -= 1\n            else:\n                return True\n    return False\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 189,
+        "completion_tokens": 102
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `triples_sum_to_zero` that does the following: triples_sum_to_zero takes a list of integers as an input.\n    it returns True if there are three distinct elements in the list that\n    sum to zero, and False otherwise.\n\n    >>> triples_sum_to_zero([1, 3, 5, 0])\n    False\n    >>> triples_sum_to_zero([1, 3, -2, 1])\n    True\n    >>> triples_sum_to_zero([1, 2, 3, 7])\n    False\n    >>> triples_sum_to_zero([2, 4, -5, 3, 9, 7])\n    True\n    >>> triples_sum_to_zero([1])\n    False"
+    },
+    {
+      "id": 28,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef compare(scores, guesses):\n    return [abs(s - g) for s, g in zip(scores, guesses)]\n```",
+      "processed_text": "```python\ndef compare(scores, guesses):\n    return [abs(s - g) for s, g in zip(scores, guesses)]\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 261,
+        "completion_tokens": 29
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `compare` that does the following: I think we all remember that feeling when the result of some long-awaited\n    event is finally known. The feelings and thoughts you have at that moment are\n    definitely worth noting down and comparing.\n    Your task is to determine if a person correctly guessed the results of a number of matches.\n    You are given two arrays of scores and guesses of equal length, where each index shows a match. \n    Return an array of the same length denoting how far off each guess was. If they have guessed correctly,\n    the value is 0, and if not, the value is the absolute difference between the guess and the score.\n    \n    \n    example:\n\n    compare([1,2,3,4,5,1],[1,2,3,4,2,-2]) -> [0,0,0,0,3,3]\n    compare([0,5,0,0,0,4],[4,1,1,0,0,-2]) -> [4,4,1,0,0,6]"
+    },
+    {
+      "id": 29,
+      "domain": "code_python",
+      "model_type": "instruct",
+      "model_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "raw_text": "```python\ndef get_row(lst, x):\n    coords = [(i, j) for i, row in enumerate(lst) for j, val in enumerate(row) if val == x]\n    return sorted(coords, key=lambda x: (x[0], -x[1]))\n```",
+      "processed_text": "```python\ndef get_row(lst, x):\n    coords = [(i, j) for i, row in enumerate(lst) for j, val in enumerate(row) if val == x]\n    return sorted(coords, key=lambda x: (x[0], -x[1]))\n```",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 289,
+        "completion_tokens": 60
+      },
+      "prefix_used": null,
+      "instruction_used": "Write a Python function called `get_row` that does the following: You are given a 2 dimensional data, as a nested lists,\n    which is similar to matrix, however, unlike matrices,\n    each row may contain a different number of columns.\n    Given lst, and integer x, find integers x in the list,\n    and return list of tuples, [(x1, y1), (x2, y2) ...] such that\n    each tuple is a coordinate - (row, columns), starting with 0.\n    Sort coordinates initially by rows in ascending order.\n    Also, sort coordinates of the row by columns in descending order.\n    \n    Examples:\n    get_row([\n      [1,2,3,4,5,6],\n      [1,2,3,4,1,6],\n      [1,2,3,4,5,1]\n    ], 1) == [(0, 0), (1, 4), (1, 0), (2, 5), (2, 0)]\n    get_row([], 1) == []\n    get_row([[], [1], [1, 2, 3]], 3) == [(2, 2)]"
+    }
+  ]
+}

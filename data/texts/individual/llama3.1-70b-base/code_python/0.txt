@@ -1,0 +1,5 @@
+if a < b:
+        start, end = a, b
+    else:
+        start, end = b, a
+    return list(filter(lambda i: i % 2 == 0, range(start, end + 1)))

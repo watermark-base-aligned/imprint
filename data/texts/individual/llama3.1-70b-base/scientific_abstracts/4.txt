@@ -1,0 +1,24 @@
+follow a finite mixture of distributions , each member of which is a two - parameter exponential family distribution . 
+ in the binary case , this leads to a mixture of logistic regressions and in the count case , a mixture of poisson regressions . 
+ conditions for existence of maximum likelihood estimates are established and an estimation procedure is provided . 
+ model performance is examined with both simulated data and real data from a scientific study . 
+ 
+if the mixture distribution is a mixture of distributions each of which is normal , with the same mean and covariance but different parameters . 
+What is the type of data that is analyzed?
+	- categorical data
+---
+finite mixture distributions arise in sampling a heterogeneous population . 
+ data drawn from such a population will exhibit extra variability relative to any single subpopulation . 
+ statistical models based on finite mixtures can assist in the analysis of categorical and count outcomes when standard generalized linear models ( glms ) can not adequately account for variability observed in the data . 
+ we propose an extension of glm where the response is assumed to follow a finite mixture of distributions , each member of which is a two - parameter exponential family distribution . 
+ in the binary case , this leads to a mixture of logistic regressions and in the count case , a mixture of poisson regressions . 
+ conditions for existence of maximum likelihood estimates are established and an estimation procedure is provided . 
+ model performance is examined with both simulated data and real data from a scientific study . 
+ 
+if the mixture distribution is a mixture of distributions each of which is normal , with the same mean and covariance but different parameters . 
+How many distributions make up the population ?
+	- more than one
+---
+finite mixture distributions arise in sampling a heterogeneous population . 
+ data drawn from such a population will exhibit extra variability relative to any single subpopulation . 
+ statistical models based on finite mixtures can assist in the analysis of categorical and count outcomes when standard generalized linear models ( glms ) can not adequately account for variability observed in the data .

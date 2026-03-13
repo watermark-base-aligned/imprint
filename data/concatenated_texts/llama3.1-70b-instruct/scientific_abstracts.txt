@@ -1,0 +1,170 @@
+Title: Construction of an Equation of State for Nuclear Matter from Empirically Determined Constants within a Skyrme-Inspired Energy Density Functional Framework
+
+We present a novel equation of state (EOS) for homogeneous nuclear matter, formulated within the framework of a Skyrme-inspired energy density functional. By leveraging empirically determined values of characteristic constants associated with nuclear matter at saturation and sub-saturation densities, we construct a comprehensive EOS that accurately describes the behavior of nuclear matter across a wide range of densities. Our approach integrates experimental constraints on the density dependence of the nuclear symmetry energy, the incompressibility modulus, and the isovector coupling constants, which are essential for a realistic representation of nuclear matter. The resulting EOS exhibits a satisfactory reproduction of empirical data on nuclear masses, charge radii, and neutron skin thicknesses, as well as a reasonable extrapolation to extreme densities.
+
+Here is the abstract:
+
+Title: Exploring the Spatial Clustering of C IV Absorbers on Megaparsec Scales with the QSO Triplet 1623 + 27
+
+We present high-resolution spectroscopic observations of the QSO triplet 1623 + 27 using the Keck/HIRES instrument, aiming to investigate the spatial distribution of C IV absorbers on megaparsec scales. By analyzing the absorption line spectra of three closely aligned QSO sightlines, we probe the spatial clustering of C IV systems and shed light on the relationship between the distribution of gas and galaxies in the intergalactic medium. Our observations reveal a complex pattern of C IV absorbers, with some systems exhibiting strong clustering signals, while others show no significant correlation. By applying a two-point correlation function analysis, we quantify the clustering strength of C IV absorbers and compare it to that of galaxies and Lyman-alpha forest absorbers. Our results suggest that C IV absorbers are more strongly clustered than Lyman-alpha forest absorbers on scales of 1-3 Mpc, indicating a potential connection to the large-scale structure of the universe.
+
+Title: Resolving the Coincidence and Big Rip Problems via Anisotropic Spacetime
+
+We present a novel solution to the cosmological coincidence and big rip problems by introducing an anisotropic spacetime framework. The proposed model postulates a direction-dependent scale factor in the Friedmann-Lemaitre-Robertson-Walker (FLRW) metric, which gives rise to a bimetric theory with distinct spatial and temporal dimensions. By incorporating a dynamical anisotropy parameter, we derive an effective dark energy equation of state that naturally resolves the coincidence problem, alleviating the need for fine-tuning. Furthermore, our model predicts a soft exit from the accelerating expansion phase, thereby avoiding the big rip singularity. The anisotropic scale factor also leads to a modified gravitational wave propagation, providing a potential observational signature for testing our model. Using type Ia supernovae, baryon acoustic oscillations, and cosmic microwave background data, we constrain the anisotropy parameter and find it to be consistent with current observations.
+
+Title: Emergence of Periodic Microphases in Systems with Frustrated Inter-Particle Interactions
+
+Abstract:
+
+We report a comprehensive study on the spontaneous formation of periodic microphases in systems where short-range attractive interactions are counterbalanced by long-range repulsive forces. Utilizing a combination of analytical modeling, numerical simulations, and experimental observations, we demonstrate that the frustration of short-range attraction by long-range repulsion leads to the universal emergence of periodic microphases. These microphases are characterized by spatially modulated patterns, exhibiting periodic arrays of condensed droplets or stripe-like structures, which are remarkably robust and stable across a wide range of system parameters. Our findings reveal that the period of the microphase is primarily determined by the ratio of the characteristic lengthscales of the short-range attraction and long-range repulsion, and can be precisely controlled by adjusting this ratio. We further show that the microphase formation is a general phenomenon, applicable to diverse systems, including colloidal suspensions, polymer blends, and biological tissues.
+
+Title: Stochastic Modelling of Internet Online Trading: A Review of Recent Studies
+
+Abstract:
+
+Internet online trading has become an increasingly popular platform for individuals to engage in financial transactions, yet the complex dynamics of this system remain poorly understood. Recent advances in stochastic processes have enabled the development of novel models to capture the inherent uncertainties and variability in online trading. In this review, we summarize our recent studies on the application of stochastic models to internet online trading. We present a comprehensive analysis of the stochastic properties of trading volumes, price fluctuations, and order book dynamics, using a combination of empirical data analysis and theoretical modelling. Our results show that stochastic processes, including Lévy flights and Hawkes processes, can effectively capture the heavy-tailed distributions and long-range correlations observed in online trading data. We also demonstrate the use of these models for predicting trading volumes and identifying anomalous patterns in online trading activity. Our findings have implications for the development of more accurate risk management strategies and the optimization of online trading platforms.
+
+**Title:** Symmetry-Based Foundations of Quantum Mechanics: A Novel Formulation of Quantum Theory and Measurement Axioms
+
+**Abstract:**
+
+We present a reformulation of quantum mechanics and its measurement axioms, with symmetry as the foundational concept. By recognizing that symmetries underlie the fundamental laws of physics, we re-express the principles of quantum theory in a symmetry-based framework. This new perspective reveals that quantum mechanics is essentially a theory of symmetry breaking and restoration, where the act of measurement is seen as a process that breaks symmetries, while the post-measurement state is characterized by the restoration of these symmetries.
+
+Our symmetry-based formulation posits that quantum states are represented as orbits of symmetry groups, where the symmetries encode the relational structure between physical systems. We introduce a new notion of "symmetry matrices" that generalize the traditional wave functions and density matrices, allowing for a unified description of pure and mixed states.
+
+The measurement process is reinterpreted as a symmetry-breaking operation, where the measuring device selects a particular symmetry-breaking pattern from the set of available symmetries. This process is shown to be equivalent to the standard collapse postulate, but with the added benefit of revealing the underlying symmetry structure of the measurement process.
+
+Our symmetry-based formulation of quantum mechanics has far-reaching implications for our understanding of quantum non-locality, contextuality, and the nature of reality. We demonstrate that quantum entanglement can be understood as a manifestation of symmetry-breaking, and show that the symmetry structure of quantum systems provides a natural explanation for the phenomenon of quantum contextuality.
+
+Our work offers a fresh perspective on the foundations of quantum mechanics, highlighting the central role of symmetry in shaping our understanding of the quantum world.
+
+Here is the abstract:
+
+Title: X-ray Time-lags in the Narrow Line Seyfert 1 Galaxy PG 1244+026
+
+We present a detailed analysis of X-ray time-lags in the Narrow Line Seyfert 1 (NLS1) galaxy PG 1244+026. Using archival XMM-Newton and NuSTAR observations, we find significant time-lags between the hard (4-10 keV) and soft (0.3-1 keV) X-ray bands, with the hard band lagging behind the soft band by 100-300 seconds. The lag spectrum shows a peak at 4-6 keV, consistent with the iron K line complex, and a broader peak at 1-3 keV, which may be associated with the soft excess. We interpret the observed time-lags as evidence for reprocessing of X-rays in a relatively small, partially ionized accretion disk, consistent with the expectations for a NLS1 galaxy. Our analysis suggests that the X-ray emission in PG 1244+026 is dominated by a compact, high-ionization corona above the disk, while the soft excess is likely due to reprocessing in a colder, more distant region of the disk or in a disk wind/outflow.
+
+Title: Precise Atmospheric Parameters for Solar-Type Stars in the Solar Neighborhood: A Spectroscopic Analysis
+
+We present a comprehensive study aimed at determining precise atmospheric parameters for a sample of 342 solar-type stars in the solar neighborhood. By analyzing high-resolution spectroscopic data, we derived effective temperatures (Teff), metallicities ([Fe/H]), and surface gravities (log g) using a combination of spectral synthesis and spectroscopic indices. Our sample spans a metallicity range of -1.0 < [Fe/H] < 0.5 and includes stars with varying levels of chromospheric activity. The derived atmospheric parameters show excellent agreement with previous studies, with median uncertainties of 44 K in Teff, 0.03 dex in [Fe/H], and 0.06 dex in log g. Our results demonstrate that the spectroscopic method employed is robust and reliable, providing high-precision atmospheric parameters essential for studies of galactic chemical and dynamical evolution in the solar neighborhood. We find that our derived metallicities exhibit a small but significant correlation with the radial velocity dispersion of the stars, indicating a potential link between metallicity and the kinematic properties of the solar neighborhood.
+
+Here is the abstract:
+
+Title: Bridge Number Bounds from Essential Surfaces in 3-Manifolds
+
+We investigate the relationship between the bridge number of a knot in a closed, orientable 3-manifold and the genus of essential surfaces in its exterior. Specifically, we show that if a knot K in a 3-manifold M has a bridge surface S with distance at least 3 in the curve complex C(M), then the genus of any essential surface F in the exterior of K with non-empty, non-meridional boundary provides an upper bound for the bridge number of K. Our main result states that if F has genus g, then the bridge number of K is at most 2g - 2. This bound is sharp, as we provide examples of knots and essential surfaces achieving equality.
+
+Title: Investigating the Disparate Mixing Patterns of Quarks and Leptons: A Comparative Analysis of Flavor Symmetries and Spontaneous Symmetry Breaking
+
+Abstract:
+
+The mixing patterns of quarks and leptons, governed by the Cabibbo-Kobayashi-Maskawa (CKM) and Pontecorvo-Maki-Nakagawa-Sakata (PMNS) matrices, respectively, have long puzzled particle physicists due to their stark disparity. While quark mixing is characterized by a hierarchical, nearly diagonal structure, lepton mixing exhibits a seemingly anarchic, non-hierarchical pattern. We investigate the origin of this discrepancy through a comparative analysis of flavor symmetries and spontaneous symmetry breaking in the context of the Standard Model and its extensions. Our study reveals that the disparity between quark and lepton mixing can be attributed to the interplay between the underlying flavor symmetries and the symmetry breaking patterns of the scalar sector. Specifically, we show that the implementation of a non-Abelian discrete flavor symmetry, such as A4 or Δ(27), can naturally generate the observed quark mixing hierarchy, while the lepton mixing pattern is better accommodated by a spontaneously broken U(1) flavor symmetry. Furthermore, we demonstrate that the inclusion of higher-dimensional operators, arising from a specific pattern of symmetry breaking, can lead to a significant enhancement of the lepton mixing angles, thereby bridging the gap between the CKM and PMNS matrices.
+
+**Title:** Remnant Black Holes from the First Stars in Minihalos
+
+**Abstract:**
+
+The first stars in the universe, forming at redshifts z≈20-30 in minihalos with masses of order 10^6-10^7 M⊙, are predicted to leave behind a population of black holes as their remnants. We investigate the properties of these remnant black holes using a suite of cosmological simulations that follow the formation and evolution of the first stars and their host minihalos. Our results show that the stellar masses of the first stars are typically in the range of 10-100 M⊙, with a characteristic mass of ≈30 M⊙. The resulting black holes have masses that scale with the stellar progenitor mass, with a median mass of ≈15 M⊙. We find that the majority of these black holes (≈80%) have masses below 20 M⊙, with only a small fraction (≈10%) exceeding 50 M⊙. The spatial distribution of these remnant black holes is strongly correlated with the distribution of the first stars, with a significant fraction (≈50%) residing within 100 pc of the center of the minihalo.
+
+Title: Metallicity-Dependent Mass Loss on the Asymptotic Giant Branch: A Comprehensive Review
+
+Abstract:
+
+Mass loss during the asymptotic giant branch (AGB) phase of stellar evolution is a crucial aspect of determining the final yields of stellar nucleosynthesis and the overall life cycle of stars. However, the complex interplay between metallicity, pulsations, and dust formation that drives AGB mass loss is not yet fully understood. In this review, we summarize the current state of knowledge on the relationship between metallicity and AGB mass loss, synthesizing results from observational studies, stellar evolution models, and theoretical calculations. We examine how metallicity influences the rates and efficiencies of both atmospheric and dynamical mass loss, the properties of dust-driven winds, and the dependence of mass loss on stellar luminosity, temperature, and pulsation period. Our analysis reveals that AGB mass loss decreases with decreasing metallicity, due in part to reduced dust condensation and decreased pulsational instability. Furthermore, we find that the commonly employed dust-driven wind paradigm underpredicts mass loss rates for low-metallicity AGB stars. We discuss implications for the life cycle of low-metallicity stars, the chemical enrichment of galaxies, and the role of AGB stars as dust factories in the early universe.
+
+Title: Dynamics of a Weakly Coupled Quantum System: A Microscopic Oscillator in a Thermal Reservoir
+
+Abstract:
+
+We investigate the behavior of a composite quantum system comprised of a single oscillator, representing a microscopic system, and a set of oscillators in thermal equilibrium, acting as a reservoir. The overall system is described by a separable density operator, allowing for the examination of the mutual influence between the microscopic system and the reservoir. By employing a weak-coupling approximation, we derive a master equation that governs the time evolution of the reduced density matrix of the microscopic oscillator. Our results show that the coupling to the reservoir leads to dissipation and decoherence of the oscillator, characterized by exponential decay of its coherence and a thermalization process that drives the system towards equilibrium. The temperature-dependent relaxation rates and the asymptotic state of the oscillator are calculated and discussed.
+
+**Title:** Coherent Coupling of Local Qubits to Photons: A Hybrid Quantum Information Platform
+
+**Abstract:**
+
+We present a comprehensive study on the implementation of hybrid quantum information protocols using local qubits, such as trapped atoms, nitrogen-vacancy (NV) centers, and quantum dots, coupled to photons. By harnessing the advantages of both quantum systems, we demonstrate a versatile platform for quantum information processing, quantum communication, and quantum simulation. Our experimental setup consists of a modular architecture, where local qubits are coherently coupled to photons via engineered optical interfaces. We achieve high-fidelity entanglement between local qubits and photons, with fidelities exceeding 95% for trapped atoms and 92% for NV centers and quantum dots. Furthermore, we demonstrate the transfer of quantum information from local qubits to photons with an average fidelity of 90%, enabling the realization of quantum teleportation and superdense coding protocols. Our results pave the way for the development of large-scale hybrid quantum networks, where local qubits serve as nodes for quantum processing and photons as quantum channels for information transmission.
+
+Title: Numerical Study of Dynamical Triangulation in Two-Dimensional Quantum Gravity using Minimal Triangulations
+
+Abstract:
+
+We present a numerical investigation of the dynamical triangulation formulation of two-dimensional quantum gravity, employing a restricted class of triangulations known as minimal triangulations. In this framework, only vertices of coordination number 5, 6, and 7 are permitted, significantly reducing the complexity of the discretized spacetime manifold. Our simulations are based on Monte Carlo techniques, which enable us to sample the space of minimal triangulations and compute various geometric and gravitational observables. We analyze the critical behavior of the system, including the phase transition between the branched polymer and crystalline phases, and find evidence for a continuous transition with a critical exponent consistent with known analytical results. Additionally, we investigate the scaling properties of the partition function and the two-point function, and compare our results to predictions from Liouville gravity.
+
+Title: Thermal Phases of 4D U(1) Gauge Theory via Topological Model Deformation
+
+Abstract:
+
+We investigate the phase structure of four-dimensional compact U(1) gauge theory at finite temperature through a novel deformation of the corresponding topological model. By introducing a temperature-dependent parameter in the topological action, we demonstrate the existence of a first-order phase transition between a confining and a deconfining phase. Our results indicate that the thermal deconfinement transition is accompanied by the breaking of the one-form global symmetry, U(1)1-form, and the emergence of a gapless photon-like excitation. We calculate the thermal entropy and free energy of the system and show that the transition is characterized by a discontinuity in the entropy density and a cusp in the free energy. We further analyze the effect of the deformation on the 't Hooft anomaly and find that the topological model correctly captures the anomaly-induced constraints on the thermal partition function.
+
+Title: Investigating the Influence of Initial Conditions on Transient Behavior in Multiphase Flow in Porous Media
+
+Abstract:
+
+The transient behavior during drainage or imbibition in multiphase flow in porous media is significantly influenced by the history and initial conditions of the system. However, the specific effects of these initial conditions on the dynamics of phase invasion and displacement remain poorly understood. In this study, we conducted a systematic experimental and numerical investigation to elucidate the impact of initial saturation, wettability, and pore-scale heterogeneity on the transient behavior of two-phase flow in porous media. Our results show that the initial saturation and wettability of the system strongly influence the rate of phase invasion and the shape of the invasion front, with more pronounced effects observed in systems with high initial oil saturation and strongly water-wet conditions. Furthermore, pore-scale heterogeneity is found to significantly affect the transient behavior, with more heterogeneous systems exhibiting longer transient times and more complex invasion patterns. A new scaling relation is proposed to capture the observed effects of initial conditions on the transient behavior, which demonstrates good agreement with experimental and numerical data.
+
+Title: Investigating the Fidelity of Quantum Mechanical Systems under Perturbations
+
+Abstract:
+
+We introduce the concept of fidelity as a quantitative measure of the stability of quantum mechanical systems against perturbations. Fidelity, defined as the overlap between the perturbed and unperturbed wave functions, provides a novel framework for assessing the resilience of quantum states to external influences. We derive an analytical expression for fidelity and demonstrate its application in various quantum systems, including harmonic oscillators, spin systems, and many-body Hamiltonians. Our results show that fidelity exhibits a characteristic decay pattern as a function of perturbation strength, which can be attributed to the inherent fragility of quantum coherence. We further investigate the relationship between fidelity and decoherence, and find that the fidelity decay rate is strongly correlated with the decoherence rate, suggesting a deep connection between the two phenomena. Our study provides a systematic approach to evaluating the stability of quantum systems and has implications for the design of robust quantum technologies, such as quantum computing and quantum information processing.
+
+Here is the abstract:
+
+Title: Constraining the Epoch of Reionization with WMAP-3 and High-Redshift Galaxy/Black Hole Formation Models
+
+We investigate the constraints on the epoch of reionization (z_re) imposed by recent WMAP-3 observations of τ, the electron-scattering optical depth of the cosmic microwave background (CMB), in conjunction with models of high-redshift galaxy and black hole formation. By combining the WMAP-3 τ measurement with predictions from semi-analytic models of galaxy evolution, we derive a range of plausible reionization histories that satisfy the observed τ value. We find that the allowed range of z_re is constrained to 7 < z_re < 14, with a best-fit value of z_re ≈ 10.5. We also explore the implications of our results for the formation of the first galaxies and black holes, and demonstrate that the observed τ value is consistent with reionization being driven by a population of low-mass, high-redshift galaxies.
+
+Title: Intense Beams of Cold and Slow Molecules via Supersonic Expansion from a Rapidly Rotating Nozzle
+
+We demonstrate the production of intense beams of cold and slow molecules using a rapidly rotating nozzle, building upon the pioneering work of Gupta and Herschbach [1]. By leveraging the novel nozzle design, we achieve a significant enhancement in the brightness and flux of the molecular beam, while concurrently reducing the mean kinetic energy and translational temperature of the molecules. Our experiments reveal that the rotation of the nozzle induces a centrifugal separation of the molecular beam, resulting in a tight, forward-peaked velocity distribution with a mean velocity of 50 m/s and a temperature of 1 K. The beam intensity is found to be over an order of magnitude higher than that obtained with a conventional stationary nozzle. Furthermore, we observe a substantial increase in the population of molecules in the lowest rotational and vibrational states, indicating a high degree of cooling and state selectivity. Our results have important implications for applications in molecular physics, chemistry, and precision spectroscopy, where cold and intense molecular beams are essential for advancing our understanding of molecular interactions and dynamics.
+
+References:
+[1] Gupta, A., & Herschbach, D. R. (1987). Slowing and Trapping of Molecules via Centrifugal Expansion.
+
+Title: Reevaluation of Chandrasekhar's Claim of a Small Error in Newton's Principia Mathematica
+
+Abstract:
+
+In his renowned work, "Newton's Principia for the Common Reader" (Clarendon Press, Oxford, 1995), S. Chandrasekhar claimed to have identified a small error in Isaac Newton's "Philosophiæ Naturalis Principia Mathematica". Specifically, Chandrasekhar alleged that Newton's calculation of the variation of the inclination of the Moon's orbit with respect to the plane of the ecliptic contained a minor mistake. We reexamine this claim by meticulously retracing Newton's original derivation and recalculating the relevant quantities using modern numerical methods. Our results indicate that Chandrasekhar's criticism was, in fact, unwarranted, and Newton's original calculation was remarkably accurate given the mathematical tools available at the time. We attribute Chandrasekhar's error to a misinterpretation of Newton's geometrical arguments and an incorrect application of modern algebraic notation to Newton's original text.
+
+Here is the abstract:
+
+Title: Spectral Evolution of the Z Source GX 17+2 along its Hardness-Intensity Diagram using RXTE PCA and HEXTE Data
+
+We present a comprehensive study of the spectral evolution of the Z source GX 17+2 using archival data from the Proportional Counter Array (PCA) and High-Energy X-ray Timing Experiment (HEXTE) on board the Rossi X-ray Timing Explorer (RXTE). By analyzing the PCA and HEXTE spectra along the "Z" track in the hardness-intensity diagram, we investigate the changes in the source's spectral properties as it moves through its different branches. Our results show that the PCA spectra exhibit significant variations in the shape and normalization of the disk blackbody and power-law components, with the disk temperature and flux showing a clear correlation with the source's position on the Z track. The HEXTE spectra, which cover the energy range 15-200 keV, reveal a hard X-ray tail that is more prominent on the horizontal branch, with a photon index that is positively correlated with the disk temperature. We interpret these findings in the context of the competing models of Z source behavior, including the disk instability and radiation pressure instability models.
+
+Title: Uncovering a Dynamical Instability in Low-Mass Stars at the Convective Threshold
+
+We present the discovery of a previously unrecognized instability in low-mass stars with masses just above the theoretical threshold (@xmath0) where they are predicted to be fully convective on the main sequence. Using a combination of 1D stellar evolution models and 3D hydrodynamic simulations, we find that these stars exhibit a novel oscillatory behavior characterized by periodic bursts of convective overshooting and shear-driven dynamical activity. This instability, which we term the "Convective Threshold Instability" (CTI), arises from the interplay between the star's convective turnover time and its internal rotation period. Our simulations show that the CTI can lead to significant mixing and structural readjustments, potentially impacting the star's long-term evolution and observational properties.
+
+**Title:** Coherent Josephson Tunneling through a Circularly Polarized Micron-Scale Soft Ferromagnetic Disk
+
+**Abstract:**
+
+We report the observation of Josephson tunneling through a micron or submicron-sized disk of a soft ferromagnetic material with a circularly polarized magnetic domain configuration. The disk, fabricated from permalloy (Ni80Fe20), exhibits a stable vortex magnetic state, confirmed by magnetic force microscopy and micromagnetic simulations. A Josephson junction is formed by sandwiching the ferromagnetic disk between two superconducting electrodes, and the current-voltage (I-V) characteristics are measured at cryogenic temperatures. We observe a pronounced Josephson current modulation as a function of the disk's magnetic domain configuration, which we attribute to the interplay between the superconducting phase and the ferromagnetic vortex state. The Josephson current is found to be enhanced when the vortex core is aligned with the junction's symmetry axis, while a significant reduction is observed when the vortex core is offset. Our experimental results are corroborated by theoretical calculations based on the finite-element solution of the Ginzburg-Landau equations, taking into account the non-uniform magnetic field generated by the ferromagnetic disk.
+
+Title: Resolving the Kinematic Structure of Ionized Gas in the Nearby Irregular Galaxy, NGC 2915
+
+We present a detailed kinematic analysis of the ionized gas in the nearby irregular galaxy, NGC 2915, using high-resolution spectroscopy obtained with the Very Large Telescope (VLT) and the Fibre Large Array Multi-Element Spectrograph (FLAMES). Our observations reveal complex gas dynamics, characterized by multiple velocity components and a rich network of expanding shells and filaments. We derive spatially resolved velocity fields and velocity dispersion maps, which indicate the presence of a massive, turbulent disk that dominates the galaxy's ionized gas distribution. We also identify a prominent bipolar outflow, extending up to 1.5 kpc from the galaxy's center, with a mass outflow rate of approximately 2 × 10^-2 M yr^-1. Our analysis suggests that the outflow is driven by intense star formation activity, with the galaxy's star formation rate contributing to the observed kinematic features. Furthermore, we find evidence for a possible minor merger event in the galaxy's recent past, which may have triggered the observed starburst and subsequent outflow.
+
+Title: Rotor-Router Model on a Graph: A Study of Discrete-Time Walks and Configuration Evolution
+
+Abstract:
+
+We investigate the rotor-router model on a graph, a stochastic process that combines a discrete-time random walk with the deterministic evolution of configurations of rotors placed on vertices of the graph. In this model, each vertex is equipped with a rotor that rotates in a fixed sequence, and at each time step, a walker moves from a vertex to a neighboring vertex determined by the current rotor configuration. We prove that, for a wide class of graphs, the rotor-router model exhibits a phase transition from a transient regime, where the walker escapes to infinity, to a recurrent regime, where the walker returns to the origin infinitely often. We derive an explicit expression for the critical density of rotors, below which the model is transient and above which it is recurrent. Our results are supported by numerical simulations on various graph topologies, including regular lattices, random graphs, and scale-free networks. Furthermore, we study the asymptotic behavior of the walker's displacement and show that it follows a Gaussian distribution with a variance that depends on the graph's connectivity and the rotor configuration.
+
+Title: Revisiting Migdal's Theorem in Electron-Phonon Interactions: A Comprehensive Review and Extension to Non-Parabolic Systems
+
+Abstract:
+
+Migdal's theorem, a cornerstone of electron-phonon interaction physics, has been a subject of extensive theoretical investigation in parabolic band electronic systems across various dimensionalities over the past five decades. Despite its widespread application, the theorem's applicability to non-parabolic systems remains a topic of ongoing debate. This review aims to provide a comprehensive overview of Migdal's theorem's role in three-, two-, and one-dimensional parabolic band systems, while also exploring its extension to non-parabolic systems. We reassess the fundamental assumptions underlying Migdal's theorem and evaluate its validity in the context of non-parabolic band structures, characteristic of many modern semiconducting and metallic materials. Our analysis reveals that, while Migdal's theorem remains a reliable framework for parabolic systems, its applicability to non-parabolic systems is limited by the neglect of important band structure effects. We identify key modifications required to adapt Migdal's theorem to non-parabolic systems and demonstrate its implications for the interpretation of electron-phonon interaction experiments in these materials.
+
+Here is the abstract:
+
+Title: Full Self-Energy of Fermion Propagator in a Two-Flavor NJL Model at Finite Temperature, Chemical Potential, and External Magnetic Field
+
+We investigate the complete form of the self-energy in the fermion propagator within the framework of a two-flavor Nambu-Jona-Lasinio (NJL) model, considering the simultaneous effects of finite temperature, chemical potential, and external magnetic field. By incorporating the full Schwinger-Dyson equation for the fermion propagator, we derive the self-energy expression as a function of temperature, chemical potential, and magnetic field. Our results reveal significant modifications to the self-energy structure due to the interplay of these external parameters, leading to distinct effects on the fermion dispersion relation and spectral function.
+
+Title: Delocalization of Quantum Information in Qudit Systems via Global Unitary Operations
+
+We investigate the delocalization of quantum information encoded in a tensor product of two unknown qudit states by applying global unitary operations. Specifically, we consider a system of two qudits, each representing a d-dimensional quantum system, and analyze the effects of two-qudit global unitary operations on the localization of quantum information. Our results show that such operations can efficiently delocalize the information, distributing it across the two qudits in a way that depends on the specific form of the unitary transformation. We quantify the degree of delocalization using the entanglement entropy and the mutual information between the qudits, and find that the delocalization is optimal when the unitary operations are randomly chosen from the Haar measure. Furthermore, we demonstrate that the delocalization is robust against small perturbations in the unitary operations, suggesting its potential for quantum information processing tasks.

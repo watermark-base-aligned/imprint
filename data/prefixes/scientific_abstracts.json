@@ -1,0 +1,337 @@
+{
+  "domain": "scientific_abstracts",
+  "dataset_id": "ccdv/arxiv-summarization",
+  "num_prefixes": 30,
+  "prefixes": [
+    {
+      "id": 0,
+      "prefix": "from empirically determined values of some of the characteristic constants associated with homogeneous nuclear matter at saturation and sub - saturation densities , within the framework of a skyrme - inspired energy density functional , we construct an equation of state ( eos ) of nuclear matter.this eos is then used to predict values of density slope parameters of symmetry energy @xmath0 , isoscalar incompressibility",
+      "instruction": "Write a scientific research abstract on the following topic: from empirically determined values of some of the characteristic constants associated with homogeneous nuclear matter at saturation and sub - saturation densities , within the framework of a skyrme - inspired energy density functional , we construct an equation of state ( eos ) of nuclear matter.",
+      "human_continuation": "@xmath1 and a few related quantities . \n the close consonance of our predicted values with the currently available ones for the density dependence of symmetry energy and incompressibility gleaned from diverse approaches offers the possibility that our method may help in settling their values in tighter bounds . \n extrapolation of our eos at supranormal densities shows that it is in good harmony with the one extracted from experimental data .",
+      "prefix_char_len": 421,
+      "prefix_token_count": 76,
+      "source_meta": {
+        "dataset_index": 188168
+      }
+    },
+    {
+      "id": 1,
+      "prefix": "we observe with keck / hires the @xmath0 qso triplet 1623 + 27 in order to explore on the scale of a megaparsec the spatial clustering of c  iv absorbers between adjacent sightlines . \n we find this signal to be significantly weaker than the clustering in velocity on corresponding scales along single sightlines , assuming that the relative velocity of absorbers is",
+      "instruction": "Write a scientific research abstract on the following topic: we observe with keck / hires the @xmath0 qso triplet 1623 + 27 in order to explore on the scale of a megaparsec the spatial clustering of c  iv absorbers between adjacent sightlines.",
+      "human_continuation": "dominated by the hubble flow . \n this indicates that small - scale clustering ( 200  km  s@xmath1  km  s@xmath2 ) of the c  iv absorbers can not be interpreted in terms of the positions of the absorbers in space , but must be considered as internal motions within individual absorbers , or within clusters of absorbers whose internal velocities dominate over hubble expansion across the cluster scale . \n if the single - sightline signal is due to spatial clustering , it is caused by absorber clusters smaller than would be implied by their velocities if a hubble flow is assumed . \n the spatial clustering of c  iv absorbers at @xmath3 is consistent with data on ly @xmath4 forest clustering measured in the same way at the same redshifts . \n however , present - day galaxy clustering , evolved back to @xmath3 , is consistent with c  iv spatial clustering but perhaps not with that of the ly @xmath4 forest . \n even so , one can not as yet distinguish the two absorber populations on the basis of spatial clustering on these small scales .",
+      "prefix_char_len": 366,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 32798
+      }
+    },
+    {
+      "id": 2,
+      "prefix": "a solution to the coincidence and big rip problems on the bases of an anisotropic space - time is proposed . \n to do so , we study the interaction between viscous dark energy and dark matter in the scope of the bianchi type - i universe . \n we parameterize the viscosity and the interaction between the two fluids by constants @xmath0 and @xmath1 respectively . \n",
+      "instruction": "Write a scientific research abstract on the following topic: a solution to the coincidence and big rip problems on the bases of an anisotropic space - time is proposed.",
+      "human_continuation": "a detailed investigation on the cosmological implications of this parametrization has been made . \n we have also performed a geometrical diagnostic by using the statefinder pairs @xmath2 and @xmath3 in order to differentiate between different dark energy models . \n moreover , we fit the coupling parameter @xmath1 as well as the hubble s parameter @xmath4 of our model by minimizing the @xmath5 through the age differential method , involving a direct measurement of @xmath6 . \n +   +   +    pacs numbers : 98.80.es , 98.80-k , 95.36.+x + key words : bianchi type - i model , dark energy , statefinder",
+      "prefix_char_len": 363,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 7408
+      }
+    },
+    {
+      "id": 3,
+      "prefix": "periodic microphases universally emerge in systems for which short - range inter - particle attraction is frustrated by long - range repulsion . \n the morphological richness of these phases makes them desirable material targets , but our relatively coarse understanding of even simple models hinders controlling their assembly . \n we report here the solution of the equilibrium phase behavior of a microscopic microphase former through specialized monte carlo",
+      "instruction": "Write a scientific research abstract on the following topic: periodic microphases universally emerge in systems for which short - range inter - particle attraction is frustrated by long - range repulsion.",
+      "human_continuation": "simulations . the results for cluster crystal , cylindrical , double gyroid and lamellar ordering qualitatively agree with a landau - type free energy description and reveal the nontrivial interplay between cluster , gel and microphase formation .",
+      "prefix_char_len": 459,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 81033
+      }
+    },
+    {
+      "id": 4,
+      "prefix": "finite mixture distributions arise in sampling a heterogeneous population . \n data drawn from such a population will exhibit extra variability relative to any single subpopulation . \n statistical models based on finite mixtures can assist in the analysis of categorical and count outcomes when standard generalized linear models ( glms ) can not adequately account for variability observed in the data . \n we propose an extension of glm where the response is assumed to",
+      "instruction": "Write a scientific research abstract on the following topic: finite mixture distributions arise in sampling a heterogeneous population.",
+      "human_continuation": "follow a finite mixture distribution , while the regression of interest is linked to the mixture s mean . \n this approach may be preferred over a finite mixture of regressions when the population mean is the quantity of interest ; here , only a single regression function must be specified and interpreted in the analysis . \n a technical challenge is that the mean of a finite mixture is a composite parameter which does not appear explicitly in the density . \n the proposed model is completely likelihood - based and maintains the link to the regression through a certain random effects structure . \n we consider typical glm cases where means are either real - valued , constrained to be positive , or constrained to be on the unit interval . \n the resulting model is applied to two example datasets through a bayesian analysis : one with success / failure outcomes and one with count outcomes . supporting the extra variation \n is seen to improve residual plots and to appropriately widen prediction intervals .",
+      "prefix_char_len": 469,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 72124
+      }
+    },
+    {
+      "id": 5,
+      "prefix": "we briefly review our recent studies on stochastic processes modelling internet on - line trading . \n we present a way to evaluate the average waiting time between the observation of the price in financial markets and the next price change , especially in an on - line foreign exchange trading service for individual customers via the internet . \n the basic method of our approach depends on the so - called renewal - reward theorem . assuming that",
+      "instruction": "Write a scientific research abstract on the following topic: we briefly review our recent studies on stochastic processes modelling internet on - line trading.",
+      "human_continuation": "the stochastic process modelling the price change is a renewal process \n , we use the theorem to calculate the average waiting time of the process . \n the so - called `` inspection paradox '' is discussed , which , in general , means that the average durations is shorter than the average waiting time .",
+      "prefix_char_len": 448,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 65781
+      }
+    },
+    {
+      "id": 6,
+      "prefix": "we consider symmetry as a foundational concept in quantum mechanics and rewrite quantum mechanics and measurement axioms in this description . \n we argue that issues related to measurements and physical reality of states can be better understood in this view . \n in particular , the abstract concept of symmetry provides a basis - independent definition for observables . \n moreover , we show that the apparent projection / collapse of the state as the final",
+      "instruction": "Write a scientific research abstract on the following topic: we consider symmetry as a foundational concept in quantum mechanics and rewrite quantum mechanics and measurement axioms in this description.",
+      "human_continuation": "step of measurement or decoherence is the result of breaking of symmetries . \n this phenomenon is comparable with a phase transition by spontaneous symmetry breaking , and makes the process of decoherence and classicality a natural fate of complex systems consisting of many interacting subsystems . \n additionally , we demonstrate that the property of state space as a vector space representing symmetries is more fundamental than being an abstract hilbert space , and its @xmath0 integrability can be obtained from the imposed condition of being a representation of a symmetry group and general properties of probability distributions .    * quantum mechanics in symmetry language *    houri ziaeepour@xmath1 + houriziaeepour@gmail.com    _ _    [ cols= \" < \" , ]     * keywords : * foundation of quantum mechanics ; symmetry ; quantum mechanics ; condensed matter .",
+      "prefix_char_len": 458,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 41087
+      }
+    },
+    {
+      "id": 7,
+      "prefix": "we analyse the x - ray time - lags in the narrow line seyfert 1 ( nls1 ) galaxy pg 1244 + 026 ( @xmath0 , @xmath1 ) . \n the time delay between the soft ( 0.30.7  kev ) and harder ( 1.24.0  kev ) variations shows shows",
+      "instruction": "Write a scientific research abstract on the following topic: we analyse the x - ray time - lags in the narrow line seyfert 1 ( nls1 ) galaxy pg 1244 + 026 ( @xmath0 , @xmath1 ).",
+      "human_continuation": "the well established switch from hard lags at low frequencies to soft lags at high frequencies . \n the low frequency hard lags are qualitatively consistent with the propagation of fluctuations model , with some long - timescale response of the reflection component . \n the high frequency soft lag appears to extend over a wide frequency band , that we divide this into two narrow frequency ranges , and examine the lag as a function of energy for each of these . at high frequencies \n the soft excess emission is delayed with respect to the harder energy bands , without any corresponding strong , hard x - ray reflection signature . at even higher frequencies a soft lag \n is seen at the softest energies , as well as tentative evidence for an iron k@xmath2 reverberation signal . \n these results point to the importance of reprocessing as well as reflection in determining the lags in nls1s . \n [ firstpage ]    galaxies : active  galaxies : individual : pg 1244 + 026  galaxies : seyfert  x - rays : galaxies",
+      "prefix_char_len": 217,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 30195
+      }
+    },
+    {
+      "id": 8,
+      "prefix": "studies of galactic chemical and dynamical evolution in the solar neighborhood depend on the availability of precise atmospheric parameters ( effective temperature , metallicity [ fe / h ] and surface gravity ) for solar - type stars . \n many large - scale spectroscopic surveys operate at low to moderate spectral resolution for efficiency in observing large samples , which makes the stellar characterization difficult due to the high degree of blending of",
+      "instruction": "Write a scientific research abstract on the following topic: studies of galactic chemical and dynamical evolution in the solar neighborhood depend on the availability of precise atmospheric parameters ( effective temperature , metallicity [ fe / h ] and surface gravity ) for solar - type stars.",
+      "human_continuation": "spectral features . \n most surveys therefore employ spectral synthesis , which is a powerful technique , but relies heavily on the completeness and accuracy of atomic line databases and can yield possibly correlated atmospheric parameters . in this work \n , we use an alternative method based on spectral indices to determine the atmospheric parameters of a sample of nearby fgk dwarfs and subgiants observed by the marvels survey at moderate resolving power ( r @xmath0 12,000 ) . to avoid a time - consuming manual analysis , \n we have developed three codes to automatically normalize the observed spectra , measure the equivalent widths of the indices and , through the comparison of those with values calculated with pre - determined calibrations , determine the atmospheric parameters of the stars . \n the calibrations were derived using a sample of 309 stars with precise stellar parameters obtained from the analysis of high - resolution feros spectra , permitting the low - resolution equivalent widths to be directly related to the stellar parameters . \n a validation test of the method was conducted with a sample of 30 marvels targets that also have reliable atmospheric parameters derived from the high - resolution spectra and spectroscopic analysis based on excitation and ionization equilibria method . \n our approach was able to recover the parameters within 80 k for , 0.05 dex for [ fe / h ] and 0.15 dex for , values that are lower or equal to the typical external uncertainties found between different high - resolution analyzes . \n an additional test was performed with a subsample of 138 stars from the elodie stellar library and the literature atmospheric parameters were recovered within 125 k for , 0.10 dex for [ fe / h ] and 0.29 dex for . \n these precisions are consistent or better than those provided by the pipelines of surveys operating with similar resolutions . \n these results show that the spectral indices are a competitive tool to characterize stars with the intermediate resolution spectra .",
+      "prefix_char_len": 458,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 199391
+      }
+    },
+    {
+      "id": 9,
+      "prefix": "if a knot @xmath0 in a closed , orientable 3-manifold @xmath1 has a bridge surface @xmath2 with distance at least 3 in the curve complex of @xmath3 , then the genus of any essential surface in its exterior with non - empty , non - meridional boundary gives rise to an upper bound for the bridge number of",
+      "instruction": "Write a scientific research abstract on the following topic: if a knot @xmath0 in a closed , orientable 3-manifold @xmath1 has a bridge surface @xmath2 with distance at least 3 in the curve complex of @xmath3 , then the genus of any essential surface in its exterior with non - empty , non - meridional boundary gives rise to an upper bound for the bridge numbe.",
+      "human_continuation": "@xmath0 with respect to @xmath2 . \n in particular , a nontrivial , aspherical , and atoroidal knot @xmath0 with such a bridge surface has its bridge number bounded by 5 if @xmath0 has a non - trivial reducing surgery ; 6 if @xmath0 has a non - trivial toroidal surgery ; and @xmath4 if @xmath0 is null - homologous and has seifert genus @xmath5 .",
+      "prefix_char_len": 304,
+      "prefix_token_count": 77,
+      "source_meta": {
+        "dataset_index": 160565
+      }
+    },
+    {
+      "id": 10,
+      "prefix": "understanding the disparate mixing patterns between quarks and leptons is one of the major challenges in particle theory today . \n i discuss some of the ways to understand this difference within the seesaw framework using new symmetries of quarks and leptons . after a brief introduction to the various types of seesaw formulae , proposals for understanding large solar and atmospheric mixings for the three mass",
+      "instruction": "Write a scientific research abstract on the following topic: understanding the disparate mixing patterns between quarks and leptons is one of the major challenges in particle theory today.",
+      "human_continuation": "hierarchies i.e. normal , inverted and degenerate , are presented and their implications discussed . \n epsf.tex ( # 1 width # 2)=#2",
+      "prefix_char_len": 412,
+      "prefix_token_count": 78,
+      "source_meta": {
+        "dataset_index": 25611
+      }
+    },
+    {
+      "id": 11,
+      "prefix": "the first stars in the universe , forming at redshifts @xmath0 in minihalos with masses of order @xmath1 , may leave behind black holes as their remnants . \n these objects could conceivably serve as `` seeds '' for much larger black holes observed at redshifts @xmath2 . \n we study the growth of the remnant black holes through",
+      "instruction": "Write a scientific research abstract on the following topic: the first stars in the universe , forming at redshifts @xmath0 in minihalos with masses of order @xmath1 , may leave behind black holes as their remnants.",
+      "human_continuation": "accretion including for the first time the emitted accretion radiation with adaptive mesh refinement cosmological radiation - hydrodynamical simulations . \n the effects of photo - ionization and heating dramatically affect the accretion flow from large scales , resulting in negligible mass growth of the black hole . \n we compare cases with the accretion luminosity included and neglected to show that the accretion radiation drastically changes the environment within 100 pc of the black hole , where gas temperatures are increased by an order of magnitude . \n the gas densities are reduced and further star formation in the same mini - halo prevented for the two hundred million years of evolution we followed . \n these calculations show that even without the radiative feedback included most seed black holes do not gain mass as efficiently as has been hoped for in previous theories , implying that black hole remnants of pop iii stars that formed in minihalos are not likely to be the origin of miniquasars . \n most importantly , however , these calculations demonstrate that if early stellar mass black holes are indeed accreting close to the bondi - hoyle rate with ten percent efficiency they have a dramatic local effect in regulating star formation in the first galaxies .",
+      "prefix_char_len": 327,
+      "prefix_token_count": 78,
+      "source_meta": {
+        "dataset_index": 173779
+      }
+    },
+    {
+      "id": 12,
+      "prefix": "the effect of metallicity on the agb mass loss is reviewed . \n observations have mainly been limited to the magellanic clouds but are observationally feasible throughout the local group . \n expansion velocities are predicted to depend strongly on @xmath0 but the peak mass - loss rates appear not to . \n the mira @xmath1 relation shows no evidence for a @xmath0 dependence",
+      "instruction": "Write a scientific research abstract on the following topic: the effect of metallicity on the agb mass loss is reviewed.",
+      "human_continuation": ", giving a powerful potential distance indicator . \n i derive a distance modulus to the lmc of @xmath2 as well as a bright calibration for the horizontal branch in globular clusters . \n finally , the predicted initial - final mass relation at low @xmath0 is shown to give rise to higher mass remnants . \n this would result in an increased supernova rate in young , low-@xmath0 populations , such as found in the early universe .",
+      "prefix_char_len": 372,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 124216
+      }
+    },
+    {
+      "id": 13,
+      "prefix": "in this work we study the behaviour of two weakly coupled quantum systems , described by a separable density operator ; one of them is a single oscillator , representing a microscopic system , while the other is a set of oscillators which perform the role of a _ reservoir _ in thermal equilibrium . from the liouville - von neumann equation for the reduced density operator \n , we devise the master",
+      "instruction": "Write a scientific research abstract on the following topic: in this work we study the behaviour of two weakly coupled quantum systems , described by a separable density operator ; one of them is a single oscillator , representing a microscopic system , while the other is a set of oscillators which perform the role of a _ reservoir _ in thermal equilibrium.",
+      "human_continuation": "equation that governs the evolution of the microscopic system , incorporating the effects of temperature via thermofield dynamics formalism by suitably redefining the vacuum of the macroscopic system . as applications \n , we initially investigate the behaviour of a fermi oscillator in the presence of a heat bath consisting of a set of fermi oscillators and that of an atomic two - level system interacting with a scalar radiation field , considered as a _ reservoir _ \n , by constructing the corresponding master equation which governs the time evolution of both sub - systems at finite temperature . \n finally , we calculate the energy variation rates for the atom and the field , as well as the atomic population levels , both in the inertial case and at constant proper acceleration , considering the two - level system as a prototype of an unruh detector , for admissible couplings of the radiation field .",
+      "prefix_char_len": 399,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 9398
+      }
+    },
+    {
+      "id": 14,
+      "prefix": "hybrid quantum information protocols are based on local qubits , such as trapped atoms , nv centers , and quantum dots , coupled to photons . \n the coupling is achieved through optical cavities . here \n we demonstrate far - field optimized h1 photonic crystal membrane cavities combined with an additional back reflection mirror below the membrane that meet the optical requirements for implementing hybrid quantum information protocols . using numerical optimization",
+      "instruction": "Write a scientific research abstract on the following topic: hybrid quantum information protocols are based on local qubits , such as trapped atoms , nv centers , and quantum dots , coupled to photons.",
+      "human_continuation": "we find that 80@xmath0 of the light can be radiated within an objective numerical aperture of 0.8 , and the coupling to a single - mode fiber can be as high as 92@xmath0 . \n we experimentally prove the unique external mode matching properties by resonant reflection spectroscopy with a cavity mode visibility above 50@xmath0 . \n [ 1][1]#1    10    k.  j. vahala , `` optical microcavities , '' nature * 424 * , 839846 ( 2003 ) . \n b.  lounis and m.  orrit , `` single - photon sources , '' rep . \n . phys . * 68 * , 11291179 ( 2005 ) . \n s.  strauf , n.  g. stoltz , m.  t. rakher , l.  a. coldren , p.  m. petroff , and d.  bouwmeester , `` high - frequency single - photon source with polarization control , '' nat . photon . * 1 * , 704708 ( 2007 ) . \n s.  reitzenstein and a.  forchel , `` quantum dot micropillars , '' j. phys . \n d : appl . \n phys . * 43 * , 033001 ( 2010 ) . \n m.  larqu@xmath1 , t.  karle , i.  robert - philip , and a.  beveratos , `` optimizing h1 cavities for the generation of entangled photon pairs , '' new j. phys . \n * 11 * , 033022 ( 2009 ) . \n p. \n k. pathak and s.  hughes , `` cavity - assisted fast generation of entangled photon pairs through the biexiton - exiton cascade , '' phys . \n rev . \n b * 80 * , 155325 ( 2009 ) . \n s.  m. de  vasconcellos , a.  calvar , a.  dousse , j.  suffczy@xmath2ski , n.  dupuis , a.  lema@xmath3tre , i.  sagnes , j.  bloch , p.  voisin , and p.  senellart , `` spatial , spectral , and polarization properties of coupled micropillar cavities , '' appl . \n . lett . * 99 * , 101103 ( 2011 ) . \n r.  hafenbrak , s.  m. ulrich , p.  michler , l.  wang , a.  rastelli , and o.  g. schmidt , `` triggered polarization - entangled photon pairs from a single quantum dot up to 30 k , '' new j. phys . \n * 9 * , 315 ( 2007 ) . \n a.  dousse , j.  suffczy@xmath2ski , a.  beveratos , o.  krebs , a.  lema@xmath3tre , i.  sagnes , j.  bloch , p.  voisin , and p.  senellart , `` ultrabright source of entangled photon pairs , '' nature * 466 * , 217220 ( 2010 ) . \n s.  t. yilmaz , p.  fallahi , and a.  imamo@xmath4lu , `` quantum - dot - spin single - photon interface , '' phys . \n rev . \n lett . * 105 * , 033601 ( 2010 ) .    c.  y. hu , a.  young , j.  l. obrien , w.  j. munro , and j.  g. rarity , `` giant optical faraday rotation induced by a single - electron spin in a quantum dot : applications to entangling remote spins via a single photon , '' phys . \n rev . \n b * 78 * , 085307 ( 2008 ) .    c.  y. hu , w.  j. munro , j.  l. obrien , and j.  g. rarity , `` proposed entanglement beam splitter using a quantum - dot spin in a double - sided optical microcavity , '' phys . \n rev . \n b * 80 * , 205326 ( 2009 ) .    c.  bonato , f.  haupt , s.  oemrawsingh , j.  gudat , d.  ding , m.  p. van exter , and d.  bouwmeester , `` cnot and bell - state analysis in the weak - coupling cavity qed regime , '' phys . \n rev . \n lett . * 104 * , 160503 ( 2010 ) . \n e.  waks and j.  vu@xmath5kovi@xmath6 , `` dipole induced transparency in drop - filter cavity - waveguide systems , '' phys . \n rev . \n lett . \n * 96 * , 153601 ( 2006 ) . \n a.  auff@xmath7ves - garnier , c.  simon , j .- \n m . \n g@xmath1rard , and j .- \n p . \n poizat , `` giant optical nonlinearity induced by a single two - level system interacting with a cavity in the purcell regime , '' phys . \n rev . \n a * 75 * , 053823 ( 2007 ) . \n d.  englund , a.  faraon , i.  fushman , n.  stoltz , p.  petroff , and j.  vu@xmath5kovi@xmath6 , `` controlling cavity reflectivity with a single quantum dot , '' nature * 450 * , 857861 ( 2007 ) . \n y.  akahane , t.  asano , b .- s . \n song , and s.  noda , `` high - q photonic nanocavity in a two - dimensional photonic crystal , '' nature * 425 * , 944947 ( 2003 ) . \n s .- h . \n kim , s .- k . \n kim , and y .- h . \n lee , `` vertical beaming of wavelength - scale photonic crystal resonators , '' phys . \n rev . \n b * 73 * , 235117 ( 2006 ) . \n n .- v .- q . \n tran , s.  combri@xmath1 , and a.  d. rossi , `` directive emission from high - q photonic crystal cavities through band folding , '' phys \n . rev . \n b * 79 * , 041101 ( 2009 ) . \n n .- v .- q . \n tran , s.  combri@xmath1 , p.  colman , t.  mei , and a.  d. rossi , `` vertical high emission in photonic crystal nanocavities by band - folding design , '' phys . \n rev . \n b * 82 * , 075120 ( 2010 ) . \n s.  l. portalupi , m.  galli , c.  reardon , t.  f. krauss , l.  ofaolain , l.  c. andreani , and d.  gerace , `` planar photonic crystal cavities with far - field optimization for high coupling efficiency and quality factor , '' opt . \n express * 18 * , 1606416073 ( 2010 ) . \n d.  pinotsi , j.  m. sanchez , p.  fallahi , a.  badalato , and a.  imamo@xmath8lu , `` charge controlled self - assembled quantum dots couple to photonic crystal nanocavities , '' photon . \n nanostruct . \n : fundam . appl . \n * 10 * , 256262 ( 2012 ) . \n s.  haddadi , l.  le - gratiet , i.  sagnes , f.  raineri , a.  basin , k.  bencheikh , j.  a. levenson , and a.  m. yacomotti , `` high quality beaming and efficient free - space coupling in l3 photonic crystal active nanocavities , '' opt . \n express * 20 * , 1887618886 ( 2012 ) . \n m.  shirane , s.  kono , j.  ushida , s.  ohkouchi , n.  ikeda , y.  sugimoto , and a.  tomita , `` mode identification of high - quality - factor single - defect nanocavities in quantum dot - embedded photonic crystals , '' j. appl . phys . * 101 * , 073107 ( 2007 ) . \n k.  hennessy , c.  h@xmath9gerle , e.  hu , a.  badalato , and a.  imamo@xmath4lu , `` tuning photonic nanocavities by atomic force microscope nano - oxidation , '' appl . phys . lett . \n * 89 * , 041118 ( 2006 ) . \n i.  j. luxmoore , e.  d. ahmadi , b.  j. luxmoore , n.  a. wasley , a.  i. tartakovskii , m.  hugues , m.  s. skolnick , and a.  m. fox , `` restoring mode degeneracy in h1 photonic crystal cavities by uniaxial strain tuning , '' appl . \n . lett . * 100 * , 121116 ( 2012 ) . \n s .- h . \n kim and y .- h . \n lee , `` symmetry relations of two - dimensional photonic crystal cavity modes , '' ieee j. quantum electron . \n * 39 * , 10811085 ( 2003 ) \n .    _ lumerical solutions , inc . \n _    j.  vu@xmath5kovi@xmath6 , m.  lon@xmath5ar , h.  mabuchi , and a.  scherer , `` optimization of the q factor in photonic crystal microcavities , '' ieee j. quantum electron . * 38 * , 850856 ( 2002 ) .    c.  bonato , j.  hagemeier , d.  gerace , s.  m. thon , h.  kim , l.  c. andreani , p.  m. petroff , m.  p. van exter , and d.  bouwmeester , `` far - field emission profiles from l3 photonic crystal cavity modes , '' photon . \n nanostruct . \n : fundam . \n appl . \n doi : 10.1016/j.photonics.2012.07.003 ( 2012 ) . \n m.  t. rakher , n.  g. stoltz , l.  a. coldren , p.  m. petroff , and d.  bouwmeester , `` externally mode - matched cavity quantum electrodynamics with charge - tunable quantum dots , '' phys . \n rev . \n lett . * 102 * , 097403 ( 2009 ) . \n m.  galli , s.  l. portalupi , m.  belotti , l.  c. andreani , l.  ofaolain , and t.  f. krauss , `` light scattering and fano resonances in high - q photonic crystal nanocavities , '' appl . \n phys . \n lett . * \n 94 * , 071101 ( 2009 ) . \n m.  w. mccutcheon , p.  b. deotare , y.  zhang , and m.  lon@xmath5ar , `` high - q transverse - electric / transverse - magnetic photonic crystal nanobeam cavities , '' appl . \n phys . \n lett . * 98 * , 111117 ( 2011 ) . \n s.  fan , w.  suh , and j.  d. joannopoulos , `` temporal coupled - mode theory for the fano resonance in optical resonators , '' j. opt . \n soc . \n am . \n a * 20 * , 569572 ( 2003 ) .",
+      "prefix_char_len": 467,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 8813
+      }
+    },
+    {
+      "id": 15,
+      "prefix": "we study numerically the dynamical triangulation formulation of two - dimensional quantum gravity using a restricted class of triangulation , so - called _ minimal triangulations _ , in which only vertices of coordination number 5 , 6 , and 7 are allowed @xcite . \n a real - space rg analysis shows that for pure gravity ( central charge @xmath0 ) this restriction does not",
+      "instruction": "Write a scientific research abstract on the following topic: we study numerically the dynamical triangulation formulation of two - dimensional quantum gravity using a restricted class of triangulation , so - called _ minimal triangulations _ , in which only vertices of coordination number 5 , 6 , and 7 are allowed @xcite.",
+      "human_continuation": "affect the critical behavior of the model . \n furthermore , we show that the critical behavior of an ising model coupled to minimal dynamical triangulations ( @xmath1 ) is still governed by the kpz - exponents .",
+      "prefix_char_len": 373,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 27598
+      }
+    },
+    {
+      "id": 16,
+      "prefix": "we discuss the phase structure of the four - dimensional compact @xmath0 gauge theory at finite temperature using a deformation of the topological model . \n its phase structure can be determined by the behavior of the coulomb gas ( cg ) system on the cylinder . \n we utilize the relation between the cg system and the sine - gordon ( sg ) model , and investigate the phase structure of",
+      "instruction": "Write a scientific research abstract on the following topic: we discuss the phase structure of the four - dimensional compact @xmath0 gauge theory at finite temperature using a deformation of the topological model.",
+      "human_continuation": "the gauge theory in terms of the sg model . \n especially , the critical - line equation of the gauge theory in the strong - coupling and high - temperature region is obtained by calculating the one - loop effective potential of the sg model .",
+      "prefix_char_len": 385,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 64429
+      }
+    },
+    {
+      "id": 17,
+      "prefix": "it is well known that the transient behavior during drainage or imbibition in multiphase flow in porous media strongly depends on the history and initial condition of the system . however \n , when the steady - state regime is reached and both drainage and imbibition take place at the pore level , the influence of the evolution history and initial preparation is an open question . here , we present an extensive",
+      "instruction": "Write a scientific research abstract on the following topic: it is well known that the transient behavior during drainage or imbibition in multiphase flow in porous media strongly depends on the history and initial condition of the system.",
+      "human_continuation": "experimental and numerical work investigating the history dependence of simultaneous steady - state two - phase flow through porous media . \n our experimental system consists of a hele - shaw cell filled with glass beads which we model numerically by a network of disordered pores transporting two immiscible fluids . from the measurements of global pressure evolution , \n histogram of saturation and cluster - size distributions , we find that when both phases are flowing through the porous medium , the steady state does not depend on the initial preparation of the system or on the way it has been reached .",
+      "prefix_char_len": 413,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 68551
+      }
+    },
+    {
+      "id": 18,
+      "prefix": "the concept of fidelity has been introduced to characterize the stability of a quantum - mechanical system against perturbations . \n the fidelity amplitude is defined as the overlap integral of a wave packet with itself after the development forth and back under the influence of two slightly different hamiltonians . \n it was shown by prosen and nidari in the linear - response approximation that the decay of the fidelity is frozen",
+      "instruction": "Write a scientific research abstract on the following topic: the concept of fidelity has been introduced to characterize the stability of a quantum - mechanical system against perturbations.",
+      "human_continuation": "if the hamiltonian of the perturbation contains off - diagonal elements only . in the present work \n the results of prosen and nidari are extended by a supersymmetry calculation to arbitrary strengths of the perturbation for the case of an unperturbed hamiltonian taken from the gaussian orthogonal ensemble and a purely unitary antisymmetric perturbation . \n it is found that for the exact calculation the freeze of fidelity is only slightly reduced as compared to the linear - response approximation . \n this may have important consequences for the design of quantum computers .",
+      "prefix_char_len": 433,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 148773
+      }
+    },
+    {
+      "id": 19,
+      "prefix": "we examine the constraints on the epoch of reionization ( redshift @xmath0 ) set by recent wmap-3 observations of @xmath1 , the electron - scattering optical depth of the cosmic microwave background ( cmb ) , combined with models of high - redshift galaxy and black hole formation . \n standard interpretation begins with the computed optical depth , @xmath2 , for a",
+      "instruction": "Write a scientific research abstract on the following topic: we examine the constraints on the epoch of reionization ( redshift @xmath0 ) set by recent wmap-3 observations of @xmath1 , the electron - scattering optical depth of the cosmic microwave background ( cmb ) , combined with models of high - redshift galaxy and black hole formation.",
+      "human_continuation": "fully ionized medium out to @xmath3 , including ionized helium , which recombines at @xmath4 . at @xmath5 \n , one must also consider scattering off electrons produced by from early black holes ( x - ray pre - ionization ) and from residual electrons left from incomplete recombination . \n inaccuracies in computing the ionization history , @xmath6 add systematic sources of uncertainty in @xmath7 . the required scattering at @xmath5 can be used to constrain the ionizing contributions of  first light \" sources . in high-@xmath8 galaxies , the star - formation efficiency , \n the rate of ionizing photon production , and the photon escape fraction are limited to producing no more than @xmath9 . \n the contribution of minihalo star formation and black - hole x - ray preionization at @xmath8 = 1020 are suppressed by factors of 510 compared to recent models . \n both the cmb optical depth and h  i ( ly@xmath10 ) absorption in quasar spectra are consistent with an h  i reionization epoch at @xmath11 providing @xmath12% of the total @xmath7 at @xmath13 , preceded by a partially ionized medium at @xmath14 620 .",
+      "prefix_char_len": 365,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 177135
+      }
+    },
+    {
+      "id": 20,
+      "prefix": "intense beams of cold and slow molecules are produced by supersonic expansion out of a rapidly rotating nozzle , as first demonstrated by gupta and herschbach  @xcite . \n an improved setup is presented that allows to accelerate or decelerate cold atomic and molecular beams by up to 500 m/s . \n technical improvements are discussed and beam parameters are characterized by detailed analysis of time of",
+      "instruction": "Write a scientific research abstract on the following topic: intense beams of cold and slow molecules are produced by supersonic expansion out of a rapidly rotating nozzle , as first demonstrated by gupta and herschbach  @xcite.",
+      "human_continuation": "flight density distributions . the possibility of combining this beam source with electrostatic fields for guiding polar molecules is demonstrated .",
+      "prefix_char_len": 401,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 7857
+      }
+    },
+    {
+      "id": 21,
+      "prefix": "there is a section in chandrashekar s \n newton s principia for the common reader  , ( clarendon press , oxford , 1995 ) in which he claims to find a small error in the principia . . \n however we believe that there is a mistake of interpretation underlying chandra s claim and that the principia is correct as it stands . \n",
+      "instruction": "Write a scientific research abstract on the following topic: there is a section in chandrashekar s   newton s principia for the common reader  , ( clarendon press , oxford , 1995 ) in which he claims to find a small error in the principia.",
+      "human_continuation": "this short paper describes chandra s misinterpretation of a geometric construction of newton and gives an outline of newton s demonstration by following the standard english version of the _ principia _ line by line and converting it into modern mathematical notation in the spirit of chandra s book . \n subj - class : history of physics",
+      "prefix_char_len": 322,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 165219
+      }
+    },
+    {
+      "id": 22,
+      "prefix": "using the data from the proportional counter array ( pca ) and the high - energy x - ray timing experiment ( hexte ) on board _ rossi x - ray timing explorer _ for z source gx 17 + 2 , we investigate the evolution of its pca spectra and hexte spectra along a `` z '' track on its hardness - intensity diagram . \n a hard x - ray",
+      "instruction": "Write a scientific research abstract on the following topic: using the data from the proportional counter array ( pca ) and the high - energy x - ray timing experiment ( hexte ) on board _ rossi x - ray timing explorer _ for z source gx 17 + 2 , we investigate the evolution of its pca spectra and hexte spectra along a `` z '' track on its hardness - intensity.",
+      "human_continuation": "tail is detected in the hexte spectra . \n the detected hard x - ray tails are discontinuously scattered throughout the `` z '' track . \n the found hard tail hardens from the horizontal branch , through the normal branch , to the flaring branch in principle and it contributes @xmath0(20 - 50)% of the total flux in 20 - 200 kev . \n our joint fitting results of the pca+hexte spectra in 3 - 200 kev show that the portion of comptonization in the bulk - motion comptonization ( bmc ) model accounts for the hard x - ray tail , which indicates that the bmc process could be responsible for the detected hard tail . \n the temperature of the seed photons for bmc is @xmath02.7  kev , implying that these seed photons might be emitted from the surface of the neutron star ( ns ) or the boundary layer between the ns and the disk and , therefore , this process could take place around the ns or in the boundary layer . \n accretion , accretion disks  x - rays : binaries  stars : individual ( gx 17 + 2 )  stars : neutron",
+      "prefix_char_len": 327,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 58599
+      }
+    },
+    {
+      "id": 23,
+      "prefix": "we report on the discovery of an instability in low mass stars just above the threshold ( @xmath0 ) where they are expected to be fully convective on the main sequence . \n non - equilibrium @xmath1 burning creates a convective core , which is separated from a deep convective envelope by a small radiative zone . \n the steady increase in central @xmath1 causes the",
+      "instruction": "Write a scientific research abstract on the following topic: we report on the discovery of an instability in low mass stars just above the threshold ( @xmath0 ) where they are expected to be fully convective on the main sequence.",
+      "human_continuation": "core to grow until it touches the surface convection zone , which triggers fully convective episodes in what we call the `` convective kissing instability '' . \n these episodes lower the central abundance and cause the star to return to a state in which is has a separate convective core and envelope . \n these periodic events eventually cease when the @xmath1 abundance throughout the star is sufficiently high that the star is fully convective , and remains so for the rest of its main sequence lifetime . \n the episodes correspond to few percent changes in radius and luminosity , over myr to gyr timescales . \n we discuss the physics of the instability , as well as prospects for detecting its signatures in open clusters and wide binaries . \n secondary stars in cataclysmic variables ( cvs ) will pass through this mass range , and this instability could be related to the observed paucity of such systems for periods between two and three hours . \n we demonstrate that the instability can be generated for cv secondaries with mass - loss rates of interest for such systems , and discuss potential implications .",
+      "prefix_char_len": 364,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 191260
+      }
+    },
+    {
+      "id": 24,
+      "prefix": "we have studied josephson tunneling through a circularly polarized micron or submicron - size disk of a soft ferromagnetic material . \n such a disk contains a vortex that exhibits rich classical dynamics and has recently been proposed as a tool to study quantum dynamics of the nanoscale vortex core . \n the change in the josephson current that is related to a tiny displacement of",
+      "instruction": "Write a scientific research abstract on the following topic: we have studied josephson tunneling through a circularly polarized micron or submicron - size disk of a soft ferromagnetic material.",
+      "human_continuation": "the vortex core has been computed analytically and plotted numerically for permalloy disks used in experiments . \n it is shown that a josephson junction with a magnetic disk in the vortex state can be an interesting physical system that may be used to measure the nanoscale motion of the magnetic vortex .",
+      "prefix_char_len": 381,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 160440
+      }
+    },
+    {
+      "id": 25,
+      "prefix": "a detailed kinematic analysis of ionized gas in the nearby irregular galaxy is presented . \n observations are conducted in the spectral lines of h@xmath0 and [ ] . \n our scanning fabry  perot interferometric observations are presented from both a global as well as a local perspective . \n we have analysed the global velocity field , the spatially extended diffuse gaseous component ( dig",
+      "instruction": "Write a scientific research abstract on the following topic: a detailed kinematic analysis of ionized gas in the nearby irregular galaxy is presented.",
+      "human_continuation": ") , the region populations , and , furthermore , have determined the rotation curve based on the heliocentric radial velocities of the global h@xmath0 spatial distribution . \n our results for show that the optical velocity field has a decreasing value in radial velocity along the optical bar from ne to sw , presenting an anticorrelation relative to the outer velocity field of the component . \n this is in agreement with previous studies . \n the dig component that permeates the entire galaxy was analysed ( up to a limiting surface brightness of @xmath1 ergs @xmath2 s@xmath3 steradian@xmath3 ) in terms of its radial velocity field as well as its velocity dispersions . \n we find that the diffuse gas component presents peculiar kinematical features such as abrupt velocity gradients and highly supersonic velocity dispersions ( @xmath4 4 times the values of the nearest regions ) but that its kinematical and dynamical influence is important on both global and local scales . \n the optical rotation curve of this nearby irregular shows that the ne sector rotates like a solid body ( @xmath540 km s@xmath3 at @xmath62 kpc ) . \n in contrast , for the sw side , our results are not conclusive ; the behavior of the gas at those locations is chaotic . \n we conclude that the origin of such complex kinematics and dynamics is undoubtedly related to the aftermath of an interaction experienced by this galaxy in the past .",
+      "prefix_char_len": 388,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 123520
+      }
+    },
+    {
+      "id": 26,
+      "prefix": "the rotor - router model on a graph describes a discrete - time walk accompanied by the deterministic evolution of configurations of rotors randomly placed on vertices of the graph . \n we prove the following property : if at some moment of time , the rotors form a closed clockwise contour on the planar graph , then the clockwise rotations of rotors generate a walk which enters into the contour at some vertex",
+      "instruction": "Write a scientific research abstract on the following topic: the rotor - router model on a graph describes a discrete - time walk accompanied by the deterministic evolution of configurations of rotors randomly placed on vertices of the graph.",
+      "human_continuation": "@xmath0 , performs a number of steps inside the contour so that the contour formed by rotors becomes anti - clockwise , and then leaves the contour at the same vertex @xmath0 . \n this property generalizes the previously proved theorem for the case when the rotor configuration inside the contour is a cycle - rooted spanning tree , and all rotors inside the contour perform a full rotation . \n we use the proven property for an analysis of the sub - diffusive behavior of the rotor - router walk . \n _ keywords _ : rotor - router walk , euler walk , spanning tree , unicycle .",
+      "prefix_char_len": 411,
+      "prefix_token_count": 78,
+      "source_meta": {
+        "dataset_index": 64969
+      }
+    },
+    {
+      "id": 27,
+      "prefix": "migdal s theorem plays a central role in the physics of electron - phonon interactions in metals and semiconductors , and has been extensively studied theoretically for parabolic band electronic systems in three- , two- , and one - dimensional systems over the last fifty years . in the current work , we theoretically study the relevance of migdal s theorem in graphene and weyl semimetals",
+      "instruction": "Write a scientific research abstract on the following topic: migdal s theorem plays a central role in the physics of electron - phonon interactions in metals and semiconductors , and has been extensively studied theoretically for parabolic band electronic systems in three- , two- , and one - dimensional systems over the last fifty years.",
+      "human_continuation": "which are examples of 2d and 3d dirac materials , respectively , with linear and chiral band dispersion . \n our work also applies to 2d and 3d topological insulator systems . in fermi liquids , \n the renormalization of the electron - phonon vertex scales as the ratio of sound ( @xmath0 ) to fermi ( @xmath1 ) velocity , which is typically a small quantity . in two- and three - dimensional quasirelativistic systems , such as undoped graphene and weyl semimetals , \n the one loop electron - phonon vertex renormalization , which also scales as @xmath2 as @xmath3 , is , however , enhanced by an ultraviolet _ logarithmic divergent correction _ , arising from the linear , chiral dirac band dispersion . \n such enhancement of the electron - phonon vertex can be significantly softened due to the logarithmic increment of the fermi velocity , arising from the long range coulomb interaction , and therefore , the electron - phonon vertex correction does not have a logarithmic divergence at low energy . \n otherwise , the coulomb interaction does not lead to any additional renormalization of the electron - phonon vertex . \n therefore , electron - phonon vertex corrections in two- and three - dimensional dirac fermionic systems scale as @xmath4 , where @xmath5 is the bare fermi velocity , and small when @xmath6 . these results , \n although explicitly derived for the intrinsic undoped systems , should hold even when the chemical potential is tuned away from the dirac points .",
+      "prefix_char_len": 390,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 132210
+      }
+    },
+    {
+      "id": 28,
+      "prefix": "in this paper , we aim to study the complete form of self - energy in fermion propagator within two - flavor njl model in the case of finite temperature , chemical potential and external magnetic field . through self - consistency analysis \n we prove that the self - energy is not simply proportional to dynamical mass in the presence of chemical potential , moreover , it could be more complicated after introducing external",
+      "instruction": "Write a scientific research abstract on the following topic: in this paper , we aim to study the complete form of self - energy in fermion propagator within two - flavor njl model in the case of finite temperature , chemical potential and external magnetic field.",
+      "human_continuation": "magnetic field . \n we find out the appropriate and complete form of self - energy and establish new gap equations . \n the numerical results show that the dynamical mass only has small quantitative modification rather than qualitative change by using these new gap equations , but the new self - energy does generate split in the dispersion relation with fixed momentum and landau level . \n key - words : njl model , magnetic field , dynamical mass , gap equations , self - energy    pacs numbers : 11.10.wx , 26.60.kp , 21.65.qr , 25.75.nq , 12.39.ki",
+      "prefix_char_len": 425,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 173431
+      }
+    },
+    {
+      "id": 29,
+      "prefix": "we investigate how originally localized two pieces of quantum information represented by a tensor product of two unknown qudit states are delocalized by performing two - qudit global unitary operations . to characterize the delocalization power of global unitary operations on quantum information \n , we analyze the necessary and sufficient condition to deterministically relocalize one of the two pieces of quantum information to its original hilbert",
+      "instruction": "Write a scientific research abstract on the following topic: we investigate how originally localized two pieces of quantum information represented by a tensor product of two unknown qudit states are delocalized by performing two - qudit global unitary operations.",
+      "human_continuation": "space by using only locc . \n we prove that this locc one - piece relocalization is possible if and only if the global unitary operation is local unitary equivalent to a controlled - unitary operation . \n the delocalization power and the entangling power characterize different non - local properties of global unitary operations .",
+      "prefix_char_len": 451,
+      "prefix_token_count": 79,
+      "source_meta": {
+        "dataset_index": 81973
+      }
+    }
+  ]
+}

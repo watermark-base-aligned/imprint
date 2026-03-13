@@ -1,0 +1,39 @@
+# Generation hyperparameters for alignment watermark experiment
+# Same decoding settings for both base and instruct models
+
+generation:
+  temperature: 1.0
+  top_p: 0.95
+  repetition_penalty: 1.0
+
+# Per-domain output token limits
+output_tokens:
+  college_essays: 400
+  news_articles: 400
+  scientific_abstracts: 400
+  creative_fiction: 400
+  code_python: 300
+
+# Model identifiers (HuggingFace) — official Meta models, full precision BF16
+# Require 2x A100-80GB (160GB total) via Modal; will NOT fit on 2x A40 (96GB)
+models:
+  base: "meta-llama/Llama-3.1-70B"
+  instruct: "meta-llama/Llama-3.1-70B-Instruct"
+
+# vLLM inference settings
+inference:
+  tensor_parallel_size: 2    # number of GPUs
+  gpu_memory_utilization: 0.90
+  # quantization: "fp8"
+  dtype: "auto"
+
+# Server configuration (for scripts/server.py and scripts/client.py)
+server:
+  base_port: 8100      # default port for base model server
+  instruct_port: 8101  # default port for instruct model server
+  host: "0.0.0.0"      # server bind address
+  max_model_len: 8192  # vLLM max sequence length
+
+# Sampling
+samples_per_domain: 30
+seed: 42

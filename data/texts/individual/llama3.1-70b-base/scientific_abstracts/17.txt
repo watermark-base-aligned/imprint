@@ -1,0 +1,6 @@
+experimental study at different water saturation levels .
+ in particular , how does history and initial preparation affect a system at the pore scale ?
+A. it changes how the system drains and imbibes
+B. it only affects how the system imbibes
+C. it only affects how the system drains
+D. None of the above choices .

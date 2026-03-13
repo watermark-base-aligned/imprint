@@ -1,0 +1,700 @@
+{
+  "domain": "news_articles",
+  "model_type": "human",
+  "model_id": "allenai/c4",
+  "generation_params": null,
+  "num_generations": 30,
+  "num_degenerate": 0,
+  "generations": [
+    {
+      "id": 0,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "Unfortunately, many school districts haven't tested for the presence of lead. The Lead Contamination Control Act of 1988 required the EPA to publish guidelines to help schools test for lead in drinking water, but the tests weren't mandated--and schools were given no additional money to conduct them.\nAs Carolyn Henrich of the National PTA points out, some school officials avoid testing for lead because, once the tests are performed, the district must make the results available to teachers, students, and parents. If the tests reveal unsafe lead levels, administrators have to deal with the public pressure for prompt action, which the district may not be able to afford.\nIf school districts haven't tested for lead, teachers should urge administrators to do so, says Alexander of the AFT. \"We recommend that they ask for test results and for some assurance that the problem has been abated,'' she notes. If teachers aren't satisfied that their concerns have been addressed, they should talk with public-health officials in their area.\nConcerns about water quality can be expressed more forcefully if teachers have some background information. The EPA's Beth Hall suggests that teachers start by finding out where the water they drink at school comes from. \"That's a question people don't ask often enough,'' Hall says. This, and other similar questions, can also serve as a topic for classroom study; the issues can be brought to life through visits to local watertreatment plants or through in-school water-conservation projects.\nSchools with their own well or spring--there are about 10,000 of them nationwide--face special concerns. In the past, federal regulations required these small systems to ensure that their water was free of nitrates, bacteria, and other contaminants, such as lead, that can cause acute health problems. But new regulations being phased in during the next few years will force these schools to test for more than 100 potential contaminants.\nTeachers can lower lead exposure by taking a couple of practical steps.",
+      "processed_text": "Unfortunately, many school districts haven't tested for the presence of lead. The Lead Contamination Control Act of 1988 required the EPA to publish guidelines to help schools test for lead in drinking water, but the tests weren't mandated--and schools were given no additional money to conduct them.\nAs Carolyn Henrich of the National PTA points out, some school officials avoid testing for lead because, once the tests are performed, the district must make the results available to teachers, students, and parents. If the tests reveal unsafe lead levels, administrators have to deal with the public pressure for prompt action, which the district may not be able to afford.\nIf school districts haven't tested for lead, teachers should urge administrators to do so, says Alexander of the AFT. \"We recommend that they ask for test results and for some assurance that the problem has been abated,'' she notes. If teachers aren't satisfied that their concerns have been addressed, they should talk with public-health officials in their area.\nConcerns about water quality can be expressed more forcefully if teachers have some background information. The EPA's Beth Hall suggests that teachers start by finding out where the water they drink at school comes from. \"That's a question people don't ask often enough,'' Hall says. This, and other similar questions, can also serve as a topic for classroom study; the issues can be brought to life through visits to local watertreatment plants or through in-school water-conservation projects.\nSchools with their own well or spring--there are about 10,000 of them nationwide--face special concerns. In the past, federal regulations required these small systems to ensure that their water was free of nitrates, bacteria, and other contaminants, such as lead, that can cause acute health problems. But new regulations being phased in during the next few years will force these schools to test for more than 100 potential contaminants.\nTeachers can lower lead exposure by taking a couple of practical steps.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 397
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.edweek.org/tm/articles/1991/03/01/6lead.h02.html",
+        "timestamp": "2019-04-19 07:41:29",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 1,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "Naomi Osaka hits a volley against Yanina Wickmayer of Belgium (not pictured) in the second round of the Miami Open in Miami, Fla., on March 22, 2019.\nWorld No. 1 Naomi Osaka endured a rollercoaster start to the Miami Open on Friday advancing to the third round with a 6-0, 6-7(3), 6-1 win over Belgian Yanina Wickmayer.\nYet that was not the case as she needed more than two hours to dispose of her Belgian opponent, having dispatched the 23-times grand slam singles champion 6-3, 6-2 a year earlier.\nThe first match on Stadium Court, the contest again looked like it might wrap up before the late arrivals had settled in, but it turned into a head scratcher for Osaka that ebbed and flowed between dominance and despair.\nThe Japanese player, who had been firing on all cylinders while Wickmayer sleepwalked through a one-sided opening set, suddenly began to sputter in the second as the Belgian woke from her slumber.\nLetting her foot off the gas, the Australian and U.S. Open champion was left muttering to herself and flipping her racket as shots that had been finding their target minutes before were sprayed all over the temporary court allowing Wickmayer back into the match. Yet just as quickly as Osaka lost her way the 21-year-old got back on track in the third set, securing the early break on her way to a 3-0 lead and a topsy-turvy victory.\nAlthough South Florida is home for Osaka, the Miami stop has not been kind to the Japanese player, who has never ventured past the third round. Osaka will next face 27th seed Hsieh Su-wei from Taiwan who was a 6-2, 7-5 winner over American Alison Riske.\nThree-time champion Venus Williams overcame a wobbly start to beat No.",
+      "processed_text": "Naomi Osaka hits a volley against Yanina Wickmayer of Belgium (not pictured) in the second round of the Miami Open in Miami, Fla., on March 22, 2019.\nWorld No. 1 Naomi Osaka endured a rollercoaster start to the Miami Open on Friday advancing to the third round with a 6-0, 6-7(3), 6-1 win over Belgian Yanina Wickmayer.\nYet that was not the case as she needed more than two hours to dispose of her Belgian opponent, having dispatched the 23-times grand slam singles champion 6-3, 6-2 a year earlier.\nThe first match on Stadium Court, the contest again looked like it might wrap up before the late arrivals had settled in, but it turned into a head scratcher for Osaka that ebbed and flowed between dominance and despair.\nThe Japanese player, who had been firing on all cylinders while Wickmayer sleepwalked through a one-sided opening set, suddenly began to sputter in the second as the Belgian woke from her slumber.\nLetting her foot off the gas, the Australian and U.S. Open champion was left muttering to herself and flipping her racket as shots that had been finding their target minutes before were sprayed all over the temporary court allowing Wickmayer back into the match. Yet just as quickly as Osaka lost her way the 21-year-old got back on track in the third set, securing the early break on her way to a 3-0 lead and a topsy-turvy victory.\nAlthough South Florida is home for Osaka, the Miami stop has not been kind to the Japanese player, who has never ventured past the third round. Osaka will next face 27th seed Hsieh Su-wei from Taiwan who was a 6-2, 7-5 winner over American Alison Riske.\nThree-time champion Venus Williams overcame a wobbly start to beat No.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 399
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.theglobeandmail.com/sports/tennis/article-osaka-enjoys-rollercoaster-win-in-miami-open/",
+        "timestamp": "2019-04-23 08:27:10",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 2,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "You may be familiar with PowerPoint's simple fade and zoom effects, but you might not know about effects that make objects move across a slide. When you view a movie or animation, you can see multiple objects moving. This simultaneous motion mimics real life because multiple objects move at the same time in the real world. By learning how to adjust a simple animation setting, you can create a compelling PowerPoint effect where multiple objects move simultaneously.\nObjects coexist in many interesting ways on a PowerPoint slide. After clicking \"Insert\" in PowerPoint, click \"Shapes\" to add rectangles and other shapes to your slide. If you’d like to place an image on the slide, click \"Picture\" and choose one from a your drive. Part of the PowerPoint magic comes from being able to click an object and add an animation effect to it. When you select an object and click \"Animations,\" a few animation effects appear in the ribbon's Animations section. Click \"More\" to display more animation effects. Apply an animation effect, such as \"Swivel,\" to an object by first selecting the object and then choosing the desired animation.\nThe menu that appears after you click \"More\" has a Motion Paths section that you may not see unless you scroll to the bottom of the menu. This section contains icons with names such as “Lines” and “Arcs.” You can click one of these icons to apply a motion path to your selected object. Select a rectangle, for instance, and you can click \"Lines\" to add a linear motion path to the rectangle. By adding different motion paths to different objects, you can create a complex animation where objects move simultaneously in multiple directions.\nTo make a rectangle move when a star moves, adjust a setting in the Animation Pane, which contains a list of all objects that have animations. When you add an animation effect to an object, PowerPoint places the object's name at the top of that list.",
+      "processed_text": "You may be familiar with PowerPoint's simple fade and zoom effects, but you might not know about effects that make objects move across a slide. When you view a movie or animation, you can see multiple objects moving. This simultaneous motion mimics real life because multiple objects move at the same time in the real world. By learning how to adjust a simple animation setting, you can create a compelling PowerPoint effect where multiple objects move simultaneously.\nObjects coexist in many interesting ways on a PowerPoint slide. After clicking \"Insert\" in PowerPoint, click \"Shapes\" to add rectangles and other shapes to your slide. If you’d like to place an image on the slide, click \"Picture\" and choose one from a your drive. Part of the PowerPoint magic comes from being able to click an object and add an animation effect to it. When you select an object and click \"Animations,\" a few animation effects appear in the ribbon's Animations section. Click \"More\" to display more animation effects. Apply an animation effect, such as \"Swivel,\" to an object by first selecting the object and then choosing the desired animation.\nThe menu that appears after you click \"More\" has a Motion Paths section that you may not see unless you scroll to the bottom of the menu. This section contains icons with names such as “Lines” and “Arcs.” You can click one of these icons to apply a motion path to your selected object. Select a rectangle, for instance, and you can click \"Lines\" to add a linear motion path to the rectangle. By adding different motion paths to different objects, you can create a complex animation where objects move simultaneously in multiple directions.\nTo make a rectangle move when a star moves, adjust a setting in the Animation Pane, which contains a list of all objects that have animations. When you add an animation effect to an object, PowerPoint places the object's name at the top of that list.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 386
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://yourbusiness.azcentral.com/simultaneous-effects-powerpoint-10347.html",
+        "timestamp": "2019-04-23 04:52:46",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 3,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "Prominent real estate lawyer Oliver E. Frascona died Sunday in a plane crash that also killed real estate educator Tori Rains-Wedan and her three children.\nFrascona, 67, was a senior shareholder at Boulder, Colorado-based law firm Frascona, Joiner, Goodman and Greenstein P.C. The firm represents some 25 Realtor boards in Colorado and services the Colorado Association of Realtors’ legal hotline for members.\n“We grieve with the real estate community in the sudden and tragic passing of our friend and colleague, Oliver Frascona. Our thoughts and prayers are with his family and loved ones,” the firm said in a statement on its website.\nFrascona was attempting to land his single-engine Piper PA-46 just before noon at an airport in Erie, Colorado, but crashed in a field short of the runway, the Boulder Daily Camera reported. The six-passenger plane is registered to Frascona’s The Real Estate School LLC, the newspaper said.\nFellow pilots told the Daily Camera that Frascona just bought the plane this spring, but that he learned to fly in the Navy and was an experienced pilot.\nThe National Transportation Safety Board is investigating the accident. An NTSB investigator told ABC News 7 that the plane’s landing gear was still stowed at the time of the crash.\nFrascona’s girlfriend, 41-year-old Tori Rains-Wedan, and her three children, 15-year-old Mason Wedan and 11-year-old twin brothers, Austin and Hunter, also died.\nRains-Wedan, a former real estate broker and trainer, founded Educated Minds LLC, a continuing education school for real estate professionals, in 2010. Educated Minds was an “authorized agent” for The Real Estate School LLC, according to course descriptions posted on the Internet.",
+      "processed_text": "Prominent real estate lawyer Oliver E. Frascona died Sunday in a plane crash that also killed real estate educator Tori Rains-Wedan and her three children.\nFrascona, 67, was a senior shareholder at Boulder, Colorado-based law firm Frascona, Joiner, Goodman and Greenstein P.C. The firm represents some 25 Realtor boards in Colorado and services the Colorado Association of Realtors’ legal hotline for members.\n“We grieve with the real estate community in the sudden and tragic passing of our friend and colleague, Oliver Frascona. Our thoughts and prayers are with his family and loved ones,” the firm said in a statement on its website.\nFrascona was attempting to land his single-engine Piper PA-46 just before noon at an airport in Erie, Colorado, but crashed in a field short of the runway, the Boulder Daily Camera reported. The six-passenger plane is registered to Frascona’s The Real Estate School LLC, the newspaper said.\nFellow pilots told the Daily Camera that Frascona just bought the plane this spring, but that he learned to fly in the Navy and was an experienced pilot.\nThe National Transportation Safety Board is investigating the accident. An NTSB investigator told ABC News 7 that the plane’s landing gear was still stowed at the time of the crash.\nFrascona’s girlfriend, 41-year-old Tori Rains-Wedan, and her three children, 15-year-old Mason Wedan and 11-year-old twin brothers, Austin and Hunter, also died.\nRains-Wedan, a former real estate broker and trainer, founded Educated Minds LLC, a continuing education school for real estate professionals, in 2010. Educated Minds was an “authorized agent” for The Real Estate School LLC, according to course descriptions posted on the Internet.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 376
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.inman.com/2014/09/02/real-estate-power-couple-3-children-killed-in-private-plane-crash/",
+        "timestamp": "2019-04-24 21:45:31",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 4,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "Congressman John Lewis addresses the crowd while Black Enterprise Founder Earl Graves Sr. looks on during the inaugural Black Men Xcel Conference.\nPALM BEACH GARDENS, Fla. – In a historic moment at Black Enterprise’s Black Men XCEL summit held last week at the PGA National Resort and Spa, U.S. Rep. John Lewis, D-Ga. and magazine founder Earl G. Graves Sr. encouraged attendees to get in the way and stand up for what’s right.\nBlack Enterprise kicked off the inaugural summit by recognizing achievements of four trailblazers: Hon. Congressman John Lewis, award-winning filmmaker Robert Townsend, historian Lonnie Bunch, and business leader John W. Rogers.\nGraves Sr. and Lewis shared the stage as Lewis was presented with the first ever Earl G. Graves Sr. Award for his outstanding and unwavering commitment to human rights.\nLewis reminisced on their early days in the fight for equal rights and the importance of getting involved.\nHe ended his acceptance speech telling people of color not to become complacent by the progress that has been made and to instead continue to fight for equality.\n“When we see something that is not right, not fair, not just, we have a moral obligation to speak up and to speak out,” said Lewis.\nThe rest of the summit followed the same theme with many of the speakers and presenters encouraging attendees to never forget the people who paved the way for their success and to get involved in telling the true story of black men in America.\nRobert Townsend, award-winning actor, director, and comedian, said the negative portrayal of African Americans in Hollywood inspired him to become a filmmaker.\nWomen also attended the event and gave their perspective in a session called ‘Women Uncensored: Why We Love Black Men.’ Celebrity Chef and Judge of the XCEL cookoff Ernisha Randolph weighed in.\nMiami resident and winner of the Black Men XCEL cook-off Jamal Curtis agreed.",
+      "processed_text": "Congressman John Lewis addresses the crowd while Black Enterprise Founder Earl Graves Sr. looks on during the inaugural Black Men Xcel Conference.\nPALM BEACH GARDENS, Fla. – In a historic moment at Black Enterprise’s Black Men XCEL summit held last week at the PGA National Resort and Spa, U.S. Rep. John Lewis, D-Ga. and magazine founder Earl G. Graves Sr. encouraged attendees to get in the way and stand up for what’s right.\nBlack Enterprise kicked off the inaugural summit by recognizing achievements of four trailblazers: Hon. Congressman John Lewis, award-winning filmmaker Robert Townsend, historian Lonnie Bunch, and business leader John W. Rogers.\nGraves Sr. and Lewis shared the stage as Lewis was presented with the first ever Earl G. Graves Sr. Award for his outstanding and unwavering commitment to human rights.\nLewis reminisced on their early days in the fight for equal rights and the importance of getting involved.\nHe ended his acceptance speech telling people of color not to become complacent by the progress that has been made and to instead continue to fight for equality.\n“When we see something that is not right, not fair, not just, we have a moral obligation to speak up and to speak out,” said Lewis.\nThe rest of the summit followed the same theme with many of the speakers and presenters encouraging attendees to never forget the people who paved the way for their success and to get involved in telling the true story of black men in America.\nRobert Townsend, award-winning actor, director, and comedian, said the negative portrayal of African Americans in Hollywood inspired him to become a filmmaker.\nWomen also attended the event and gave their perspective in a session called ‘Women Uncensored: Why We Love Black Men.’ Celebrity Chef and Judge of the XCEL cookoff Ernisha Randolph weighed in.\nMiami resident and winner of the Black Men XCEL cook-off Jamal Curtis agreed.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 387
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "http://www.sfltimes.com/news/local/iconic-leaders-pass-the-baton-at-historic-black-men-xcel-summit",
+        "timestamp": "2019-04-21 16:26:21",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 5,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "Allison Williams has her dad's back.\nThe Girls star defended NBC Nightly News anchor Brian Williams after admitting that he misspoke about his time spent covering the war in Iraq in 2003 (before he landed his job behind the anchor desk in 2004).\n\"It's been tough, though,\" Allison said during a Q&A with Seth Meyers at New York's 92Y. \"Obviously, toughest on my dad, who bears the full burden of responsibility for it, but one thing the experience has not done is shake my trust and belief in him as a man.\"\nContinuing to dote on her dad, she continued, \"He's a really good man. He's an honest man. He's a truthful man. He has so much integrity. He cares so much about journalism. And yes, he's a really good dad. I know you can trust him because, as any good daughter does, I've tested him on that.\"\nThe Peter Pan Live star even shared her own story about her father's time in Iraq in 2003. Allison recalled that he was to return to the U.S. to take her to a father-daughter dance.\n\"As that date was coming, it didn't seem like he was going to make it like he had promised,\" she told Meyers. \"And then a couple days before the dance I was so upset and I got a surprise call from Iraq from my dad and he asked me if I had a date to the dance. So, that's the kind of man he is.\"\nThe 26-year-old actress quickly added, \"I can't wait for him to be back on TV and I know many of you guys feel that way.\"\nAllison does admit that the media firestorm surrounding her famous father has been a difficult time for her family -- but they're keeping their heads up. \"We have also been very lucky, counting our blessings. We have our health, we have each other,\" she said.",
+      "processed_text": "Allison Williams has her dad's back.\nThe Girls star defended NBC Nightly News anchor Brian Williams after admitting that he misspoke about his time spent covering the war in Iraq in 2003 (before he landed his job behind the anchor desk in 2004).\n\"It's been tough, though,\" Allison said during a Q&A with Seth Meyers at New York's 92Y. \"Obviously, toughest on my dad, who bears the full burden of responsibility for it, but one thing the experience has not done is shake my trust and belief in him as a man.\"\nContinuing to dote on her dad, she continued, \"He's a really good man. He's an honest man. He's a truthful man. He has so much integrity. He cares so much about journalism. And yes, he's a really good dad. I know you can trust him because, as any good daughter does, I've tested him on that.\"\nThe Peter Pan Live star even shared her own story about her father's time in Iraq in 2003. Allison recalled that he was to return to the U.S. to take her to a father-daughter dance.\n\"As that date was coming, it didn't seem like he was going to make it like he had promised,\" she told Meyers. \"And then a couple days before the dance I was so upset and I got a surprise call from Iraq from my dad and he asked me if I had a date to the dance. So, that's the kind of man he is.\"\nThe 26-year-old actress quickly added, \"I can't wait for him to be back on TV and I know many of you guys feel that way.\"\nAllison does admit that the media firestorm surrounding her famous father has been a difficult time for her family -- but they're keeping their heads up. \"We have also been very lucky, counting our blessings. We have our health, we have each other,\" she said.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 399
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.etonline.com/news/159955_allison_williams_defends_dad_brian_williams",
+        "timestamp": "2019-04-24 21:49:16",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 6,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "NEW YORK >> Crown 'em, Kansas City!\nOne agonizing step from ecstasy last season, this time the Royals reign after their latest incredible comeback and a go-ahead hit from maybe the most unlikely player in uniform.\nChristian Colon singled home the tiebreaking run in the 12th inning and those bound-and-determined Royals rallied one more time to beat the New York Mets 7-2 in 12 innings early today for their first World Series championship since 1985 and second overall.\nDown two runs in the ninth, Kansas City fought back in Game 5 against two of the top arms on the pitching-rich Mets: Matt Harvey and Jeurys Familia. And the Royals did it not with home run power but instead a daring dash from Eric Hosmer, a three-run double by Lorenzo Cain, a couple of crucial stolen bases.\nAnd that's how Series MVP Salvador Perez and the Royals became the first team since the 2002 Angels to come from behind in all four World Series wins, according to STATS. That's how they washed away the bitter taste of last year's Game 7 loss at home to San Francisco, an October heartbreak that drove them to their singular focus all season.\nNever waver. Win it all this time.\nNow, this group of homegrown favorites that turned around a floundering franchise, Mike Moustakas and Alex Gordon and Hosmer, can take their place in Royals history alongside George Brett, Willie Wilson, Bret Saberhagen and those champs from 30 years ago.\nHardly rusty, he lined a 1-2 pitch into left-center and pounded his chest at first base. Alcides Escobar added an RBI double, and Cain's bases-loaded double off Bartolo Colon broke it open.\nHundreds of Royals fans dressed in blue descended toward the Kansas City dugout to cheer their champs. Perez received his MVP award after the catcher hit .364.",
+      "processed_text": "NEW YORK >> Crown 'em, Kansas City!\nOne agonizing step from ecstasy last season, this time the Royals reign after their latest incredible comeback and a go-ahead hit from maybe the most unlikely player in uniform.\nChristian Colon singled home the tiebreaking run in the 12th inning and those bound-and-determined Royals rallied one more time to beat the New York Mets 7-2 in 12 innings early today for their first World Series championship since 1985 and second overall.\nDown two runs in the ninth, Kansas City fought back in Game 5 against two of the top arms on the pitching-rich Mets: Matt Harvey and Jeurys Familia. And the Royals did it not with home run power but instead a daring dash from Eric Hosmer, a three-run double by Lorenzo Cain, a couple of crucial stolen bases.\nAnd that's how Series MVP Salvador Perez and the Royals became the first team since the 2002 Angels to come from behind in all four World Series wins, according to STATS. That's how they washed away the bitter taste of last year's Game 7 loss at home to San Francisco, an October heartbreak that drove them to their singular focus all season.\nNever waver. Win it all this time.\nNow, this group of homegrown favorites that turned around a floundering franchise, Mike Moustakas and Alex Gordon and Hosmer, can take their place in Royals history alongside George Brett, Willie Wilson, Bret Saberhagen and those champs from 30 years ago.\nHardly rusty, he lined a 1-2 pitch into left-center and pounded his chest at first base. Alcides Escobar added an RBI double, and Cain's bases-loaded double off Bartolo Colon broke it open.\nHundreds of Royals fans dressed in blue descended toward the Kansas City dugout to cheer their champs. Perez received his MVP award after the catcher hit .364.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 387
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.ldnews.com/story/sports/2015/11/02/royals-rally-past-mets-win-world-series/75088904/",
+        "timestamp": "2019-04-20 00:36:59",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 7,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "In a highly unusual legal matter, the U.S. Supreme Court on Tuesday again allowed fines to be levied against an unknown foreign company for not complying with a federal grand jury subpoena, even as that company - owned by an unnamed foreign government - officially asked the Justices to rule directly on its legal challenge against the subpoena, in a secret case which many believe is part of the Special Counsel investigation of Robert Mueller.\n\"Motion for leave to file a petition for a writ of certiorari under seal with redacted copies for the public record filed,\" was the simple posting on the Supreme Court website on Tuesday, as legal experts said that meant the company was asking the court to rule on the merits of the matter - whether a grand jury subpoena for unknown information - could be enforced.\nIn late December, the unknown foreign corporation had asked the Supreme Court to block fines for refusing to comply with the subpoena - Chief Justice John Roberts halted those penalties back on December 23, but on Tuesday afternoon, he lifted that stay, in a defeat for the unknown the corporation.\n\"The application for stay, presented to The Chief Justice and by him referred to the Court, is denied. The administrative stay previously entered by The Chief Justice is vacated,\" the Court's order read.\nMore information was released in the case as well on Tuesday by a federal appeals court, which made public a more lengthy ruling on why this secret case - known as \"In Re Grand Jury Subpoena\" - should be decided in favor of the government.\nAs with an earlier three page ruling, no other information was given about the details of the subpoena, what information was being sought, or what kind of investigation was involved.\n\"The grand jury seeks information from a corporation (\"the Corporation\") owned by Country A and issued a subpoena directing the Corporation to produce that information,\" the judges summarized, without giving any hint of detail.",
+      "processed_text": "In a highly unusual legal matter, the U.S. Supreme Court on Tuesday again allowed fines to be levied against an unknown foreign company for not complying with a federal grand jury subpoena, even as that company - owned by an unnamed foreign government - officially asked the Justices to rule directly on its legal challenge against the subpoena, in a secret case which many believe is part of the Special Counsel investigation of Robert Mueller.\n\"Motion for leave to file a petition for a writ of certiorari under seal with redacted copies for the public record filed,\" was the simple posting on the Supreme Court website on Tuesday, as legal experts said that meant the company was asking the court to rule on the merits of the matter - whether a grand jury subpoena for unknown information - could be enforced.\nIn late December, the unknown foreign corporation had asked the Supreme Court to block fines for refusing to comply with the subpoena - Chief Justice John Roberts halted those penalties back on December 23, but on Tuesday afternoon, he lifted that stay, in a defeat for the unknown the corporation.\n\"The application for stay, presented to The Chief Justice and by him referred to the Court, is denied. The administrative stay previously entered by The Chief Justice is vacated,\" the Court's order read.\nMore information was released in the case as well on Tuesday by a federal appeals court, which made public a more lengthy ruling on why this secret case - known as \"In Re Grand Jury Subpoena\" - should be decided in favor of the government.\nAs with an earlier three page ruling, no other information was given about the details of the subpoena, what information was being sought, or what kind of investigation was involved.\n\"The grand jury seeks information from a corporation (\"the Corporation\") owned by Country A and issued a subpoena directing the Corporation to produce that information,\" the judges summarized, without giving any hint of detail.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 376
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.daytondailynews.com/blog/jamie-dupree/foreign-company-asks-for-supreme-court-review-mystery-subpoena-case/U1Xm7CLzCkHUVeYRwDcpML/",
+        "timestamp": "2019-04-23 18:48:34",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 8,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "A Fort Collins man has filed a complaint in Larimer County District Court hoping to stop a 402-bedroom student-housing project on West Elizabeth Street.\nRory Heath, acting on his own behalf and other unnamed parties, filed the complaint in mid-March after the Fort Collins City Council denied his appeal of the planning and zoning board's unanimous approval of Union on Elizabeth in December.\nHeath's complaint states City Council acted \"arbitrarily and capriciously\" when it denied the appeal. He is seeking a judicial review of council's actions.\nCity Council \"did not follow its own established procedures\" outlined in its municipal code and in doing so exceeded its jurisdiction, abused its discretion and did not adhere to its own land use code, according to the complaint. Heath is asking the court to reverse council's decision.\nHeath declined further comment beyond what the Coloradoan could learn from court documents.\nThe complaint does not mention the developer EdR of Memphis, Tennessee, or local partner Dino DiTullio, who bought the property just west of the intersection of West Elizabeth and Shields streets for $6 million last year.\nThe City Attorney's Office has filed a motion to dismiss the complaint because it does not mention the developer, who is considered an \"indispensable party,\" City Attorney Carrie Daggett said.\nIn the meantime, the developer has cleared the site — which included St. Paul's Episcopal Church and the adjacent shops that included Panhandler's Pizza, Butters and Village Vidiot — and is putting in the infrastructure for the new complex.\nSite work will continue for a couple months before the five-story building begins coming out of the ground.\nThe project includes 107 units with 402 bedrooms and a parking garage, rooftop pool and nearly 4,000 square feet of retail space.\n\"We are pressing forward,\" DiTullio said. \"He didn't even name us in the lawsuit so we are moving forward.",
+      "processed_text": "A Fort Collins man has filed a complaint in Larimer County District Court hoping to stop a 402-bedroom student-housing project on West Elizabeth Street.\nRory Heath, acting on his own behalf and other unnamed parties, filed the complaint in mid-March after the Fort Collins City Council denied his appeal of the planning and zoning board's unanimous approval of Union on Elizabeth in December.\nHeath's complaint states City Council acted \"arbitrarily and capriciously\" when it denied the appeal. He is seeking a judicial review of council's actions.\nCity Council \"did not follow its own established procedures\" outlined in its municipal code and in doing so exceeded its jurisdiction, abused its discretion and did not adhere to its own land use code, according to the complaint. Heath is asking the court to reverse council's decision.\nHeath declined further comment beyond what the Coloradoan could learn from court documents.\nThe complaint does not mention the developer EdR of Memphis, Tennessee, or local partner Dino DiTullio, who bought the property just west of the intersection of West Elizabeth and Shields streets for $6 million last year.\nThe City Attorney's Office has filed a motion to dismiss the complaint because it does not mention the developer, who is considered an \"indispensable party,\" City Attorney Carrie Daggett said.\nIn the meantime, the developer has cleared the site — which included St. Paul's Episcopal Church and the adjacent shops that included Panhandler's Pizza, Butters and Village Vidiot — and is putting in the infrastructure for the new complex.\nSite work will continue for a couple months before the five-story building begins coming out of the ground.\nThe project includes 107 units with 402 bedrooms and a parking garage, rooftop pool and nearly 4,000 square feet of retail space.\n\"We are pressing forward,\" DiTullio said. \"He didn't even name us in the lawsuit so we are moving forward.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 389
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.coloradoan.com/story/money/2018/05/08/union-elizabeth-larimer-county-complaint-campus-west-student-housing/586364002/",
+        "timestamp": "2019-04-25 05:53:45",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 9,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "Digital scrapbooking site Pinterest is set to debut its initial public offering (IPO) at an initial price of $15 to $17 a share, according to its latest prospectus, which will peg the value of the company at roughly $11 billion.\nThat $11 billion valuation in stock falls below the $12 billion estimated by venture capitalists based on a report by the New York Times. The Pinterest IPO follows the ridesharing company Lyft, which made its debut at $72 a share before falling in the following days after initial trading.\nAfter recovering from its debut price of $72 a share, Lyft fell over 5 percent on Monday. Both Pinterest and Lyft are part of an increasing trend of companies losing money that are planning to go public.\nPinterest lost $63 million in 2018, which almost seems miniscule next to the over $900 million loss that Lyft revealed prior to debuting its IPO. Competitor Uber Technologies Inc. has been losing more than $800 million a quarter and plans to offer its own IPO later this year.\nWith the latest round of IPOs making headlines in the capital markets, it can certainly conjure up interest from investors who want to get a piece of the startup-to-public company action. For discerning investors who aren’t necessarily privy to digital pin boards on the internet with Pinterest, they can still get exposure to the IPO market via exchange-traded funds (ETFs).\nInvestors who want to get a slice out the IPO market can opt for the Renaissance IPO ETF (NYSEArca: IPO) to get exposure to the diversification benefits of exchange-traded funds (ETFs), but still reap any gains in the IPO market.\nIPO seeks to replicate the price and yield performance of the Renaissance IPO Index, which is a portfolio of companies that have recently completed an initial public offering and are listed on a U.S. exchange.",
+      "processed_text": "Digital scrapbooking site Pinterest is set to debut its initial public offering (IPO) at an initial price of $15 to $17 a share, according to its latest prospectus, which will peg the value of the company at roughly $11 billion.\nThat $11 billion valuation in stock falls below the $12 billion estimated by venture capitalists based on a report by the New York Times. The Pinterest IPO follows the ridesharing company Lyft, which made its debut at $72 a share before falling in the following days after initial trading.\nAfter recovering from its debut price of $72 a share, Lyft fell over 5 percent on Monday. Both Pinterest and Lyft are part of an increasing trend of companies losing money that are planning to go public.\nPinterest lost $63 million in 2018, which almost seems miniscule next to the over $900 million loss that Lyft revealed prior to debuting its IPO. Competitor Uber Technologies Inc. has been losing more than $800 million a quarter and plans to offer its own IPO later this year.\nWith the latest round of IPOs making headlines in the capital markets, it can certainly conjure up interest from investors who want to get a piece of the startup-to-public company action. For discerning investors who aren’t necessarily privy to digital pin boards on the internet with Pinterest, they can still get exposure to the IPO market via exchange-traded funds (ETFs).\nInvestors who want to get a slice out the IPO market can opt for the Renaissance IPO ETF (NYSEArca: IPO) to get exposure to the diversification benefits of exchange-traded funds (ETFs), but still reap any gains in the IPO market.\nIPO seeks to replicate the price and yield performance of the Renaissance IPO Index, which is a portfolio of companies that have recently completed an initial public offering and are listed on a U.S. exchange.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 379
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.etftrends.com/tactical-allocation-channel/pinterest-disinterest-check-out-this-ipo-etf/",
+        "timestamp": "2019-04-19 07:07:21",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 10,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "IF YOU’VE EVER thought that mainstream Hollywood films tend to feature mainly white cast members, you’d be right.\nThe scale of this is made starkly clear on the Tumblr blog Every Single Word, which is cataloguing on video every single word spoken by a person of colour in movies like Her, Black Swan, and Moonrise Kingdom.\nThe blog is the creation of actor (and star of Welcome to Night Vale) Dylan Marron, based in New York.\nUsing edited video clips – most of which are a minute or under when knitted together – Marron shows that people of colour not only spend minimal time on screen, but they are often relegated to specific roles.\nWho goes to the cinema anyway?\nAcross 100 top-grossing films of 2012, only 10.8% of speaking characters are Black, 4.2% are Hispanic, 5% are Asian, and 3.6% are from other (or mixed race) ethnicities. Just over three-quarters of all speaking characters are White (76.3%).\nHowever, this doesn’t match with the demographic of those who actually buy cinema tickets.\nIn 2013, the MPAA said that in the US, Caucasians ”now account for less than 50% of frequent moviegoers and are underrepresented relative to their portion of the population”.\nThe site has been getting a lot of attention for focusing a spotlight on Hollywood’s representation of people of colour.\nMarron is even being compared to Alison Bechdel, whose ‘Bechdel test‘ is often used as a way of denoting sexism in movies.\n@dylanmarron all these places posting about your videos just keep calling you a man. Do they not know who you are!? You're an experience.\nHere are just some of Marron’s videos – the rest can be found on Tumblr.\nWhat do you think of his work?",
+      "processed_text": "IF YOU’VE EVER thought that mainstream Hollywood films tend to feature mainly white cast members, you’d be right.\nThe scale of this is made starkly clear on the Tumblr blog Every Single Word, which is cataloguing on video every single word spoken by a person of colour in movies like Her, Black Swan, and Moonrise Kingdom.\nThe blog is the creation of actor (and star of Welcome to Night Vale) Dylan Marron, based in New York.\nUsing edited video clips – most of which are a minute or under when knitted together – Marron shows that people of colour not only spend minimal time on screen, but they are often relegated to specific roles.\nWho goes to the cinema anyway?\nAcross 100 top-grossing films of 2012, only 10.8% of speaking characters are Black, 4.2% are Hispanic, 5% are Asian, and 3.6% are from other (or mixed race) ethnicities. Just over three-quarters of all speaking characters are White (76.3%).\nHowever, this doesn’t match with the demographic of those who actually buy cinema tickets.\nIn 2013, the MPAA said that in the US, Caucasians ”now account for less than 50% of frequent moviegoers and are underrepresented relative to their portion of the population”.\nThe site has been getting a lot of attention for focusing a spotlight on Hollywood’s representation of people of colour.\nMarron is even being compared to Alison Bechdel, whose ‘Bechdel test‘ is often used as a way of denoting sexism in movies.\n@dylanmarron all these places posting about your videos just keep calling you a man. Do they not know who you are!? You're an experience.\nHere are just some of Marron’s videos – the rest can be found on Tumblr.\nWhat do you think of his work?",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 387
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.thejournal.ie/every-single-world-tumblr-2206668-Jul2015/",
+        "timestamp": "2019-04-22 11:06:43",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 11,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "An investigation into multiple allegations of racial and age-based discrimination at Daimler Trucks North America Plant in Portland, Ore., could be nearing an end, according to a spokesman for the state’s Bureau of Labor and Industries.\nCharlie Burr, communications director with the Bureau of Labor and Industries, said that while investigations can take up to a year to conclude, the state is hoping to finish its investigation by the end of the year.\nA total of nine employees have filed complaints alleging they were discriminated against based on their race, and in some instances their age, according to documents provided by the Bureau of Labor and Industries.\nOregon Labor Commissioner Brad Avakian also filed a separate complaint on behalf of the minority workers on Sept. 25. Copies of the press release and least five of the complaints can be viewed at the Bureau of Labor and Industries website, here.\nAfter the commissioner’s complaint was filed on Oct. 1, five other employees stepped forward, detailing similar allegations of harassment.\nThe Portland facility is where Daimler manufactures its Western Star trucks. The company employs around 20,000 people in North America.\nThe employee complaints themselves detail allegations of repeated verbal and physical harassment of black workers at the plant, including the use of racial slurs, Nazi-themed graffiti, and physical altercations with white coworkers. The complaints also state that many of the workers felt they were overlooked for promotions, given “undesirable” jobs, and were subjected to a “pattern and practice of ignoring blatant racial harassment and intimidation” against black employees.\nIn one instance on or about Oct. 9, 2013, a white coworker threatened an African American employee with a noose and stated he would drag the employee behind his car. The complaint states that the company “failed to take appropriate disciplinary action” against the man prior to his retirement.\nEach complaint states that the employees met with human resources representatives at the company, but alleges no substantive changes were made to address the harassing conduct.",
+      "processed_text": "An investigation into multiple allegations of racial and age-based discrimination at Daimler Trucks North America Plant in Portland, Ore., could be nearing an end, according to a spokesman for the state’s Bureau of Labor and Industries.\nCharlie Burr, communications director with the Bureau of Labor and Industries, said that while investigations can take up to a year to conclude, the state is hoping to finish its investigation by the end of the year.\nA total of nine employees have filed complaints alleging they were discriminated against based on their race, and in some instances their age, according to documents provided by the Bureau of Labor and Industries.\nOregon Labor Commissioner Brad Avakian also filed a separate complaint on behalf of the minority workers on Sept. 25. Copies of the press release and least five of the complaints can be viewed at the Bureau of Labor and Industries website, here.\nAfter the commissioner’s complaint was filed on Oct. 1, five other employees stepped forward, detailing similar allegations of harassment.\nThe Portland facility is where Daimler manufactures its Western Star trucks. The company employs around 20,000 people in North America.\nThe employee complaints themselves detail allegations of repeated verbal and physical harassment of black workers at the plant, including the use of racial slurs, Nazi-themed graffiti, and physical altercations with white coworkers. The complaints also state that many of the workers felt they were overlooked for promotions, given “undesirable” jobs, and were subjected to a “pattern and practice of ignoring blatant racial harassment and intimidation” against black employees.\nIn one instance on or about Oct. 9, 2013, a white coworker threatened an African American employee with a noose and stated he would drag the employee behind his car. The complaint states that the company “failed to take appropriate disciplinary action” against the man prior to his retirement.\nEach complaint states that the employees met with human resources representatives at the company, but alleges no substantive changes were made to address the harassing conduct.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 398
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "http://www.landlinemag.com/story.aspx?storyid=64881",
+        "timestamp": "2019-04-23 17:07:16",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 12,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "Will Cable Ops Take On Netflix Following Court Upset Of Net Neutrality Rules?\nThat’s a real possibility, some analysts say today — and appears to be one reason for the 4.5% drop in Netflix’s share price in early trading.\nThere’s a target on the streaming video service’s back following the U.S. Court of Appeals decision yesterday to remand the FCC’s net neutrality rules because Netflix is the leader in using the cable-dominated broadband system to compete with cable TV. It accounted for 31.6% of all downstream traffic in North America during peak periods in late 2013 according to research firm Sandvine. It’s “an important risk Netflix faces [that’s] often overlooked by investors,” says Bernstein Research’s Carlos Kirjner, a bear on the company’s stock. Another skeptic, Wedbush Securities’ Michael Pachter, says that cable operators might now feel emboldened to throttle Netflix subscribers’ broadband usage “unless they pay for unrestricted delivery.” He envisions a system where they’d charge Netflix a penny for every GB of data its customers use each month after they watch the equivalent of 40 hours of video. Netflix could pass that additional cost along to subscribers, probably raising the $7.99 monthly rate by $1. Or it could swallow the expense which, at about $360M, could “wipe out 2/3 of their profits.” Netflix likely would launch a PR campaign to portray the change “as the work of ‘greedy’ ISPs,” Pachter says. (Comcast would be an exception, at least for now: It agreed to follow the FCC’s net neutrality rules through 2018 to win the agency’s approval for it to buy NBCUniversal in 2011.) Another possibility, raised by Guggenheim Securities’ Paul Gallant, is a special charge for Netflix and others including Amazon and Google that want to stream potentially bandwidth hogging 4K video.",
+      "processed_text": "Will Cable Ops Take On Netflix Following Court Upset Of Net Neutrality Rules?\nThat’s a real possibility, some analysts say today — and appears to be one reason for the 4.5% drop in Netflix’s share price in early trading.\nThere’s a target on the streaming video service’s back following the U.S. Court of Appeals decision yesterday to remand the FCC’s net neutrality rules because Netflix is the leader in using the cable-dominated broadband system to compete with cable TV. It accounted for 31.6% of all downstream traffic in North America during peak periods in late 2013 according to research firm Sandvine. It’s “an important risk Netflix faces [that’s] often overlooked by investors,” says Bernstein Research’s Carlos Kirjner, a bear on the company’s stock. Another skeptic, Wedbush Securities’ Michael Pachter, says that cable operators might now feel emboldened to throttle Netflix subscribers’ broadband usage “unless they pay for unrestricted delivery.” He envisions a system where they’d charge Netflix a penny for every GB of data its customers use each month after they watch the equivalent of 40 hours of video. Netflix could pass that additional cost along to subscribers, probably raising the $7.99 monthly rate by $1. Or it could swallow the expense which, at about $360M, could “wipe out 2/3 of their profits.” Netflix likely would launch a PR campaign to portray the change “as the work of ‘greedy’ ISPs,” Pachter says. (Comcast would be an exception, at least for now: It agreed to follow the FCC’s net neutrality rules through 2018 to win the agency’s approval for it to buy NBCUniversal in 2011.) Another possibility, raised by Guggenheim Securities’ Paul Gallant, is a special charge for Netflix and others including Amazon and Google that want to stream potentially bandwidth hogging 4K video.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 394
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://deadline.com/2014/01/will-cable-ops-take-on-netflix-following-court-upset-of-net-neutrality-rules-664690/",
+        "timestamp": "2019-04-19 02:48:07",
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 13,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "A federal appeals court has ruled in Ohio’s favor as the state tries to resume executing inmates using lethal injections. A potential risk of pain from the procedure is “acceptable,” the court said.\nIn an 8-6 vote, the 6th Circuit Court of Appeals in Cincinnati reversed a January order by US District Court Magistrate Judge Michael Merz, who delayed executions in Ohio after declaring the state’s lethal injection process unconstitutional.\nIn May, Governor John Kasich (R-Ohio) postponed nine executions pending the state’s appeal of the decision. Ohio can now move forward with them.\nFor its lethal injections, the state uses a three-drug method that involves a sedative called midazolam and two subsequent drugs that paralyze the inmates and stop their hearts.\nMidazolam “creates a substantial risk of serious harm” and thus violates the cruel and unusual punishment clause of the Constitution's Eighth Amendment, Merz ruled in January.\nHowever, the judges of the 6th Circuit concluded that, even though the execution protocol might cause pain in some people, the legal standard “requires the plaintiffs to show that Ohio’s protocol is ‘sure or very likely’ to cause serious pain,” and they fell short, the court said.\n“Different people may have different moral intuitions as to whether — taking into account all the relevant circumstances — the potential risk of pain here is acceptable,” added the court.\nThe court decision on Wednesday is not a decisive ruling on the constitutionality of the three-drug method, a public defender representing death row inmates, Allen Bohnert, said. They plan to ask the US Supreme Court to hear the case.\nThe Ohio Department of Rehabilitation and Correction “remains committed to carrying out court-ordered executions in a lawful, humane and dignified manner,” said JoEllen Smith, a spokeswoman for the state’s prisons agency.",
+      "processed_text": "A federal appeals court has ruled in Ohio’s favor as the state tries to resume executing inmates using lethal injections. A potential risk of pain from the procedure is “acceptable,” the court said.\nIn an 8-6 vote, the 6th Circuit Court of Appeals in Cincinnati reversed a January order by US District Court Magistrate Judge Michael Merz, who delayed executions in Ohio after declaring the state’s lethal injection process unconstitutional.\nIn May, Governor John Kasich (R-Ohio) postponed nine executions pending the state’s appeal of the decision. Ohio can now move forward with them.\nFor its lethal injections, the state uses a three-drug method that involves a sedative called midazolam and two subsequent drugs that paralyze the inmates and stop their hearts.\nMidazolam “creates a substantial risk of serious harm” and thus violates the cruel and unusual punishment clause of the Constitution's Eighth Amendment, Merz ruled in January.\nHowever, the judges of the 6th Circuit concluded that, even though the execution protocol might cause pain in some people, the legal standard “requires the plaintiffs to show that Ohio’s protocol is ‘sure or very likely’ to cause serious pain,” and they fell short, the court said.\n“Different people may have different moral intuitions as to whether — taking into account all the relevant circumstances — the potential risk of pain here is acceptable,” added the court.\nThe court decision on Wednesday is not a decisive ruling on the constitutionality of the three-drug method, a public defender representing death row inmates, Allen Bohnert, said. They plan to ask the US Supreme Court to hear the case.\nThe Ohio Department of Rehabilitation and Correction “remains committed to carrying out court-ordered executions in a lawful, humane and dignified manner,” said JoEllen Smith, a spokeswoman for the state’s prisons agency.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 375
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.rt.com/usa/394515-ohio-resumes-executions-court/",
+        "timestamp": "2019-04-18 20:17:52",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 14,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "It’s like they don’t even care whether the death penalty itself is the issue.\nThe poll also showed strong majorities for seven other ballot measures: Proposition 52, a hospital fee to fund Medi-Cal health services; Proposition 55, extending a tax on wealthy Californians to pay for schools; Proposition 56, which would raise the cigarette tax by $2 a pack; Proposition 57, an overhaul of state prison parole rules; Proposition 58, to make it easier to establish bilingual education programs; Proposition 63, implementing new background checks for ammunition purchases and other new gun regulations; and Proposition 64, to legalize marijuana for recreational use.\nBut Proposition 61, which would cap how much the state can pay for prescription drugs at the price paid by the U.S. Department of Veterans Affairs, may be in trouble. Likely voters are divided – 47 percent supporting and 47 percent opposed – over the measure that has drawn opposition via heavy TV advertising and more than $100 million in spending from pharmaceutical companies.\nCritics of capital punishment are seeking to abolish the practice in California for the second time in four years. Their last effort, a 2012 ballot measure, narrowly failed, 48 percent in favor to 52 percent against.\nThe campaign messages for Proposition 62, which would replace the death penalty with life imprisonment without the possibility of parole, again assert that the state has “wasted” billions of dollars on capital trials, appeals and housing for nearly 750 inmates currently on death row while carrying out just 13 executions, none since 2006.\nOpponents contend that the process has only fallen apart because of endless legal challenges by those very same critics. They have urged voters to maintain the death penalty for the “worst of the worst” murderers and to pass Proposition 66, which would instruct the state to hire more lawyers to handle capital cases and to implement strict timelines for inmates’ appeals.",
+      "processed_text": "It’s like they don’t even care whether the death penalty itself is the issue.\nThe poll also showed strong majorities for seven other ballot measures: Proposition 52, a hospital fee to fund Medi-Cal health services; Proposition 55, extending a tax on wealthy Californians to pay for schools; Proposition 56, which would raise the cigarette tax by $2 a pack; Proposition 57, an overhaul of state prison parole rules; Proposition 58, to make it easier to establish bilingual education programs; Proposition 63, implementing new background checks for ammunition purchases and other new gun regulations; and Proposition 64, to legalize marijuana for recreational use.\nBut Proposition 61, which would cap how much the state can pay for prescription drugs at the price paid by the U.S. Department of Veterans Affairs, may be in trouble. Likely voters are divided – 47 percent supporting and 47 percent opposed – over the measure that has drawn opposition via heavy TV advertising and more than $100 million in spending from pharmaceutical companies.\nCritics of capital punishment are seeking to abolish the practice in California for the second time in four years. Their last effort, a 2012 ballot measure, narrowly failed, 48 percent in favor to 52 percent against.\nThe campaign messages for Proposition 62, which would replace the death penalty with life imprisonment without the possibility of parole, again assert that the state has “wasted” billions of dollars on capital trials, appeals and housing for nearly 750 inmates currently on death row while carrying out just 13 executions, none since 2006.\nOpponents contend that the process has only fallen apart because of endless legal challenges by those very same critics. They have urged voters to maintain the death penalty for the “worst of the worst” murderers and to pass Proposition 66, which would instruct the state to hire more lawyers to handle capital cases and to implement strict timelines for inmates’ appeals.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 387
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.sacbee.com/news/politics-government/capitol-alert/article112419167.html",
+        "timestamp": "2019-04-26 12:49:47",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 15,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "Eagles members Don Henley and Joe Walsh were among a parade of musical headliners taking the stage Monday night (Feb. 29) at Nashville’s Omni Hotel to honor outstanding contributors to the T.J. Martell Foundation, an organization dedicated to cancer, leukemia and AIDS research.\nAmong the music industry honorees were superstar Kenny Rogers, who won the Tony Martell Lifetime Entertainment Achievement Award, and CMT president Brian Philips, who was presented the Frances Preston Outstanding Music Industry Achievement Award.\nIn addition to Rogers and Philips, the honorees and their specific trophies were Aubrey Harwell, co-founding partner of Neal and Harwell, Spirit of Nashville Award; Jennifer Pietenpol, director of the Vanderbilt Ingram Cancer Center, Medical Research Advancement Award; and the FedEx Corporation, Outstanding Global Citizenship Award.\nBetween presentations, the glittering crowd of Martell supporters were entertained by Henley, Walsh, Ronnie Milsap, Chris Young, Jackie Wilson and Nashville star Charles Esten.\nA Martell spokesman reported that the event raised $500,000, which brought the total to almost $3 million garnered locally for the cause since 2009.\nAmong those conferring the awards were Nashville Mayor Megan Barry and Big Machine Label Group CEO Scott Borchetta.\nThe T.J. Martell Foundation is a national organization founded by members of the music industry. Its mission is to fund innovative leukemia, cancer and AIDS research at flagship hospitals throughout the U. S., including the Frances Williams Preston Laboratories at the Vanderbilt Ingram Cancer Center in Nashville.",
+      "processed_text": "Eagles members Don Henley and Joe Walsh were among a parade of musical headliners taking the stage Monday night (Feb. 29) at Nashville’s Omni Hotel to honor outstanding contributors to the T.J. Martell Foundation, an organization dedicated to cancer, leukemia and AIDS research.\nAmong the music industry honorees were superstar Kenny Rogers, who won the Tony Martell Lifetime Entertainment Achievement Award, and CMT president Brian Philips, who was presented the Frances Preston Outstanding Music Industry Achievement Award.\nIn addition to Rogers and Philips, the honorees and their specific trophies were Aubrey Harwell, co-founding partner of Neal and Harwell, Spirit of Nashville Award; Jennifer Pietenpol, director of the Vanderbilt Ingram Cancer Center, Medical Research Advancement Award; and the FedEx Corporation, Outstanding Global Citizenship Award.\nBetween presentations, the glittering crowd of Martell supporters were entertained by Henley, Walsh, Ronnie Milsap, Chris Young, Jackie Wilson and Nashville star Charles Esten.\nA Martell spokesman reported that the event raised $500,000, which brought the total to almost $3 million garnered locally for the cause since 2009.\nAmong those conferring the awards were Nashville Mayor Megan Barry and Big Machine Label Group CEO Scott Borchetta.\nThe T.J. Martell Foundation is a national organization founded by members of the music industry. Its mission is to fund innovative leukemia, cancer and AIDS research at flagship hospitals throughout the U. S., including the Frances Williams Preston Laboratories at the Vanderbilt Ingram Cancer Center in Nashville.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 312
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "http://www.cmt.com/news/1763156/don-henley-joe-walsh-ronnie-milsap-entertain-t-j-martell-honorees/",
+        "timestamp": "2019-04-24 10:59:02",
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 16,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "Feb 13 (Reuters) - Canada’s main stock index rose on Wednesday, led by gains in healthcare stocks and the energy sector, which was supported by higher crude prices.\n* At 9:36 a.m. ET (14:36 GMT), the Toronto Stock Exchange’s S&P/TSX composite index was up 25.83 points, or 0.17 percent, at 15,667.93.\n* The health care sector’s 2.1 percent gain was the highest among the 6 major sectors trading higher.\n* The energy sector edged up 0.4 percent as U.S. crude prices were up 1 percent per barrel, while Brent crude added 1.3 percent.\n* The financials sector edged up 0.2 percent.\n* On the TSX, 142 issues were higher, while 75 issues declined for a 1.89-to-1 ratio favouring gainers, with traded volume touching 10.10 million shares.\n* The largest percentage gainers on the TSX were Cronos Group Inc, which soared 3.4 percent and Colliers International Group Inc, which rose 3.4 percent, after reporting better-than-expected results.\n* West Fraser Timber Co fell 5.5 percent, the most on the TSX, after reporting fourth quarter results. The second biggest decliner was Barrick Gold Corp, down 4.2 percent after posting fourth quarter results.\n* The most heavily traded shares by volume were Nemaska Lithium, down 47.3 percent; Aurora Cannabis, up 2.4 percent; and Aphria Inc, up 2.6 percent.",
+      "processed_text": "Feb 13 (Reuters) - Canada’s main stock index rose on Wednesday, led by gains in healthcare stocks and the energy sector, which was supported by higher crude prices.\n* At 9:36 a.m. ET (14:36 GMT), the Toronto Stock Exchange’s S&P/TSX composite index was up 25.83 points, or 0.17 percent, at 15,667.93.\n* The health care sector’s 2.1 percent gain was the highest among the 6 major sectors trading higher.\n* The energy sector edged up 0.4 percent as U.S. crude prices were up 1 percent per barrel, while Brent crude added 1.3 percent.\n* The financials sector edged up 0.2 percent.\n* On the TSX, 142 issues were higher, while 75 issues declined for a 1.89-to-1 ratio favouring gainers, with traded volume touching 10.10 million shares.\n* The largest percentage gainers on the TSX were Cronos Group Inc, which soared 3.4 percent and Colliers International Group Inc, which rose 3.4 percent, after reporting better-than-expected results.\n* West Fraser Timber Co fell 5.5 percent, the most on the TSX, after reporting fourth quarter results. The second biggest decliner was Barrick Gold Corp, down 4.2 percent after posting fourth quarter results.\n* The most heavily traded shares by volume were Nemaska Lithium, down 47.3 percent; Aurora Cannabis, up 2.4 percent; and Aphria Inc, up 2.6 percent.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 338
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://uk.reuters.com/article/canada-stocks/canada-stocks-healthcare-energy-shares-drive-gains-on-tsx-idUKL3N2084N6",
+        "timestamp": "2019-04-18 15:10:37",
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 17,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "After a high-voltage drama, the Moga police on Saturday arrested constable Harjit Singh of the Indian Reserve Battalion (IRB), a resident of Gopalpura village in Amritsar, for allegedly mistreating a girl in the presence of her parents and other passengers in a bus near Lohara village in Moga on Thursday evening.\nAfter two policemen were caught on camera for beating up a woman outside a marriage palace in Tarn Taran recently, another cop had brought shame to police by allegedly molesting a girl in a bus. According to eyewitnesses, though people had informed the police regarding the incident at that time, they did not reach the spot.\nThe victim is working as a clerk in a private travel and immigration office at Moga. The eyewitnesses had told the police on Thursday evening that taking advantage of commotion that prevailed after a mob gathered at the spot, Harjit Singh managed to escape.\nPeople were waiting for justice but when the police did not pay attention, prominent people of the area raised their voice against the system. Sources said the police swung into action immediately and went to the house of the victim along with Darshan Singh, her close relative. The police took a complaint from the girl and registered a criminal case against the policeman.\nDeputy superintendent of police Sukhdev Singh said the police were not aware of this shameful incident before receiving the complaint at Kot-Ise-Khan police station on Saturday.\n“Nobody informed the police, but we traced the victim and recorded her statement. After that we nabbed Harjit Singh immediately. The complainant has provided us entire information regarding the incident and gave the address of the constable who allegedly molested her at a public place,” he added.\nGurpreet Singh Toor, senior superintendent of police, said the police have registered a case against constable Harjit Singh under Section 354 of the Indian Penal Code at Kot-Ise-Khan police station. Further investigation is on, he added.",
+      "processed_text": "After a high-voltage drama, the Moga police on Saturday arrested constable Harjit Singh of the Indian Reserve Battalion (IRB), a resident of Gopalpura village in Amritsar, for allegedly mistreating a girl in the presence of her parents and other passengers in a bus near Lohara village in Moga on Thursday evening.\nAfter two policemen were caught on camera for beating up a woman outside a marriage palace in Tarn Taran recently, another cop had brought shame to police by allegedly molesting a girl in a bus. According to eyewitnesses, though people had informed the police regarding the incident at that time, they did not reach the spot.\nThe victim is working as a clerk in a private travel and immigration office at Moga. The eyewitnesses had told the police on Thursday evening that taking advantage of commotion that prevailed after a mob gathered at the spot, Harjit Singh managed to escape.\nPeople were waiting for justice but when the police did not pay attention, prominent people of the area raised their voice against the system. Sources said the police swung into action immediately and went to the house of the victim along with Darshan Singh, her close relative. The police took a complaint from the girl and registered a criminal case against the policeman.\nDeputy superintendent of police Sukhdev Singh said the police were not aware of this shameful incident before receiving the complaint at Kot-Ise-Khan police station on Saturday.\n“Nobody informed the police, but we traced the victim and recorded her statement. After that we nabbed Harjit Singh immediately. The complainant has provided us entire information regarding the incident and gave the address of the constable who allegedly molested her at a public place,” he added.\nGurpreet Singh Toor, senior superintendent of police, said the police have registered a case against constable Harjit Singh under Section 354 of the Indian Penal Code at Kot-Ise-Khan police station. Further investigation is on, he added.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 400
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.hindustantimes.com/punjab/policeman-held-for-molesting-girl-on-bus/story-8V3v5iIMjGMvGEDhIwlJQO.html",
+        "timestamp": "2019-04-18 12:50:57",
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 18,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "Prime Minister Dmitry Medvedev is sure the domestic automotive industry can make good-looking cars.\n\"But this will happen only when professionals are in charge. We will invite them here,\" he said at a meeting with students at the Siberian Federal University on Thursday.\nThe head of the government pointed said the local auto manufacturing industry had developed in isolation for a long time, which was why vehicles here lagged behind so much in terms of design.\nBut the prime minister acknowledged that in the Soviet era all cars were sought-after.\n\"When I was a student at Leningrad State University, having any kind of Russian car was prestigious,\" Medvedev said.\nHe said his first car was the classic VAZ-2107, known in Europe under the names Lada Riva and Lada Nova.\n\"I was very satisfied with it then. It was a prestigious car,\" Medvedev said.\nHe also said that AvtoVAZ now makes more modern-looking cars and that \"one can like them or not, but the main thing is that we have a choice in the market. You can buy a Russian-made car or a foreign brand car if you have enough money.\"\nIn October 2011, AvtoVAZ hired Steve Mattin, a graduate of Britain's Coventry University car design faculty, to be director of design. Prior to that, Mattin worked at Mercedes and Volvo. His arrival marked the first time the auto giant had hired a foreigner as its chief designer.\nThe Interior Ministry posted a tender for 750 Russian-made cars to be purchased under the state armaments program for more than 583 million rubles ($19.3 million).\nThe tender was posted on the state procurement agency's website. The vehicles have to be made in Russia, but they can be foreign brands produced here.\nThey are meant to replace police officers' outdated vehicles. A press release on the ministry's website stated that its departments have only 77 percent of the number of vehicles needed.",
+      "processed_text": "Prime Minister Dmitry Medvedev is sure the domestic automotive industry can make good-looking cars.\n\"But this will happen only when professionals are in charge. We will invite them here,\" he said at a meeting with students at the Siberian Federal University on Thursday.\nThe head of the government pointed said the local auto manufacturing industry had developed in isolation for a long time, which was why vehicles here lagged behind so much in terms of design.\nBut the prime minister acknowledged that in the Soviet era all cars were sought-after.\n\"When I was a student at Leningrad State University, having any kind of Russian car was prestigious,\" Medvedev said.\nHe said his first car was the classic VAZ-2107, known in Europe under the names Lada Riva and Lada Nova.\n\"I was very satisfied with it then. It was a prestigious car,\" Medvedev said.\nHe also said that AvtoVAZ now makes more modern-looking cars and that \"one can like them or not, but the main thing is that we have a choice in the market. You can buy a Russian-made car or a foreign brand car if you have enough money.\"\nIn October 2011, AvtoVAZ hired Steve Mattin, a graduate of Britain's Coventry University car design faculty, to be director of design. Prior to that, Mattin worked at Mercedes and Volvo. His arrival marked the first time the auto giant had hired a foreigner as its chief designer.\nThe Interior Ministry posted a tender for 750 Russian-made cars to be purchased under the state armaments program for more than 583 million rubles ($19.3 million).\nThe tender was posted on the state procurement agency's website. The vehicles have to be made in Russia, but they can be foreign brands produced here.\nThey are meant to replace police officers' outdated vehicles. A press release on the ministry's website stated that its departments have only 77 percent of the number of vehicles needed.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 397
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.themoscowtimes.com/2013/02/14/medvedev-lauds-local-car-design-potential-a21555",
+        "timestamp": "2019-04-22 20:16:18",
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 19,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "The median price for a house on the Gold Coast is expected to exceed $650,000 for the first time in the next three years.\nA report released today by insurance provider QBE predicts house prices will rise 6 per cent to 2020, to a record $665,000.\nFigures released by CoreLogic in June show the median house price is currently $620,000.\nThe Gold Coast has enjoyed significant growth since the fallout of the global financial crisis, but some analysts feared it would cool after the Commonwealth Games and as the hot Sydney market tapered off.\nHowever, industry heads said the QBE report's forecast growth was a reasonable prediction given the level of development and continued migration from southern states.\n\"The Gold Coast is poised to capitalise (on this) because of infrastructure investment undertaken,\" said Tony Fitzgerald, a director of property valuer LMW.\nMr Fitzgerald said the Coast's median price was relatively affordable compared to Sydney.\nThe QBE report also predicted a five per cent rise for units on the Glitter Strip by 2020, to $425,000.\nThe projected rise is in contrast to unit prices in other major areas across the country, which are tipped to fall due to an oversupply.\nMr Fitzgerald said compared to the established housing market, units were susceptible to supply and demand, which made it harder to predict accurate growth.\nRay White Surfers Paradise Group Chief executive officer Andrew Bell agreed, saying while the figures didn't sound unachievable, growth in units and apartments was typically slower.\n\"It's the one market you watch that there's not an oversupply. At the moment there's no indication of that happening,\" he said.\n\"What I feel very confident about is the Gold Coast is in the best position ever with very solid fundamentals and that there is great momentum in the local economy.",
+      "processed_text": "The median price for a house on the Gold Coast is expected to exceed $650,000 for the first time in the next three years.\nA report released today by insurance provider QBE predicts house prices will rise 6 per cent to 2020, to a record $665,000.\nFigures released by CoreLogic in June show the median house price is currently $620,000.\nThe Gold Coast has enjoyed significant growth since the fallout of the global financial crisis, but some analysts feared it would cool after the Commonwealth Games and as the hot Sydney market tapered off.\nHowever, industry heads said the QBE report's forecast growth was a reasonable prediction given the level of development and continued migration from southern states.\n\"The Gold Coast is poised to capitalise (on this) because of infrastructure investment undertaken,\" said Tony Fitzgerald, a director of property valuer LMW.\nMr Fitzgerald said the Coast's median price was relatively affordable compared to Sydney.\nThe QBE report also predicted a five per cent rise for units on the Glitter Strip by 2020, to $425,000.\nThe projected rise is in contrast to unit prices in other major areas across the country, which are tipped to fall due to an oversupply.\nMr Fitzgerald said compared to the established housing market, units were susceptible to supply and demand, which made it harder to predict accurate growth.\nRay White Surfers Paradise Group Chief executive officer Andrew Bell agreed, saying while the figures didn't sound unachievable, growth in units and apartments was typically slower.\n\"It's the one market you watch that there's not an oversupply. At the moment there's no indication of that happening,\" he said.\n\"What I feel very confident about is the Gold Coast is in the best position ever with very solid fundamentals and that there is great momentum in the local economy.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 366
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.gattonstar.com.au/news/gold-coast-house-prices-soar-2020/3248912/",
+        "timestamp": "2019-04-18 13:19:49",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 20,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "IT'S well known that the turkey served at last week's Thanksgiving dinner offered more protein than the vegetables that accompanied it. But researchers have been working on bolstering the protein quotient of plants, using the same techniques that genetically enhance plants to make them disease- or pest-resistant.\nJesse Jaynes and Kenneth Derrick have won a patent for a process that increases the protein in potatoes, sweet potatoes and tobacco.\nMr. Jaynes, a biochemist, is vice president of research at Demegen Inc., a biotechnology company in Pittsburgh. Demegen plans to expand the technology to wheat, corn and rice.\nTwenty amino acids are used in protein synthesis; the body produces only eight of those. The other 12 must come from food. But two favored sources, meat and dairy products, are luxuries in many parts of the world, so the company hopes its invention can increase proteins in rice and in vegetables like cassava, which are staple foods in many developing countries.\nThe gene can be tailored for different plants, and for a variety of uses for the plant, Mr. Jaynes said.\nHe said researchers first look at a particular crop and the amino acids in which it is deficient. ''Then we look at the needs or requirements of the particular animal consuming it,'' he said. That can help seed manufacturers produce plants that are genetically enhanced to increase their nutritional value, either for human consumption or as animal feed.\n''We can design the protein along certain parameters to be stable and digestible, then synthesize the gene and put it in the plant,'' Mr. Jaynes said.\nDemegen has licensed its invention to Mycogen, a unit of the Dow Chemical Company. Mr. Jaynes and Mr. Derrick received patent 5,811,654.\nFor those who find it difficult to eat enough vegetables, Mitchell Hochman has patented a formula for cold cuts and hot dogs made from fresh vegetables and low-fat meat.\nMr.",
+      "processed_text": "IT'S well known that the turkey served at last week's Thanksgiving dinner offered more protein than the vegetables that accompanied it. But researchers have been working on bolstering the protein quotient of plants, using the same techniques that genetically enhance plants to make them disease- or pest-resistant.\nJesse Jaynes and Kenneth Derrick have won a patent for a process that increases the protein in potatoes, sweet potatoes and tobacco.\nMr. Jaynes, a biochemist, is vice president of research at Demegen Inc., a biotechnology company in Pittsburgh. Demegen plans to expand the technology to wheat, corn and rice.\nTwenty amino acids are used in protein synthesis; the body produces only eight of those. The other 12 must come from food. But two favored sources, meat and dairy products, are luxuries in many parts of the world, so the company hopes its invention can increase proteins in rice and in vegetables like cassava, which are staple foods in many developing countries.\nThe gene can be tailored for different plants, and for a variety of uses for the plant, Mr. Jaynes said.\nHe said researchers first look at a particular crop and the amino acids in which it is deficient. ''Then we look at the needs or requirements of the particular animal consuming it,'' he said. That can help seed manufacturers produce plants that are genetically enhanced to increase their nutritional value, either for human consumption or as animal feed.\n''We can design the protein along certain parameters to be stable and digestible, then synthesize the gene and put it in the plant,'' Mr. Jaynes said.\nDemegen has licensed its invention to Mycogen, a unit of the Dow Chemical Company. Mr. Jaynes and Mr. Derrick received patent 5,811,654.\nFor those who find it difficult to eat enough vegetables, Mitchell Hochman has patented a formula for cold cuts and hot dogs made from fresh vegetables and low-fat meat.\nMr.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 388
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.nytimes.com/1998/11/30/business/patents-when-mom-says-eat-your-vegetables-she-may-soon-mean-make-sure-you-get.html",
+        "timestamp": "2019-04-22 22:18:51",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 21,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "Satun Geopark in southern Thailand has become the country’s first Unesco Global Geopark.\nThe Geopark, known for its limestone mountain ranges, abundance of fossils and network of beautiful islands, was recognised for both its diverse geological and cultural heritage as well as efforts at the site to promote conservation, education and tourism best practices in a holistic manner.\nThe endorsement of this nomination was made during the 204th Session of Unesco’s executive board in Paris. This inscription was recommended by the Unesco Global Geoparks Council.\nSatun Geopark covers four districts in Satun province – Thung Wa, Manang, La-Ngu and Amphoe Muang. As with all Unesco Global Geoparks, the Satun site has been granted the Unesco status for four years (20182021), after which a revalidation process will take place.\nThe board endorsed 13 geoparks, including another seven in Asia-Pacific – Cao Bang, Vietnam; Ciletuh-Palabuhanratu and Rinjani-Lombok, Indonesia; Guangwushan-Nuoshuihe and Huanggang Dabieshan, China; Izu Peninsula, Japan; and Mudeungsan Area, South Korea.\nThe other sites receiving the label this year were Beaujolais, France; Conca de Tremp-Montsec, Spain; Famenne-Ardenne, Belgium; Ngorongoro Lengai, Tanzania; and Perce, Canada.\nThe Unesco geoparks network covers 140 parks in 38 countries, including 58 in the Asia-Pacific region.\nSatun Geopark boasts a diverse abundance of fossils from the Paleozoic Era, as well as diversified karst topography.",
+      "processed_text": "Satun Geopark in southern Thailand has become the country’s first Unesco Global Geopark.\nThe Geopark, known for its limestone mountain ranges, abundance of fossils and network of beautiful islands, was recognised for both its diverse geological and cultural heritage as well as efforts at the site to promote conservation, education and tourism best practices in a holistic manner.\nThe endorsement of this nomination was made during the 204th Session of Unesco’s executive board in Paris. This inscription was recommended by the Unesco Global Geoparks Council.\nSatun Geopark covers four districts in Satun province – Thung Wa, Manang, La-Ngu and Amphoe Muang. As with all Unesco Global Geoparks, the Satun site has been granted the Unesco status for four years (20182021), after which a revalidation process will take place.\nThe board endorsed 13 geoparks, including another seven in Asia-Pacific – Cao Bang, Vietnam; Ciletuh-Palabuhanratu and Rinjani-Lombok, Indonesia; Guangwushan-Nuoshuihe and Huanggang Dabieshan, China; Izu Peninsula, Japan; and Mudeungsan Area, South Korea.\nThe other sites receiving the label this year were Beaujolais, France; Conca de Tremp-Montsec, Spain; Famenne-Ardenne, Belgium; Ngorongoro Lengai, Tanzania; and Perce, Canada.\nThe Unesco geoparks network covers 140 parks in 38 countries, including 58 in the Asia-Pacific region.\nSatun Geopark boasts a diverse abundance of fossils from the Paleozoic Era, as well as diversified karst topography.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 356
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "http://www.nationmultimedia.com/detail/thailand/30343560",
+        "timestamp": "2019-04-18 20:25:39",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 22,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "Back in January, just as President Donald Trump was taking office, there were rumors of despair coming out of the intelligence community. President Trump couldn’t be trusted, veteran CIA officials were claimed to have said, and they told the Israelis he’d soon start spilling their secrets. And now that’s exactly what happened.\nYesterday, the Washington Post reported that during President Trump’s meeting with Russian foreign minister Sergey Lavrov and Russian ambassador Sergey Kislyak, Trump divulged some beyond-Top-Secret information. And worse yet, it wasn’t even America’s secret to spill. That sort of thing is crushing to the American intelligence community, as it often relies on the deep-seated trust of its allies.\nThe classified intelligence that President Trump disclosed in a meeting last week with Russian officials at the White House was provided by Israel, according to a current and a former American official familiar with how the United States obtained the information. The revelation adds a potential diplomatic complication to the episode.\nIsraeli intelligence officials are concerned that the exposure of classified information to their American counterparts in the Trump administration could lead to their being leaked to Russia and onward to Iran, investigative journalist Ronen Bergman reported in Israeli daily Yediot Ahronot on Thursday.\nAs Russian intelligence is associated with intelligence officials in Tehran, highly classified information, such as Israel’s clandestine methods of operation and intelligence sources, could potentially reach Iran. Such information has been shared with the United States in the past.\nI guess it’s reassuring, in some minuscule way, that this is one disaster the vast American intelligence apparatus could see coming.\nNot that this makes it any better. The United States simply cannot afford to go it alone on intelligence matters, relying on information sharing from everyone to Canada on down to Saudi Arabia. If other countries can’t trust us with their secrets, then they won’t trust us with their secrets.\nAnd that’s the more terrifying implication than one little slip of the tongue.",
+      "processed_text": "Back in January, just as President Donald Trump was taking office, there were rumors of despair coming out of the intelligence community. President Trump couldn’t be trusted, veteran CIA officials were claimed to have said, and they told the Israelis he’d soon start spilling their secrets. And now that’s exactly what happened.\nYesterday, the Washington Post reported that during President Trump’s meeting with Russian foreign minister Sergey Lavrov and Russian ambassador Sergey Kislyak, Trump divulged some beyond-Top-Secret information. And worse yet, it wasn’t even America’s secret to spill. That sort of thing is crushing to the American intelligence community, as it often relies on the deep-seated trust of its allies.\nThe classified intelligence that President Trump disclosed in a meeting last week with Russian officials at the White House was provided by Israel, according to a current and a former American official familiar with how the United States obtained the information. The revelation adds a potential diplomatic complication to the episode.\nIsraeli intelligence officials are concerned that the exposure of classified information to their American counterparts in the Trump administration could lead to their being leaked to Russia and onward to Iran, investigative journalist Ronen Bergman reported in Israeli daily Yediot Ahronot on Thursday.\nAs Russian intelligence is associated with intelligence officials in Tehran, highly classified information, such as Israel’s clandestine methods of operation and intelligence sources, could potentially reach Iran. Such information has been shared with the United States in the past.\nI guess it’s reassuring, in some minuscule way, that this is one disaster the vast American intelligence apparatus could see coming.\nNot that this makes it any better. The United States simply cannot afford to go it alone on intelligence matters, relying on information sharing from everyone to Canada on down to Saudi Arabia. If other countries can’t trust us with their secrets, then they won’t trust us with their secrets.\nAnd that’s the more terrifying implication than one little slip of the tongue.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 391
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://foxtrotalpha.jalopnik.com/president-trump-fucked-over-israel-just-like-the-cia-s-1795264820",
+        "timestamp": "2019-04-19 19:25:16",
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 23,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "\"Thor: Ragnarok,\" Marvel Studios' seventeenth film, opened on top of the box office this weekend.\nMake that 17 for 17 for Marvel.\n“Thor: Ragnarok,” Marvel Studios’ seventeenth film, opened on top of the box office this weekend.\nThat keeps the perfect streak alive for Disney’s superhero studio. It has never had one of its films fall short of opening in the number one spot.\nThe film, starring Chris Hemsworth as the god of thunder Thor and Cate Blanchett as the goddess of death Hela, brought in an estimated $121 million in 4,080 theaters in North America this weekend.\nThat makes “Ragnarok” the fourth-largest opening of the year in the U.S. It is also by far the biggest opening for the character, which has never really had the popularity or box office might of other Marvel heroes like Iron Man and the Guardians of the Galaxy.\nThe film has so far nabbed $427 million globally since opening in international markets last week. In total, Marvel Studios films have now made more than $5 billion domestically and $13 billion worldwide at the box office.\n“Ragnarok” had a lot working in its favor. The buzz around the film has been strong ever since its teaser trailer debuted earlier this year. It was helped by the surprising inclusion of a Led Zeppelin track and a much-talked about battle between Thor and the Incredible Hulk.\nThe film also had strong reviews from fans of the Norse god and from critics.\n“Ragnarok” brought in an “A” CinemaScore from audiences and a 93% score on the review site Rotten Tomatoes. That makes it one of the best-reviewed Marvel films in the brand’s nearly decade-long run.",
+      "processed_text": "\"Thor: Ragnarok,\" Marvel Studios' seventeenth film, opened on top of the box office this weekend.\nMake that 17 for 17 for Marvel.\n“Thor: Ragnarok,” Marvel Studios’ seventeenth film, opened on top of the box office this weekend.\nThat keeps the perfect streak alive for Disney’s superhero studio. It has never had one of its films fall short of opening in the number one spot.\nThe film, starring Chris Hemsworth as the god of thunder Thor and Cate Blanchett as the goddess of death Hela, brought in an estimated $121 million in 4,080 theaters in North America this weekend.\nThat makes “Ragnarok” the fourth-largest opening of the year in the U.S. It is also by far the biggest opening for the character, which has never really had the popularity or box office might of other Marvel heroes like Iron Man and the Guardians of the Galaxy.\nThe film has so far nabbed $427 million globally since opening in international markets last week. In total, Marvel Studios films have now made more than $5 billion domestically and $13 billion worldwide at the box office.\n“Ragnarok” had a lot working in its favor. The buzz around the film has been strong ever since its teaser trailer debuted earlier this year. It was helped by the surprising inclusion of a Led Zeppelin track and a much-talked about battle between Thor and the Incredible Hulk.\nThe film also had strong reviews from fans of the Norse god and from critics.\n“Ragnarok” brought in an “A” CinemaScore from audiences and a 93% score on the review site Rotten Tomatoes. That makes it one of the best-reviewed Marvel films in the brand’s nearly decade-long run.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 354
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://fox43.com/2017/11/06/thor-ragnarok-is-the-17th-straight-number-one-opening-for-marvel/",
+        "timestamp": "2019-04-25 09:46:37",
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 24,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "Catcher Jorge Alfaro “has a cannon of an arm. He’s a poor blocker and receiver, leading the National League in passed balls last year while coming in one wild pitch behind the leader in that category. But Alfaro’s main issue is and always has been that he’s an inveterate hacker at the plate: He drew 12 unintentional walks last year in over 370 plate appearances, and even that is with the benefit of batting eighth most of the time he was in the lineup.\nHere was Sirius XM host Jim Bowden’s take, for The Athletic: “The Marlins made the best trade they could for Realmuto, who was only under team control for two more years and made it clear he would not re-sign. It’s just unfortunate that more contending teams weren’t willing to offer a better prospect package. If all goes well in terms of health and player development, the return in this deal for Miami should be better than the ones they got in the Stanton, Ozuna and Yelich trades.\n▪ The good news on new catcher Alfaro, who’s under team control through 2023: His .262 average was fourth highest among NL catchers last season and is 10 for 21 all time at Marlins Park. He has a great throwing arm. His numbers are solid for the first 143 games of a big-league career: .270, 15 homers, 51 RBI. He’s considered on the ascent.\nThe bad news: He struck out 36.6 percent of the time and led the NL in passed balls (10), errors (11) and most steals allowed (59).\n▪ The Marlins are very diligent about the player development aspect.\nAs an example, outfielder/top position prospect Monte Harrison said he received personal input from a several people — team CEO Derek Jeter, Marlins director of player development and scouting Gary Denbo and new hitting coordinator Eric Duncan.",
+      "processed_text": "Catcher Jorge Alfaro “has a cannon of an arm. He’s a poor blocker and receiver, leading the National League in passed balls last year while coming in one wild pitch behind the leader in that category. But Alfaro’s main issue is and always has been that he’s an inveterate hacker at the plate: He drew 12 unintentional walks last year in over 370 plate appearances, and even that is with the benefit of batting eighth most of the time he was in the lineup.\nHere was Sirius XM host Jim Bowden’s take, for The Athletic: “The Marlins made the best trade they could for Realmuto, who was only under team control for two more years and made it clear he would not re-sign. It’s just unfortunate that more contending teams weren’t willing to offer a better prospect package. If all goes well in terms of health and player development, the return in this deal for Miami should be better than the ones they got in the Stanton, Ozuna and Yelich trades.\n▪ The good news on new catcher Alfaro, who’s under team control through 2023: His .262 average was fourth highest among NL catchers last season and is 10 for 21 all time at Marlins Park. He has a great throwing arm. His numbers are solid for the first 143 games of a big-league career: .270, 15 homers, 51 RBI. He’s considered on the ascent.\nThe bad news: He struck out 36.6 percent of the time and led the NL in passed balls (10), errors (11) and most steals allowed (59).\n▪ The Marlins are very diligent about the player development aspect.\nAs an example, outfielder/top position prospect Monte Harrison said he received personal input from a several people — team CEO Derek Jeter, Marlins director of player development and scouting Gary Denbo and new hitting coordinator Eric Duncan.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 389
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.miamiherald.com/sports/spt-columns-blogs/barry-jackson/article226033555.html",
+        "timestamp": "2019-04-20 23:07:12",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 25,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "A cold heart is giving a new lease of life to Pakistani driver Mohamed Riaz after doctors used pioneering freezing surgery to repair a faulty valve.\nSurgeons at Burjeel Hospital in Abu Dhabi used the latest cryo-technology to destroy faulty conductors in the heart of Mr Riaz that were causing his heart to beat irregularly, increasing the chances of a stroke or heart failure.\nAt just 34, Mr Riaz was regularly hospitalised because of his illness and he struggled to walk short distances without becoming out of breath.\nHis case is an example of young people with heart conditions who are more suitable than older patients for new restorative technologies used in open chest surgery.\n“This is a relatively new technology to target arrhythmias in patients who develop a disturbance in their heartbeat,” said Dr Walid Shaker, a consultant and head of cardiac surgery at Burjeel Hospital.\n“We can do this process by either using radiofrequencies, thermoregulation or freezing.\nMr Riaz had atrial fibrillation diagnosed. The heart condition is estimated to affect just 1 to 2 per cent of the population but is expected to double over the next 50 years as the population ages.\nCryo-ablation is one technique being used by the hospital to stabilise the condition, by freezing heart tissue to -100C.\nThe process is used by doctors when medication to treat a heart arrhythmia has failed, or if there has been an adverse reaction to drugs.\nThe freezing process destroys unnatural pathways that cause the heart to beat irregularly, as doctors repair a faulty valve.\n“This patient came with severe heart irregularities in his left side, so he was short of breath during walking,” said Dr Shaker.\n“He could not even walk 100 metres without being out of breath.\n“His irregular heartbeat could also expose him to a stroke so it was a serious condition.",
+      "processed_text": "A cold heart is giving a new lease of life to Pakistani driver Mohamed Riaz after doctors used pioneering freezing surgery to repair a faulty valve.\nSurgeons at Burjeel Hospital in Abu Dhabi used the latest cryo-technology to destroy faulty conductors in the heart of Mr Riaz that were causing his heart to beat irregularly, increasing the chances of a stroke or heart failure.\nAt just 34, Mr Riaz was regularly hospitalised because of his illness and he struggled to walk short distances without becoming out of breath.\nHis case is an example of young people with heart conditions who are more suitable than older patients for new restorative technologies used in open chest surgery.\n“This is a relatively new technology to target arrhythmias in patients who develop a disturbance in their heartbeat,” said Dr Walid Shaker, a consultant and head of cardiac surgery at Burjeel Hospital.\n“We can do this process by either using radiofrequencies, thermoregulation or freezing.\nMr Riaz had atrial fibrillation diagnosed. The heart condition is estimated to affect just 1 to 2 per cent of the population but is expected to double over the next 50 years as the population ages.\nCryo-ablation is one technique being used by the hospital to stabilise the condition, by freezing heart tissue to -100C.\nThe process is used by doctors when medication to treat a heart arrhythmia has failed, or if there has been an adverse reaction to drugs.\nThe freezing process destroys unnatural pathways that cause the heart to beat irregularly, as doctors repair a faulty valve.\n“This patient came with severe heart irregularities in his left side, so he was short of breath during walking,” said Dr Shaker.\n“He could not even walk 100 metres without being out of breath.\n“His irregular heartbeat could also expose him to a stroke so it was a serious condition.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 377
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.thenational.ae/uae/pakistani-driver-undergoes-landmark-frozen-heart-surgery-in-abu-dhabi-1.748755",
+        "timestamp": "2019-04-26 07:58:06",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 26,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "NEW YORK (Forex News Now) – The Australian dollar has started to rebound against the earlier sell off in Asian and European trading during the American session.\nIt is quite common to see the Americans attempt to reverse the move during European hours, and this looks like that may be the case again today. The Aussie, being tied closely to gold, appears to be tied to the yellow metal again today. The FX rate of the pair is under the parity level for now, but the bar shape that is starting to form is a “hammer”, which is an extremely bullish pattern for the FX rate of the AUD/USD, if traders can close the day near the area we are in now.\nMarked by an oval on the chart is an area that was previously consolidation, which is a natural place to find support for the pair, as there will be plenty of traders that were there pushing the FX rate higher previously. As resistance almost always gets retested as support, this move would not be unexpected, and in truth will be welcomed by traders that missed the original push north on this pair, as there will be a lot of them that have been watching this pair due to the “historic” nature of parity.\nOf note on this chart is not only the parity level, but the 0.97 area, which was the previous support for the consolidation area that was pointed out via the oval. The measured move of the consolidation box is roughly 300 pips, which would indicate a potential target of 1.03, which has not been reached. Quite often it will take a second attempt to reach the final destination, and the Americans look determined to make it happen, even with this rest.",
+      "processed_text": "NEW YORK (Forex News Now) – The Australian dollar has started to rebound against the earlier sell off in Asian and European trading during the American session.\nIt is quite common to see the Americans attempt to reverse the move during European hours, and this looks like that may be the case again today. The Aussie, being tied closely to gold, appears to be tied to the yellow metal again today. The FX rate of the pair is under the parity level for now, but the bar shape that is starting to form is a “hammer”, which is an extremely bullish pattern for the FX rate of the AUD/USD, if traders can close the day near the area we are in now.\nMarked by an oval on the chart is an area that was previously consolidation, which is a natural place to find support for the pair, as there will be plenty of traders that were there pushing the FX rate higher previously. As resistance almost always gets retested as support, this move would not be unexpected, and in truth will be welcomed by traders that missed the original push north on this pair, as there will be a lot of them that have been watching this pair due to the “historic” nature of parity.\nOf note on this chart is not only the parity level, but the 0.97 area, which was the previous support for the consolidation area that was pointed out via the oval. The measured move of the consolidation box is roughly 300 pips, which would indicate a potential target of 1.03, which has not been reached. Quite often it will take a second attempt to reach the final destination, and the Americans look determined to make it happen, even with this rest.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 340
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.forexnewsnow.com/forex-analysis/aussie-dollar-rebounds-from-asian-trading-session/",
+        "timestamp": "2019-04-19 23:05:48",
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 27,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "A drunk 22-year-old girl crashed her Porsche Panamera into a parking lot in Fort Lauderdale, Florida last month, killing two homeless men sleeping there. She then reportedly planned to flee the country.\nAlyza Russell lost control of her 2012 Porsche on the night of June 12th, screeching through an intersection, crashing through tall shrubs, and running through a parking lot. She struck two homeless men sleeping there, killing them both. It is unclear if she deliberately tried to flee the scene of the crime, according to grisly accounts of the scene. One man described the events to Local 10 News as \"something out of a movie.\"\nI thought it was a clump of dirt under the car, but it was who we call Slim. She went over here and stopped and then she started peeling out, it looked like. She was smoking her tires but she couldn't go anywhere because one guy was locked in the wheel.\nA toxicology test later discovered the art student living with parents had a BAC of 0.17, just over double the legal limit in Florida. The police had let Russell go home while they ran the test, and she allegedly planned to flee the country. Local 10 News reports that she told a coworker she was going to flee to Ireland, and the prosecutor in the case stated she made a payment to the British consulate equal to what you need to renew a passport. She has dual citizenship and her family had been planning a vacation there since before the crash.\nShe turned herself in three weeks after the fatal wreck and was charged with two counts of DUI manslaughter, two counts of unlawful blood alcohol level manslaughter, one count of DUI property damage, and one count of unlawful blood alcohol level property damage.\nHer bail was set at $450,000 and she may face a minimum of 15 years in jail for this Gatsby-esque crime.",
+      "processed_text": "A drunk 22-year-old girl crashed her Porsche Panamera into a parking lot in Fort Lauderdale, Florida last month, killing two homeless men sleeping there. She then reportedly planned to flee the country.\nAlyza Russell lost control of her 2012 Porsche on the night of June 12th, screeching through an intersection, crashing through tall shrubs, and running through a parking lot. She struck two homeless men sleeping there, killing them both. It is unclear if she deliberately tried to flee the scene of the crime, according to grisly accounts of the scene. One man described the events to Local 10 News as \"something out of a movie.\"\nI thought it was a clump of dirt under the car, but it was who we call Slim. She went over here and stopped and then she started peeling out, it looked like. She was smoking her tires but she couldn't go anywhere because one guy was locked in the wheel.\nA toxicology test later discovered the art student living with parents had a BAC of 0.17, just over double the legal limit in Florida. The police had let Russell go home while they ran the test, and she allegedly planned to flee the country. Local 10 News reports that she told a coworker she was going to flee to Ireland, and the prosecutor in the case stated she made a payment to the British consulate equal to what you need to renew a passport. She has dual citizenship and her family had been planning a vacation there since before the crash.\nShe turned herself in three weeks after the fatal wreck and was charged with two counts of DUI manslaughter, two counts of unlawful blood alcohol level manslaughter, one count of DUI property damage, and one count of unlawful blood alcohol level property damage.\nHer bail was set at $450,000 and she may face a minimum of 15 years in jail for this Gatsby-esque crime.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 384
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://jalopnik.com/drunk-22-year-old-crashes-porsche-kills-two-homeless-m-839086201",
+        "timestamp": "2019-04-23 19:51:50",
+        "was_truncated": false
+      }
+    },
+    {
+      "id": 28,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "COVENTRY City Council's new chief executive will be among hundreds of runners who will pound the city streets at this year’s Coventry Half Marathon.\nCOVENTRY City Council&apos;s new chief executive will be among hundreds of runners who will pound the city streets at this year’s Coventry Half Marathon.\nMartin Reeves, who started the post in April, was joined by Olympian Dave Moorcroft and Sandy Clisham, owner of event sponsor Coventry Runner running supplies shop in Radford, for the launch of the annual event.\nEntries are now being taken for the half marathon and fun run, which will weave through Coventry on Sunday, October 25, this year.\nThe event is highly-regarded in the national running circuit and last year’s event captured a top ten rating from all UK half marathon races in trade magazine Runner’s World.\nLocal radio station Mercia FM is sponsoring the fun run, which has been renamed the Mercia Mile, and organisers are delighted the council’s chief is leading from the front.\nMartin Reeves, Coventry City Council chief executive, said: “I’m delighted to be taking part in this annual city event which not only encourages people to get active, but also raises lots of money for a number of charities.\n“This year’s event also sees Mercia FM getting on board as title sponsors, hence the new Mercia Mile title for the fun run.\nLast year’s event saw more than 2,000 people take to the streets with entrants from right across the country, not only the Coventry and Warwickshire patch.\nThe 13.1 mile half marathon route will be the same as last year with minor changes and the Mercia Mile route has also been slightly altered to fit in with the new one mile course.\nMoorcroft, former Olympic athlete and 5,000m world record holder, is also behind the event.",
+      "processed_text": "COVENTRY City Council's new chief executive will be among hundreds of runners who will pound the city streets at this year’s Coventry Half Marathon.\nCOVENTRY City Council&apos;s new chief executive will be among hundreds of runners who will pound the city streets at this year’s Coventry Half Marathon.\nMartin Reeves, who started the post in April, was joined by Olympian Dave Moorcroft and Sandy Clisham, owner of event sponsor Coventry Runner running supplies shop in Radford, for the launch of the annual event.\nEntries are now being taken for the half marathon and fun run, which will weave through Coventry on Sunday, October 25, this year.\nThe event is highly-regarded in the national running circuit and last year’s event captured a top ten rating from all UK half marathon races in trade magazine Runner’s World.\nLocal radio station Mercia FM is sponsoring the fun run, which has been renamed the Mercia Mile, and organisers are delighted the council’s chief is leading from the front.\nMartin Reeves, Coventry City Council chief executive, said: “I’m delighted to be taking part in this annual city event which not only encourages people to get active, but also raises lots of money for a number of charities.\n“This year’s event also sees Mercia FM getting on board as title sponsors, hence the new Mercia Mile title for the fun run.\nLast year’s event saw more than 2,000 people take to the streets with entrants from right across the country, not only the Coventry and Warwickshire patch.\nThe 13.1 mile half marathon route will be the same as last year with minor changes and the Mercia Mile route has also been slightly altered to fit in with the new one mile course.\nMoorcroft, former Olympic athlete and 5,000m world record holder, is also behind the event.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 377
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.coventrytelegraph.net/news/coventry-news/councils-chief-executive-set-half-marathon-3078405",
+        "timestamp": "2019-04-21 04:28:26",
+        "was_truncated": true
+      }
+    },
+    {
+      "id": 29,
+      "domain": "news_articles",
+      "model_type": "human",
+      "model_id": "allenai/c4",
+      "raw_text": "Firefighters respond to a 5-alarm fire and building collapse at 1646 Park Ave. in Harlem on March 12, 2014.\nEAST HARLEM — Con Edison's faulty pipe joint was the source of the gas leak that ignited the building explosion that killed eight people and injured dozens, state regulators said Thursday.\nThe utility used uncertified workers to install the pipe, failed to inspect the fusion joint prior to the explosion and did not call firefighters as soon as they got reports of the gas leak, the New York State Department of Public Service found, according to a 97-page report on the building explosion on Park Avenue between 116th and 117th streets on March 2014.\nThe investigation also concluded that the city failed to repair a sewer collapse, which contributed to the cause of the joint failure.\nThe state’s findings, specifically the safety violations, could result in financial penalties against Con Edison. The utility company has 30 days to respond to the report, according to the Public Service Commission.\nCon Edison defended their position that the fatal blast was caused by city’s failure to repair the sewer pipe.\n“We maintain that a cracked fitting, damaged by undermined street infrastructure from a pre-existing sewer breach, was the source of the leak that led to the East Harlem gas explosion,” the utility company said in a statement.\nThe state's report may take some of the legal pressure off the city, which could face $1 billion in lawsuits from victims, based on notices of claim filed last year.",
+      "processed_text": "Firefighters respond to a 5-alarm fire and building collapse at 1646 Park Ave. in Harlem on March 12, 2014.\nEAST HARLEM — Con Edison's faulty pipe joint was the source of the gas leak that ignited the building explosion that killed eight people and injured dozens, state regulators said Thursday.\nThe utility used uncertified workers to install the pipe, failed to inspect the fusion joint prior to the explosion and did not call firefighters as soon as they got reports of the gas leak, the New York State Department of Public Service found, according to a 97-page report on the building explosion on Park Avenue between 116th and 117th streets on March 2014.\nThe investigation also concluded that the city failed to repair a sewer collapse, which contributed to the cause of the joint failure.\nThe state’s findings, specifically the safety violations, could result in financial penalties against Con Edison. The utility company has 30 days to respond to the report, according to the Public Service Commission.\nCon Edison defended their position that the fatal blast was caused by city’s failure to repair the sewer pipe.\n“We maintain that a cracked fitting, damaged by undermined street infrastructure from a pre-existing sewer breach, was the source of the leak that led to the East Harlem gas explosion,” the utility company said in a statement.\nThe state's report may take some of the legal pressure off the city, which could face $1 billion in lawsuits from victims, based on notices of claim filed last year.",
+      "is_degenerate": false,
+      "finish_reason": "natural",
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 304
+      },
+      "prefix_used": null,
+      "instruction_used": null,
+      "source_meta": {
+        "dataset_id": "allenai/c4",
+        "config": "realnewslike",
+        "url": "https://www.dnainfo.com/new-york/20151120/east-harlem/state-regulators-fault-con-edison-east-harlem-gas-explosion/",
+        "timestamp": "2019-04-24 05:19:49",
+        "was_truncated": false
+      }
+    }
+  ]
+}

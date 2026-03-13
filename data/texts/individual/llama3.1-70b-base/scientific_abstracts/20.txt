@@ -1,0 +1,13 @@
+flight measurements . 
+ the performance of the beam source is demonstrated by measuring inelastic and reactive collisions in beam collisions with beams or with gas targets . 
+ an rf quadrupole guides the neutral molecules towards the chemical scattering apparatus , where they are neutralized again . 
+ a similar rf octupole guide is used to obtain a very bright source of carbon monoxide molecules , which is now used for a variety of scattering and spectroscopic experiments . 
+ a very weakly bound state of rubidium dimers was observed with our high resolution molecular beam machine . 
+ molecular beams can be neutralized in a flight region where there is a gas of 14 n h 3 as a collision partner . 
+ we can generate a beam that has the molecular properties of a hydrogen effusive beam with an energy that can be controlled from below a thermal velocity up to several e v . 
+ very cold helium beams were produced with this method and have been used to obtain highly detailed state to state differential cross sections in he + h 2 , and in he + d 2 collisions @xcite ; @xcite . 
+ cold and slow molecular beams have been used in a variety of applications , such as reactive scattering with atomic and molecular beams @xcite ; @xcite ; @xcite , inelastic scattering with atoms and molecules @xcite ; @xcite ; @xcite , spectroscopy @xcite ; @xcite ; @xcite ; @xcite ; @xcite , collision induced emission @xcite , trapping molecules @xcite , and in metrology @xcite ; @xcite ; @xcite . 
+ cold molecular beams are produced in the rotating source . 
+ an unseeded supersonic expansion is formed in a piezo - pulsed valve , and a skimmed molecular beam is formed . 
+ a zoomable version of this figure may be found in the supplementary online materials . 
+ schematics of the beam source and the beam line .

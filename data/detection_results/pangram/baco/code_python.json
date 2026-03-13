@@ -1,0 +1,1130 @@
+{
+  "model_type": "baco",
+  "source_file": "/data/projects/aniket/expl/alignment_watermark/data/concatenated_texts/baco/code_python.txt",
+  "total_samples": 30,
+  "processed": 30,
+  "errors": 0,
+  "dry_run": false,
+  "results": [
+    {
+      "id": 0,
+      "text_length": 812,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the Python function that meets the requirements:\n``\ndef generate_integers( a, b ) :\n    # establish the minimum and maximum values\n    min_val = min( a, b )\n    max_val = max( a, b )\n\n    # Initialize an empty list to store the even digits\n    even_digits = [ ]\n\n    # loop through each integer in the range from min_val to max_val\n    for i in range( min_val, max_val + 1 ) :\n        # convert the integer to a string to easily access each digit\n        str_i = str( i )\n\n        # loop through each character (digit) in the string\n        for digit in str_i :\n            # check if the digit is even\n            if int( digit ) % 2 = 0 :\n                # add the even digit to the list\n                even_digits. append( int( digit ) )\n\n    # return the list of even digits\n    return even_digits\n`",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the Python function that meets the requirements:\n``\ndef generate_integers( a, b ) :\n    # establish the minimum and maximum values\n    min_val = min( a, b )\n    max_val = max( a, b )\n\n    # Initialize an empty list to store the even digits\n    even_digits = [ ]\n\n    # loop through each integer in the range from min_val to max_val\n    for i in range( min_val, max_val + 1 ) :\n        # convert the integer to a string to easily access each digit\n        str_i = str( i )\n\n        # loop through each character (digit) in the string\n        for digit in str_i :\n            # check if the digit is even\n            if int( digit ) % 2 = 0 :\n                # add the even digit to the list\n                even_digits. append( int( digit ) )\n\n    # return the list of even digits\n    return even_digits\n`",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9887247681617737,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 812,
+              "word_count": 142,
+              "token_length": 205
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 1,
+      "text_length": 762,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`def concatenate( strings ) : return ' ' . join( strings )`\n\nHere is how the function works:\n\n- It takes a list of strings as an input.\n- It uses the `join( )` method to concatenate all the strings in the list.\n- The `join( )` method concatenates all the elements in the list into a single string. It separates each element with the string used as an argument to the `join( )` method. In this case, the string ' ' (space) is used as the separator.\n\nYou can call this function with a list of strings as shown in the unit tests:\n\n`print( concatenate( [ ] ) ) # prints: ' '`\n`print( concatenate( [ 'a' , 'b' , 'c' ] ) ) # prints: 'abc'`\n\nThe function works as expected and concatenates the list of strings into a single string.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`def concatenate( strings ) : return ' ' . join( strings )`\n\nHere is how the function works:\n\n- It takes a list of strings as an input.\n- It uses the `join( )` method to concatenate all the strings in the list.\n- The `join( )` method concatenates all the elements in the list into a single string. It separates each element with the string used as an argument to the `join( )` method. In this case, the string ' ' (space) is used as the separator.\n\nYou can call this function with a list of strings as shown in the unit tests:\n\n`print( concatenate( [ ] ) ) # prints: ' '`\n`print( concatenate( [ 'a' , 'b' , 'c' ] ) ) # prints: 'abc'`\n\nThe function works as expected and concatenates the list of strings into a single string.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9678715467453003,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 762,
+              "word_count": 150,
+              "token_length": 199
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "text_length": 703,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`def parse_nested_parens( expression ) :`\n`    import re`\n`    result = [0] * (expression. count( ' ' ) + 1)`\n\n`    def count_parentheses ( expression , level ) :`\n`        match = re. search( '(?=.*\\(.+?= \\) \\(.+?’ , expression )`\n`        if match :`\n`            expression = match. group( 0 )`\n`            result [ expression. index( ' ' )] = max( result [ expression. index( ' ' )] , level )`\n`            return count_parentheses ( expression [ 1 : -1 ] , level + 1 )`\n`        else :`\n`            return None`\n\n`    return count_parentheses ( expression , 0 )`\n\n`# Testing the function`\n`print ( parse_nested_parens( '( ( ) ) ( ( ) ) ( ) ( ( ( ) ) ) ' ) )`",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`def parse_nested_parens( expression ) :`\n`    import re`\n`    result = [0] * (expression. count( ' ' ) + 1)`\n\n`    def count_parentheses ( expression , level ) :`\n`        match = re. search( '(?=.*\\(.+?= \\) \\(.+?’ , expression )`\n`        if match :`\n`            expression = match. group( 0 )`\n`            result [ expression. index( ' ' )] = max( result [ expression. index( ' ' )] , level )`\n`            return count_parentheses ( expression [ 1 : -1 ] , level + 1 )`\n`        else :`\n`            return None`\n\n`    return count_parentheses ( expression , 0 )`\n\n`# Testing the function`\n`print ( parse_nested_parens( '( ( ) ) ( ( ) ) ( ) ( ( ( ) ) ) ' ) )`",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.7926055192947388,
+              "confidence": "Medium",
+              "start_index": 0,
+              "end_index": 703,
+              "word_count": 133,
+              "token_length": 214
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 3,
+      "text_length": 399,
+      "detection": {
+        "success": true,
+        "fraction_ai": 0.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 1.0,
+        "prediction_short": "Human",
+        "headline": "Fully Human Written",
+        "raw_response": {
+          "text": "Here is the Python function that does the strange sort:\n\n`def strange_sort_list(ysort) - Strange sort of integers list`\n\n`def strange_sort_list(ysort) :`\n    `if len(ysort) = 0: return ysort`\n    `sorted_list = sorted(ysort)`\n    `sorted_list.`\n    `i = 0; result = [ ]`\n    `while i < len(ysort) - i :`\n        `result + = sorted_list[ ]`\n    `return result`\n\n`ysort = [1, 2, 3, 4]`\n`print(ysort `)",
+          "version": "3.2",
+          "headline": "Fully Human Written",
+          "prediction": "We believe that this document is fully human-written",
+          "prediction_short": "Human",
+          "fraction_ai": 0.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 1.0,
+          "num_ai_segments": 0,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 1,
+          "windows": [
+            {
+              "text": "Here is the Python function that does the strange sort:\n\n`def strange_sort_list(ysort) - Strange sort of integers list`\n\n`def strange_sort_list(ysort) :`\n    `if len(ysort) = 0: return ysort`\n    `sorted_list = sorted(ysort)`\n    `sorted_list.`\n    `i = 0; result = [ ]`\n    `while i < len(ysort) - i :`\n        `result + = sorted_list[ ]`\n    `return result`\n\n`ysort = [1, 2, 3, 4]`\n`print(ysort `)",
+              "label": "Human Written",
+              "ai_assistance_score": 0.008846888318657875,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 399,
+              "word_count": 60,
+              "token_length": 135
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 4,
+      "text_length": 998,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`def derivative( xs ) : \n    return [x * i for i, x in enumerate( xs[1:] ) ]`\n\nLet's break it down:\n\n- `xs[1: ]` creates a slice of the list from the second element to the end. \n- The `enumerate` function adds a counter to an iterable and returns it, which we use to get both the index and the value of each element in the slice. \n- `x * i` calculates the derivative of each term in the polynomial. For a term `x^i * a` in the polynomial, the derivative is `x^i * i * a` (since the derivative of `x^i` is `i * x^i-1` and the derivative of a constant is 0) and `a` becomes `i * a` since we're no longer multiplying by `x` (so `x * i * a` instead of `x^i * i * a`) . \n- We use a list comprehension to create a new list containing these derivatives, which is the derivative of the polynomial.\n\nFor example, for `derivative( [3, 1, 2, 4, 5] )` it would return ` [1*1, 4*2, 12*3, 20*4] = [1, 8, 36, 80]` which is the derivative of `3 + x + 2* x^2 + 4* x^3 + 5* x^4`",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`def derivative( xs ) : \n    return [x * i for i, x in enumerate( xs[1:] ) ]`\n\nLet's break it down:\n\n- `xs[1: ]` creates a slice of the list from the second element to the end. \n- The `enumerate` function adds a counter to an iterable and returns it, which we use to get both the index and the value of each element in the slice. \n- `x * i` calculates the derivative of each term in the polynomial. For a term `x^i * a` in the polynomial, the derivative is `x^i * i * a` (since the derivative of `x^i` is `i * x^i-1` and the derivative of a constant is 0) and `a` becomes `i * a` since we're no longer multiplying by `x` (so `x * i * a` instead of `x^i * i * a`) . \n- We use a list comprehension to create a new list containing these derivatives, which is the derivative of the polynomial.\n\nFor example, for `derivative( [3, 1, 2, 4, 5] )` it would return ` [1*1, 4*2, 12*3, 20*4] = [1, 8, 36, 80]` which is the derivative of `3 + x + 2* x^2 + 4* x^3 + 5* x^4`",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.711058497428894,
+              "confidence": "Low",
+              "start_index": 0,
+              "end_index": 998,
+              "word_count": 209,
+              "token_length": 339
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 5,
+      "text_length": 389,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`def monotonic( nums: list) - > bool:\n    \"Check if the list is monotonically increasing or decreasing\"\n    increasing = decreasing = True\n    for i in range(1, len( nums) - 1) :\n        if nums[ i] > nums[ i + 1] :\n            increasing = False\n        if nums[ i] < nums[ i + 1] :\n            decreasing = False\n    return increasing or decreasing`",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`def monotonic( nums: list) - > bool:\n    \"Check if the list is monotonically increasing or decreasing\"\n    increasing = decreasing = True\n    for i in range(1, len( nums) - 1) :\n        if nums[ i] > nums[ i + 1] :\n            increasing = False\n        if nums[ i] < nums[ i + 1] :\n            decreasing = False\n    return increasing or decreasing`",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.7007294297218323,
+              "confidence": "Medium",
+              "start_index": 0,
+              "end_index": 389,
+              "word_count": 65,
+              "token_length": 104
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 6,
+      "text_length": 256,
+      "detection": {
+        "success": true,
+        "fraction_ai": 0.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 1.0,
+        "prediction_short": "Human",
+        "headline": "Fully Human Written",
+        "raw_response": {
+          "text": "Here is the Python function that returns the maximum element in a list:\n`def max_element( lst ) - `\n\n`return max( lst )`\n\nThe `max` function is a built-in Python function that returns the largest item in an iterable or the largest of two or more arguments.",
+          "version": "3.2",
+          "headline": "Fully Human Written",
+          "prediction": "We believe that this document is fully human-written",
+          "prediction_short": "Human",
+          "fraction_ai": 0.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 1.0,
+          "num_ai_segments": 0,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 1,
+          "windows": [
+            {
+              "text": "Here is the Python function that returns the maximum element in a list:\n`def max_element( lst ) - `\n\n`return max( lst )`\n\nThe `max` function is a built-in Python function that returns the largest item in an iterable or the largest of two or more arguments.",
+              "label": "Human Written",
+              "ai_assistance_score": 0.05929320305585861,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 256,
+              "word_count": 47,
+              "token_length": 59
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 7,
+      "text_length": 655,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`def remove_duplicates( numbers ) :`\n`    seen = { }`\n`    result = [ ]`\n`    for x in numbers :`\n`        if x not in seen :`\n`            seen [ x ] = True`\n`            result. append( x )`\n`    return result`\n\nThis function iterates over the input list of numbers. It checks if a number has been seen before by looking it up in the `seen` dictionary. If the number has not been seen before, it is added to the `result` list and marked as seen. The `result` list is then returned.\n\nHere's how you could use this function:\n\n`print ( remove_duplicates( [ 1 , 2 , 3 , 2 , 4 ] ) )`\n\nThis would output: ` [ 1 , 3 , 4 ]`",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`def remove_duplicates( numbers ) :`\n`    seen = { }`\n`    result = [ ]`\n`    for x in numbers :`\n`        if x not in seen :`\n`            seen [ x ] = True`\n`            result. append( x )`\n`    return result`\n\nThis function iterates over the input list of numbers. It checks if a number has been seen before by looking it up in the `seen` dictionary. If the number has not been seen before, it is added to the `result` list and marked as seen. The `result` list is then returned.\n\nHere's how you could use this function:\n\n`print ( remove_duplicates( [ 1 , 2 , 3 , 2 , 4 ] ) )`\n\nThis would output: ` [ 1 , 3 , 4 ]`",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9820424914360046,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 655,
+              "word_count": 135,
+              "token_length": 188
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 8,
+      "text_length": 802,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the Python function that does the special factorial:\n``\ndef special_factorial( n ) :\n    result = 1\n    for i in range(1, n + 1) :\n        result * = math. factorial( i )\n    return result\n``\nLet's see how it works:\n\n    - Initialize a variable `result` to 1. This variable will hold the result of the special factorial.\n    - Create a loop that goes from 1 to `n` (inclusive) using `range(1, n + 1)`.\n\n    - Inside the loop, calculate the factorial of the current number `i` using `math. factorial( i )` and multiply it with `result` using `result * =` operation.\n\n    - After the loop, return the `result` which now holds the special factorial of `n`.\n\n\nThere's an issue in the provided code snippet. It should be `result * = math. factorial( i )` instead of `result * = math. factorial( i )`",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the Python function that does the special factorial:\n``\ndef special_factorial( n ) :\n    result = 1\n    for i in range(1, n + 1) :\n        result * = math. factorial( i )\n    return result\n``\nLet's see how it works:\n\n    - Initialize a variable `result` to 1. This variable will hold the result of the special factorial.\n    - Create a loop that goes from 1 to `n` (inclusive) using `range(1, n + 1)`.\n\n    - Inside the loop, calculate the factorial of the current number `i` using `math. factorial( i )` and multiply it with `result` using `result * =` operation.\n\n    - After the loop, return the `result` which now holds the special factorial of `n`.\n\n\nThere's an issue in the provided code snippet. It should be `result * = math. factorial( i )` instead of `result * = math. factorial( i )`",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9848302006721497,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 802,
+              "word_count": 144,
+              "token_length": 217
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 9,
+      "text_length": 940,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the Python function that can solve the problem:\n\n`filter_integers`\n\nThis function takes a list of any python values as input, and returns a new list that includes only the integers from the input list.\n\nHere is the implementation of the function:\n\n`def filter_integers( input_list) :`\n`    return [x for x in input_list if isinstance( x, int) ]`\n\nYou can use this function like this:\n\n`print( filter_integers( [1, 2, 3, 'abc' ] ) )  # Outputs: [1, 2, 3]`\n\nThis function works by using a list comprehension. The list comprehension iterates over the elements of the input list. For each element, it checks if the element is an instance of the `int` class using the `isinstance` function. If it is an integer, it includes it in the output list. If not, it ignores it. The output list is then returned.\n\nThis function does not change the original list. Instead, it creates a new list that includes only the integers from the input list.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the Python function that can solve the problem:\n\n`filter_integers`\n\nThis function takes a list of any python values as input, and returns a new list that includes only the integers from the input list.\n\nHere is the implementation of the function:\n\n`def filter_integers( input_list) :`\n`    return [x for x in input_list if isinstance( x, int) ]`\n\nYou can use this function like this:\n\n`print( filter_integers( [1, 2, 3, 'abc' ] ) )  # Outputs: [1, 2, 3]`\n\nThis function works by using a list comprehension. The list comprehension iterates over the elements of the input list. For each element, it checks if the element is an instance of the `int` class using the `isinstance` function. If it is an integer, it includes it in the output list. If not, it ignores it. The output list is then returned.\n\nThis function does not change the original list. Instead, it creates a new list that includes only the integers from the input list.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9880140423774719,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 940,
+              "word_count": 164,
+              "token_length": 231
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 10,
+      "text_length": 843,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`def double_the_difference(Numbers)`\n\n`    Total = 0`\n\n`    for Number in Numbers: #This loop is used to iterate over each number in the list`\n\n`        if type(Numbers) ! = list or not isinstance(Numbers, int) and Number ! = 0: #Checking if the input is a list and the elements in the list are integers`\n\n`            return 0 #If the input is not a list or the list contains non-integers, return 0`\n\n`        if Number % 2 ! = 0 and Number > 0: #Checking if the number is odd and positive`\n\n`            Total = Total + Number * Number #If the number is odd and positive, add the square of the number to the total`\n\n`    return Total`\n\n`    # If the list is empty, the function will automatically return 0`\n\n`    # You can also add return 0 at the beginning of the function if you want to make it clear`",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`def double_the_difference(Numbers)`\n\n`    Total = 0`\n\n`    for Number in Numbers: #This loop is used to iterate over each number in the list`\n\n`        if type(Numbers) ! = list or not isinstance(Numbers, int) and Number ! = 0: #Checking if the input is a list and the elements in the list are integers`\n\n`            return 0 #If the input is not a list or the list contains non-integers, return 0`\n\n`        if Number % 2 ! = 0 and Number > 0: #Checking if the number is odd and positive`\n\n`            Total = Total + Number * Number #If the number is odd and positive, add the square of the number to the total`\n\n`    return Total`\n\n`    # If the list is empty, the function will automatically return 0`\n\n`    # You can also add return 0 at the beginning of the function if you want to make it clear`",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.900048017501831,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 843,
+              "word_count": 158,
+              "token_length": 214
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 11,
+      "text_length": 1180,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`def count_nums(ary) - returns the number of elements which has a sum of digits > 0`\n\nThis function takes an array of integers as input and returns the number of elements which has a sum of digits > 0. It checks each number in the array, calculates the sum of its digits, and counts the number of elements with a sum greater than 0.\n\nHere is the Python code for the function:\n\n`def count_nums(ary) - returns the number of elements which has a sum of digits > 0`\n\n`    count = 0`\n\n`    for num in ary: - iterate over each number in the array`\n\n`        if num > 0: - if the number is positive`\n\n`            digit_sum = sum( int( i ) for i in str( num ) ) - calculate the sum of digits`\n\n`        elif num < 0: - if the number is negative`\n\n`            digit_sum = sum( int( i ) for i in str( abs( num ) ) ) - calculate the sum of digits (ignoring the sign)`\n\n`        if digit_sum > 0: - if the sum of digits is greater than 0`\n\n`            count + = 1 - increment the count`\n\n`    return count - return the count of elements with sum of digits > 0`\n\nHere is an example usage of the function:\n\n`print( count_nums( [1, 1, 2] ) ) - output: 3`",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`def count_nums(ary) - returns the number of elements which has a sum of digits > 0`\n\nThis function takes an array of integers as input and returns the number of elements which has a sum of digits > 0. It checks each number in the array, calculates the sum of its digits, and counts the number of elements with a sum greater than 0.\n\nHere is the Python code for the function:\n\n`def count_nums(ary) - returns the number of elements which has a sum of digits > 0`\n\n`    count = 0`\n\n`    for num in ary: - iterate over each number in the array`\n\n`        if num > 0: - if the number is positive`\n\n`            digit_sum = sum( int( i ) for i in str( num ) ) - calculate the sum of digits`\n\n`        elif num < 0: - if the number is negative`\n\n`            digit_sum = sum( int( i ) for i in str( abs( num ) ) ) - calculate the sum of digits (ignoring the sign)`\n\n`        if digit_sum > 0: - if the sum of digits is greater than 0`\n\n`            count + = 1 - increment the count`\n\n`    return count - return the count of elements with sum of digits > 0`\n\nHere is an example usage of the function:\n\n`print( count_nums( [1, 1, 2] ) ) - output: 3`",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.966259241104126,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 1180,
+              "word_count": 236,
+              "token_length": 316
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 12,
+      "text_length": 575,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`def sum_product( lst ) :`\n\n    `sum_total = 0`\n    `product_total = 1`\n\n    `for num in lst:`\n        `sum_total + = num`\n        `product_total * = num`\n\n    `return (sum_total, product_total)`\n\nThis function initializes two variables, `sum_total` and `product_total` to 0 and 1 respectively. It then iterates over the list of numbers, adding each number to `sum_total` and multiplying `product_total` by each number. Finally, it returns a tuple containing `sum_total` and `product_total` as the sum and product of the list of numbers.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`def sum_product( lst ) :`\n\n    `sum_total = 0`\n    `product_total = 1`\n\n    `for num in lst:`\n        `sum_total + = num`\n        `product_total * = num`\n\n    `return (sum_total, product_total)`\n\nThis function initializes two variables, `sum_total` and `product_total` to 0 and 1 respectively. It then iterates over the list of numbers, adding each number to `sum_total` and multiplying `product_total` by each number. Finally, it returns a tuple containing `sum_total` and `product_total` as the sum and product of the list of numbers.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.8979153633117676,
+              "confidence": "Medium",
+              "start_index": 0,
+              "end_index": 575,
+              "word_count": 84,
+              "token_length": 146
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 13,
+      "text_length": 678,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the Python function that you described:\n``\ndef filter_by_substring(sequences, substring) :\n    return [seq for seq in sequences if substring in seq]\n``\nLet's break it down:\n- The function takes two parameters, `sequences` (a list of strings) and `substring` (a string) as arguments.\n- It uses list comprehension to iterate over each string in the input list `sequences` and checks if the `substring` is present within the string.\n- The `if substring in seq` condition filters out the strings that do not contain the `substring` from the result.\n- The filtered result is then returned as a list.\nThis function should work as expected according to the unit tests provided.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the Python function that you described:\n``\ndef filter_by_substring(sequences, substring) :\n    return [seq for seq in sequences if substring in seq]\n``\nLet's break it down:\n- The function takes two parameters, `sequences` (a list of strings) and `substring` (a string) as arguments.\n- It uses list comprehension to iterate over each string in the input list `sequences` and checks if the `substring` is present within the string.\n- The `if substring in seq` condition filters out the strings that do not contain the `substring` from the result.\n- The filtered result is then returned as a list.\nThis function should work as expected according to the unit tests provided.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9806278944015503,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 678,
+              "word_count": 112,
+              "token_length": 149
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 14,
+      "text_length": 310,
+      "detection": {
+        "success": true,
+        "fraction_ai": 0.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 1.0,
+        "prediction_short": "Human",
+        "headline": "Fully Human Written",
+        "raw_response": {
+          "text": "Here is the similar Python function `strlen` that returns the length of the given string:\n\n`    def strlen( str) :`\n`        return len( str)`\n\nAnd here are the test cases you provided:\n\n`> strlen( ' ' )`\n`0`\n`> strlen( 'abc' )`\n`3`\n\nLet me know if you have any questions or if you'd like to know how it works!",
+          "version": "3.2",
+          "headline": "Fully Human Written",
+          "prediction": "We believe that this document is fully human-written",
+          "prediction_short": "Human",
+          "fraction_ai": 0.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 1.0,
+          "num_ai_segments": 0,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 1,
+          "windows": [
+            {
+              "text": "Here is the similar Python function `strlen` that returns the length of the given string:\n\n`    def strlen( str) :`\n`        return len( str)`\n\nAnd here are the test cases you provided:\n\n`> strlen( ' ' )`\n`0`\n`> strlen( 'abc' )`\n`3`\n\nLet me know if you have any questions or if you'd like to know how it works!",
+              "label": "Human Written",
+              "ai_assistance_score": 0.4453187882900238,
+              "confidence": "Medium",
+              "start_index": 0,
+              "end_index": 310,
+              "word_count": 60,
+              "token_length": 85
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 15,
+      "text_length": 433,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`def fib( n )`\n\n\nYou can use a list comprehension to generate the Fibonacci sequence up to the `n-th` term, and then return that term.\n\n`def fib( n )`\n\n\nHere's the complete solution:\n\n`def fib( n )`\n\n\nThis function takes an integer `n` as input, generates the Fibonacci sequence up to the `n-th` term using a list comprehension, and then returns that term.\n\nHere's the full code:\n\n`def fib( n )`",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`def fib( n )`\n\n\nYou can use a list comprehension to generate the Fibonacci sequence up to the `n-th` term, and then return that term.\n\n`def fib( n )`\n\n\nHere's the complete solution:\n\n`def fib( n )`\n\n\nThis function takes an integer `n` as input, generates the Fibonacci sequence up to the `n-th` term using a list comprehension, and then returns that term.\n\nHere's the full code:\n\n`def fib( n )`",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.985060453414917,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 433,
+              "word_count": 78,
+              "token_length": 113
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 16,
+      "text_length": 493,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`def largest_prime_factor( n ) : \n    i = 2 \n    while i * i < n : \n        if n % i : \n            i + 1 \n        else : \n            n / i \n    return n `\n\nThis function finds the largest prime factor of a given number `n` by dividing `n` by the smallest divisor that is greater than 1, which is 2. It then keeps dividing `n` by the next smallest divisor until it finds a divisor that does not divide `n` evenly, which is the largest prime factor of `n`",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`def largest_prime_factor( n ) : \n    i = 2 \n    while i * i < n : \n        if n % i : \n            i + 1 \n        else : \n            n / i \n    return n `\n\nThis function finds the largest prime factor of a given number `n` by dividing `n` by the smallest divisor that is greater than 1, which is 2. It then keeps dividing `n` by the next smallest divisor until it finds a divisor that does not divide `n` evenly, which is the largest prime factor of `n`",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9339516162872314,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 493,
+              "word_count": 94,
+              "token_length": 138
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 17,
+      "text_length": 1772,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`from collections import deque`\n\n`def minPath( grid, k ) :`\n\n    `N = len( grid )`\n\n    `if k < 1 :`\n\n        `return [ ]`\n\n    `if N < 2 :`\n\n        `return [ ]`\n\n    `if N * N ! = sum( map( lambda x : sum( x ) , grid ) ) :`\n\n        `return [ ]`\n\n    `graph = { }`\n\n    `for i in range( N ) :`\n\n        `for j in range( N ) :`\n\n            `graph[ grid[ i ] [ j ] ] = [ ( i - 1 , j ) if i > 0 else None, ( i + 1 , j ) if i < N - 1 else None, ( i , j - 1 ) if j > 0 else None, ( i , j + 1 ) if j < N - 1 else None ]`\n\n    `paths = [ ]`\n\n    `for num in range( 1 , N * N + 1 ) :`\n\n        `queue = deque( [ [ num ] ] )`\n\n        `while queue :`\n\n            `path = queue. popleft( )`\n\n            `if len( path ) = k :`\n\n                `paths. append( path )`\n\n            `else :`\n\n                `for next_num in graph[ path[ -1 ] ] :`\n\n                    `if next_num :`\n\n                        `queue. append( path + [ next_num ] )`\n\n    `return min( paths )`\n\nThe function `minPath` takes two parameters: a 2D grid and a positive integer k. It returns the minimum path of length k in the grid.\n\nIt first initializes a graph where each node is a number in the grid, and its value is a list of its neighbors.\n\nThen it iterates over all numbers in the grid and for each number, it creates a queue with the current number as the starting path.\n\nIt then enters a loop where it dequeues a path from the queue, checks if the length of the path is k, and if so, it adds the path to the list of paths.\n\nIf the length of the path is less than k, it iterates over all neighbors of the last number in the path and enqueues each neighbor with the path extended by the neighbor.\n\nFinally, it returns the minimum path in the list of paths.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 2,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`from collections import deque`\n\n`def minPath( grid, k ) :`\n\n    `N = len( grid )`\n\n    `if k < 1 :`\n\n        `return [ ]`\n\n    `if N < 2 :`\n\n        `return [ ]`\n\n    `if N * N ! = sum( map( lambda x : sum( x ) , grid ) ) :`\n\n        `return [ ]`\n\n    `graph = { }`\n\n    `for i in range( N ) :`\n\n        `for j in range( N ) :`\n\n            `graph[ grid[ i ] [ j ] ] = [ ( i - 1 , j ) if i > 0 else None, ( i + 1 , j ) if i < N - 1 else None, ( i , j - 1 ) if j > 0 else None, ( i , j + 1 ) if j < N - 1 else None ]`\n\n    `paths = [ ]`\n\n    `for num in range( 1 , N * N + 1 ) :`\n\n        `queue = deque( [ [ num ] ] )`\n\n        `while queue :`\n\n            `path = queue. popleft( )`\n\n            `if len( path ) = k :`\n\n                `paths. append( path )`\n\n            `else :`\n\n                `for next_num in graph[ path[ -1 ] ] :`\n\n                    `if next_num :`\n\n                        `queue. append( path + [ next_num ] )`\n\n    `return min( paths )`\n\nThe function `minPath` takes two parameters: a 2D grid and a positive integer k. It returns the minimum path of length k in the grid.\n\nIt first initializes a graph where each node is a number in the grid, and its value is a list of its neighbors.\n\nThen it iterates over all numbers in the grid and for each number, it creates a queue with the current number as the starting path.\n\nIt then enters a loop where it dequeues a path from the queue, checks if the length of the path is k, and if so, it adds the path to the list of paths.\n\nIf the length of the path is less than k, it iterates over all neighbors of the last number in the path and enqueues each neighbor with the path extended by the neighbor.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.725071122944355,
+              "confidence": "Medium",
+              "start_index": 0,
+              "end_index": 1712,
+              "word_count": 356,
+              "token_length": 497
+            },
+            {
+              "text": "\n\nFinally, it returns the minimum path in the list of paths.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.8552281856536865,
+              "confidence": "Medium",
+              "start_index": 1712,
+              "end_index": 1772,
+              "word_count": 11,
+              "token_length": 14
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 18,
+      "text_length": 878,
+      "detection": {
+        "success": true,
+        "fraction_ai": 0.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 1.0,
+        "prediction_short": "Human",
+        "headline": "Fully Human Written",
+        "raw_response": {
+          "text": "Here is the Python function that solves the problem:\n\n`def solve( s ) :`\n     `result = \" \"`\n     `for c in s :`\n         `if c. isalpha( ) :`\n             `result + = c. swapcase( ) if len( result ) % 2 else c`\n         `else :`\n             `result + = c`\n     `return result. lstrip( \" \" )`\n\nYou can use the function like this:\n\n`print( solve( \"1234\" ) ) # prints: \"4321\" `\n`print( solve( \"ab\" ) ) # prints: \"AB\" `\n`print( solve( \"#a@C\" ) ) # prints: \" #A@c \" `\n\nThis function iterates over each character in the string. If the character is a letter, it is converted to upper or lower case depending on whether the length of the result string is odd or even. If the character is not a letter, it is added to the result string as it is. If the string contains no letters, the string is reversed. The function then returns the resulted string after removing any leading spaces.",
+          "version": "3.2",
+          "headline": "Fully Human Written",
+          "prediction": "We believe that this document is fully human-written",
+          "prediction_short": "Human",
+          "fraction_ai": 0.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 1.0,
+          "num_ai_segments": 0,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 1,
+          "windows": [
+            {
+              "text": "Here is the Python function that solves the problem:\n\n`def solve( s ) :`\n     `result = \" \"`\n     `for c in s :`\n         `if c. isalpha( ) :`\n             `result + = c. swapcase( ) if len( result ) % 2 else c`\n         `else :`\n             `result + = c`\n     `return result. lstrip( \" \" )`\n\nYou can use the function like this:\n\n`print( solve( \"1234\" ) ) # prints: \"4321\" `\n`print( solve( \"ab\" ) ) # prints: \"AB\" `\n`print( solve( \"#a@C\" ) ) # prints: \" #A@c \" `\n\nThis function iterates over each character in the string. If the character is a letter, it is converted to upper or lower case depending on whether the length of the result string is odd or even. If the character is not a letter, it is added to the result string as it is. If the string contains no letters, the string is reversed. The function then returns the resulted string after removing any leading spaces.",
+              "label": "Human Written",
+              "ai_assistance_score": 0.3814505338668823,
+              "confidence": "Medium",
+              "start_index": 0,
+              "end_index": 878,
+              "word_count": 165,
+              "token_length": 244
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 19,
+      "text_length": 1590,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`def is_prime( num ) :\n     if num < 2 :\n         return False\n     for i in range(2, int( num * 0.5 ) + 1) :\n         if num % i = 0 :\n             return False\n     return True`\n\n`def words_in_sentence( sentence ) :\n    words = sentence. split( ) \n    result = \" \" \n    for word in words :\n        if is_prime( len( word ) ) :\n            result + = word + \" \"\n    return result. strip( )`\n\nIn this solution, the function `is_prime( num )` checks whether a number is prime or not. It returns `True` if the number is prime and `False` otherwise.\n\nThe function `words_in_sentence( sentence )` splits the input sentence into words and checks the length of each word. If the length of a word is prime, it adds the word to the result string. The result string is then returned.\n\nIn the `is_prime( num )` function, it checks whether a number is divisible by any number from 2 to the square root of the number. If it is divisible, then the number is not prime and the function returns `False` . If the number is not divisible by any of these numbers, then the number is prime and the function returns `True` .\n\nIn the `words_in_sentence( sentence )` function, it splits the sentence into words and checks the length of each word. If the length of a word is prime, it adds the word to the result string. The result string is then returned.\n\nThe time complexity of the `is_prime( num )` function is O( sqrt( num ) ) and the time complexity of the `words_in_sentence( sentence )` function is O( n * sqrt( num ) ) where n is the number of words in the sentence.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`def is_prime( num ) :\n     if num < 2 :\n         return False\n     for i in range(2, int( num * 0.5 ) + 1) :\n         if num % i = 0 :\n             return False\n     return True`\n\n`def words_in_sentence( sentence ) :\n    words = sentence. split( ) \n    result = \" \" \n    for word in words :\n        if is_prime( len( word ) ) :\n            result + = word + \" \"\n    return result. strip( )`\n\nIn this solution, the function `is_prime( num )` checks whether a number is prime or not. It returns `True` if the number is prime and `False` otherwise.\n\nThe function `words_in_sentence( sentence )` splits the input sentence into words and checks the length of each word. If the length of a word is prime, it adds the word to the result string. The result string is then returned.\n\nIn the `is_prime( num )` function, it checks whether a number is divisible by any number from 2 to the square root of the number. If it is divisible, then the number is not prime and the function returns `False` . If the number is not divisible by any of these numbers, then the number is prime and the function returns `True` .\n\nIn the `words_in_sentence( sentence )` function, it splits the sentence into words and checks the length of each word. If the length of a word is prime, it adds the word to the result string. The result string is then returned.\n\nThe time complexity of the `is_prime( num )` function is O( sqrt( num ) ) and the time complexity of the `words_in_sentence( sentence )` function is O( n * sqrt( num ) ) where n is the number of words in the sentence.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.8529178500175476,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 1590,
+              "word_count": 293,
+              "token_length": 405
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 20,
+      "text_length": 1076,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is a sample Python function that performs the task you requested:\n\n`decode_shift` function:\n\n`def decode_shift(encrypted_string) -`\n\n\n\n`# takes an encrypted string as an argument`\n\n`# This function uses the unichr function (which returns a string representing a character whose Unicode code point is the integer n) and the range function (which generates a sequence of numbers starting from the first argument and ending at the second argument)`\n\n`# This function does this by converting the characters in the string into their Unicode codes, shifting the code points by 5,`\n\n`# and then converting the new Unicode code points back into characters`\n\n`return ' ' . join( [ unichr( ( ord( x ) - 97 ) % 26 + 97 ) if x. isalpha( ) else x for x in encrypted_string. tolower( ) ] )`\n\n`# Check`\n\n`# if the first argument is provided`\n\n`# Pass a string`\n\n`# If the input is a string, return the decoded string`\n\n`# Perform an action on the list provided`\n\n# If the input is a list, return the decoded string`\n\n`print (decode_shift( 'HELLO' ) )`\n\n`print (decode_shift( 'aBcD' ) )`",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is a sample Python function that performs the task you requested:\n\n`decode_shift` function:\n\n`def decode_shift(encrypted_string) -`\n\n\n\n`# takes an encrypted string as an argument`\n\n`# This function uses the unichr function (which returns a string representing a character whose Unicode code point is the integer n) and the range function (which generates a sequence of numbers starting from the first argument and ending at the second argument)`\n\n`# This function does this by converting the characters in the string into their Unicode codes, shifting the code points by 5,`\n\n`# and then converting the new Unicode code points back into characters`\n\n`return ' ' . join( [ unichr( ( ord( x ) - 97 ) % 26 + 97 ) if x. isalpha( ) else x for x in encrypted_string. tolower( ) ] )`\n\n`# Check`\n\n`# if the first argument is provided`\n\n`# Pass a string`\n\n`# If the input is a string, return the decoded string`\n\n`# Perform an action on the list provided`\n\n# If the input is a list, return the decoded string`\n\n`print (decode_shift( 'HELLO' ) )`\n\n`print (decode_shift( 'aBcD' ) )`",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9374672770500183,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 1076,
+              "word_count": 188,
+              "token_length": 269
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 21,
+      "text_length": 873,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`def even_odd_count( n ) :\n\n    n = str( abs( n ) ) # convert to string and remove sign\n\n    even_count = sum( 1 for d in n if int( d ) % 2 = = 0 ) # count even digits\n\n    odd_count = len( n ) - even_count # count odd digits\n\n    return ( even_count, odd_count )`\n\nThis function works by first converting the input number to a string and removing the sign (if it's negative) using `str( abs( n ) )` . Then, it uses a generator expression inside the `sum` function to count the number of even digits. The `int( d ) % 2 = = 0` condition checks if a digit is even. The `len( n ) - even_count` expression calculates the number of odd digits, since the total number of digits is the length of the string and the number of even digits is counted separately. The function finally returns a tuple containing the counts of even and odd digits.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`def even_odd_count( n ) :\n\n    n = str( abs( n ) ) # convert to string and remove sign\n\n    even_count = sum( 1 for d in n if int( d ) % 2 = = 0 ) # count even digits\n\n    odd_count = len( n ) - even_count # count odd digits\n\n    return ( even_count, odd_count )`\n\nThis function works by first converting the input number to a string and removing the sign (if it's negative) using `str( abs( n ) )` . Then, it uses a generator expression inside the `sum` function to count the number of even digits. The `int( d ) % 2 = = 0` condition checks if a digit is even. The `len( n ) - even_count` expression calculates the number of odd digits, since the total number of digits is the length of the string and the number of even digits is counted separately. The function finally returns a tuple containing the counts of even and odd digits.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9679560661315918,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 873,
+              "word_count": 171,
+              "token_length": 223
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 22,
+      "text_length": 646,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`def even_odd_palindrome( n )`\n    `even_palindromes = 0`\n    `odd_palindromes = 0`\n    `for i in range(1, n + 1 )`\n        `if str( i ) = str( i )[ :len( str( i ) ) / 2 : ] + str( i )[ :len( str( i ) ) / 2 : -1 ] :`\n            `if i % 2 = 0 :`\n                `even_palindromes + = 1`\n            `else :`\n                `odd_palindromes + = 1`\n    `return ( even_palindromes, odd_palindromes )`\n\nThis Python function `even_odd_palindrome` takes an integer `n` as input and returns a tuple of two integers, which represents the number of even and odd integer palindromes within the range [1, n] inclusive.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`def even_odd_palindrome( n )`\n    `even_palindromes = 0`\n    `odd_palindromes = 0`\n    `for i in range(1, n + 1 )`\n        `if str( i ) = str( i )[ :len( str( i ) ) / 2 : ] + str( i )[ :len( str( i ) ) / 2 : -1 ] :`\n            `if i % 2 = 0 :`\n                `even_palindromes + = 1`\n            `else :`\n                `odd_palindromes + = 1`\n    `return ( even_palindromes, odd_palindromes )`\n\nThis Python function `even_odd_palindrome` takes an integer `n` as input and returns a tuple of two integers, which represents the number of even and odd integer palindromes within the range [1, n] inclusive.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.7856462001800537,
+              "confidence": "Low",
+              "start_index": 0,
+              "end_index": 646,
+              "word_count": 112,
+              "token_length": 213
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 23,
+      "text_length": 859,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`def correct_bracketing(bracelet) - > bool:`\n  `stack = [ ]`\n  `for bracket in bracelet:`\n    `if bracket = = \" <\" :`\n      `stack. append( )`\n    `elif bracket = = \" >\" :`\n      `if len( stack ) = = 0 :`\n        `return False`\n      `else :`\n        `stack. pop( )`\n  `return len( stack ) = = 0`\n\nThis function uses a stack to keep track of the opening brackets. It iterates over the input string, and for each opening bracket, it pushes it onto the stack. For each closing bracket, it checks if the stack is empty. If the stack is empty, it means there's no corresponding opening bracket, so it returns False. If the stack is not empty, it pops the opening bracket from the stack. Finally, it returns True if the stack is empty, meaning all opening brackets have been matched with closing brackets, and False otherwise.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`def correct_bracketing(bracelet) - > bool:`\n  `stack = [ ]`\n  `for bracket in bracelet:`\n    `if bracket = = \" <\" :`\n      `stack. append( )`\n    `elif bracket = = \" >\" :`\n      `if len( stack ) = = 0 :`\n        `return False`\n      `else :`\n        `stack. pop( )`\n  `return len( stack ) = = 0`\n\nThis function uses a stack to keep track of the opening brackets. It iterates over the input string, and for each opening bracket, it pushes it onto the stack. For each closing bracket, it checks if the stack is empty. If the stack is empty, it means there's no corresponding opening bracket, so it returns False. If the stack is not empty, it pops the opening bracket from the stack. Finally, it returns True if the stack is empty, meaning all opening brackets have been matched with closing brackets, and False otherwise.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.953769326210022,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 859,
+              "word_count": 151,
+              "token_length": 221
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 24,
+      "text_length": 1171,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`def minSubArraySum( nums) ->\n    if len( nums) = 0:\n        return 0\n    min_sum = float( \"inf\" )\n    current_sum = 0\n    for num in nums:\n        current_sum + = num\n        min_sum = min( min_sum, current_sum)\n        if current_sum > 0:\n            current_sum = 0\n    return min_sum`\n\nThe `minSubArraySum` function takes an array of integers as input and returns the minimum sum of any non-empty sub-array. If the input array is empty, it returns 0.\n\nThe function uses a variable `min_sum` to keep track of the minimum sum found so far, initialized to positive infinity. It also uses a variable `current_sum` to keep track of the sum of the current sub-array, initialized to 0.\n\nThe function then iterates over the input array. For each number in the array, it adds the number to `current_sum` and updates `min_sum` if `current_sum` is less than `min_sum` (i. e. if a smaller sum is found) . If `current_sum` becomes positive (i. e. if the current sub-array becomes positive) , it resets `current_sum` to 0.\n\nFinally, the function returns `min_sum` , which is the minimum sum of any non-empty sub-array found in the input array.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`def minSubArraySum( nums) ->\n    if len( nums) = 0:\n        return 0\n    min_sum = float( \"inf\" )\n    current_sum = 0\n    for num in nums:\n        current_sum + = num\n        min_sum = min( min_sum, current_sum)\n        if current_sum > 0:\n            current_sum = 0\n    return min_sum`\n\nThe `minSubArraySum` function takes an array of integers as input and returns the minimum sum of any non-empty sub-array. If the input array is empty, it returns 0.\n\nThe function uses a variable `min_sum` to keep track of the minimum sum found so far, initialized to positive infinity. It also uses a variable `current_sum` to keep track of the sum of the current sub-array, initialized to 0.\n\nThe function then iterates over the input array. For each number in the array, it adds the number to `current_sum` and updates `min_sum` if `current_sum` is less than `min_sum` (i. e. if a smaller sum is found) . If `current_sum` becomes positive (i. e. if the current sub-array becomes positive) , it resets `current_sum` to 0.\n\nFinally, the function returns `min_sum` , which is the minimum sum of any non-empty sub-array found in the input array.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9834860563278198,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 1171,
+              "word_count": 191,
+              "token_length": 301
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 25,
+      "text_length": 436,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`def triangle_area( a, b, c) : \n     if a + b > c and a + c > b and b + c > a:\n         s = (a + b + c) / 2\n         area = (s * (s - a) * (s - b) * (s - c) * 1.0) * 1.0 * 1.0\n         return round( area, 2)\n     else :\n         return -1`\n\nThis function first checks if the given sides form a valid triangle. If they do, it calculates the area using Heron's formula. If they do not, it returns -1.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`def triangle_area( a, b, c) : \n     if a + b > c and a + c > b and b + c > a:\n         s = (a + b + c) / 2\n         area = (s * (s - a) * (s - b) * (s - c) * 1.0) * 1.0 * 1.0\n         return round( area, 2)\n     else :\n         return -1`\n\nThis function first checks if the given sides form a valid triangle. If they do, it calculates the area using Heron's formula. If they do not, it returns -1.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.8533290028572083,
+              "confidence": "Medium",
+              "start_index": 0,
+              "end_index": 436,
+              "word_count": 98,
+              "token_length": 150
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 26,
+      "text_length": 1045,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`import re`\n\n`def separate_paren_groups( s ) :`\n\n    `# Using regular expression to find all groups of parentheses`\n\n    `parentheses = re. findall( r'(?=.*?)\\(.+?(?<=\\) Quincywblank' ) , s)`\n\n    `# Return the list of separate groups`\n\n    `return [ p for p in parentheses ]`\n\n`# Test the function`\n\n`print( separate_paren_groups( ' ( ) ( ( ) ) ( ( ) ( ) ) ' ) )`\n\n`# Output: [ ' ( ) ' , ' ( ( ) ) ' , ' ( ( ) ( ) ) ' ]`\n\nThis function uses the regular expression `( ?=. ? ) ( . +? ( ?< = ) Quincywblank ` to find all groups of parentheses in the input string. The regular expression `( ?=. ? ) ( . +? ( ?< = ) ` matches any group of parentheses, and the Quincywblank is used to make sure there are no spaces in the group.\n\nThe function then returns the list of separate groups. The `re. findall` function returns all non-overlapping matches of the regular expression in the string as a list of strings. The list comprehension `p for p in parentheses` is used to create a new list with the separate groups.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`import re`\n\n`def separate_paren_groups( s ) :`\n\n    `# Using regular expression to find all groups of parentheses`\n\n    `parentheses = re. findall( r'(?=.*?)\\(.+?(?<=\\) Quincywblank' ) , s)`\n\n    `# Return the list of separate groups`\n\n    `return [ p for p in parentheses ]`\n\n`# Test the function`\n\n`print( separate_paren_groups( ' ( ) ( ( ) ) ( ( ) ( ) ) ' ) )`\n\n`# Output: [ ' ( ) ' , ' ( ( ) ) ' , ' ( ( ) ( ) ) ' ]`\n\nThis function uses the regular expression `( ?=. ? ) ( . +? ( ?< = ) Quincywblank ` to find all groups of parentheses in the input string. The regular expression `( ?=. ? ) ( . +? ( ?< = ) ` matches any group of parentheses, and the Quincywblank is used to make sure there are no spaces in the group.\n\nThe function then returns the list of separate groups. The `re. findall` function returns all non-overlapping matches of the regular expression in the string as a list of strings. The list comprehension `p for p in parentheses` is used to create a new list with the separate groups.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9841101169586182,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 1045,
+              "word_count": 206,
+              "token_length": 286
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 27,
+      "text_length": 1079,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`triples_sum_to_zero` function uses a two-pointer technique to solve this problem. It first sorts the input list and then iterates over the list to find three distinct elements that sum to zero.\n\n`triples_sum_to_zero` function has a time complexity of O(2n) because it iterates over the list and uses a two-pointer technique. The space complexity is O(1) because it uses a constant amount of space.\n\nHere is the Python code for `triples_sum_to_zero` function:\n\n`def triples_sum_to_zero( numbers) :`\n`    numbers. sort ( )`\n`    for i in range( len( numbers) - 2 ) :`\n`        if i > 0 and numbers[ i] = numbers[ i - 1 ] :`\n`            continue`\n`        left, right = i + 1, len( numbers) - 1`\n`        while left < right :`\n`            total = numbers[ i] + numbers[ left] + numbers[ right ]`\n`            if total < 0 :`\n`                left + = 1`\n`            elif total > 0 :`\n`                right - = 1`\n`            else :`\n`                return True`\n    return False`\n\nYou can test the function using the provided test cases.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`triples_sum_to_zero` function uses a two-pointer technique to solve this problem. It first sorts the input list and then iterates over the list to find three distinct elements that sum to zero.\n\n`triples_sum_to_zero` function has a time complexity of O(2n) because it iterates over the list and uses a two-pointer technique. The space complexity is O(1) because it uses a constant amount of space.\n\nHere is the Python code for `triples_sum_to_zero` function:\n\n`def triples_sum_to_zero( numbers) :`\n`    numbers. sort ( )`\n`    for i in range( len( numbers) - 2 ) :`\n`        if i > 0 and numbers[ i] = numbers[ i - 1 ] :`\n`            continue`\n`        left, right = i + 1, len( numbers) - 1`\n`        while left < right :`\n`            total = numbers[ i] + numbers[ left] + numbers[ right ]`\n`            if total < 0 :`\n`                left + = 1`\n`            elif total > 0 :`\n`                right - = 1`\n`            else :`\n`                return True`\n    return False`\n\nYou can test the function using the provided test cases.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9799101948738098,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 1079,
+              "word_count": 184,
+              "token_length": 281
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 28,
+      "text_length": 115,
+      "detection": {
+        "success": true,
+        "fraction_ai": 0.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 1.0,
+        "prediction_short": "Human",
+        "headline": "Fully Human Written",
+        "raw_response": {
+          "text": "A solution is:\n\n`def compare(ops, outs) - > list`:\n  return [abs(ops[ i ] - outs[ i ] ) for i in range( len(ops) )]",
+          "version": "3.2",
+          "headline": "Fully Human Written",
+          "prediction": "We believe that this document is fully human-written",
+          "prediction_short": "Human",
+          "fraction_ai": 0.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 1.0,
+          "num_ai_segments": 0,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 1,
+          "windows": [
+            {
+              "text": "A solution is:\n\n`def compare(ops, outs) - > list`:\n  return [abs(ops[ i ] - outs[ i ] ) for i in range( len(ops) )]",
+              "label": "Human Written",
+              "ai_assistance_score": 0.009604062885046005,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 115,
+              "word_count": 24,
+              "token_length": 43
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 29,
+      "text_length": 817,
+      "detection": {
+        "success": true,
+        "fraction_ai": 1.0,
+        "fraction_ai_assisted": 0.0,
+        "fraction_human": 0.0,
+        "prediction_short": "AI",
+        "headline": "Fully AI Generated",
+        "raw_response": {
+          "text": "Here is the solution to the problem:\n\n`def get_row( lst, x ) :`\n`return [ (i, len( j ) - 1 - k) for i, j in enumerate( lst ) for k, y in enumerate( j ) if y = x ]`\n\nThe function takes two parameters: `lst` (a 2D list) and `x` (an integer) and returns a list of tuples where each tuple contains a row and column index of `x` in `lst` and `x` in descending order for each row. If `x` is not found in the list, it will return an empty list.\n\nHere's how it works:\n\n- It uses a list comprehension to iterate over each row `i` and each element `y` in the row.\n- It checks if `y` is equal to `x` and if so, it returns a tuple containing `i` (the row index) and `len( j ) - 1 - k` (the column index) in descending order for each row.\n\nNote: This code assumes that the input list `lst` is not empty and that `x` is an integer.",
+          "version": "3.2",
+          "headline": "Fully AI Generated",
+          "prediction": "We are confident that this document is fully AI-generated",
+          "prediction_short": "AI",
+          "fraction_ai": 1.0,
+          "fraction_ai_assisted": 0.0,
+          "fraction_human": 0.0,
+          "num_ai_segments": 1,
+          "num_ai_assisted_segments": 0,
+          "num_human_segments": 0,
+          "windows": [
+            {
+              "text": "Here is the solution to the problem:\n\n`def get_row( lst, x ) :`\n`return [ (i, len( j ) - 1 - k) for i, j in enumerate( lst ) for k, y in enumerate( j ) if y = x ]`\n\nThe function takes two parameters: `lst` (a 2D list) and `x` (an integer) and returns a list of tuples where each tuple contains a row and column index of `x` in `lst` and `x` in descending order for each row. If `x` is not found in the list, it will return an empty list.\n\nHere's how it works:\n\n- It uses a list comprehension to iterate over each row `i` and each element `y` in the row.\n- It checks if `y` is equal to `x` and if so, it returns a tuple containing `i` (the row index) and `len( j ) - 1 - k` (the column index) in descending order for each row.\n\nNote: This code assumes that the input list `lst` is not empty and that `x` is an integer.",
+              "label": "AI-Generated",
+              "ai_assistance_score": 0.9860613942146301,
+              "confidence": "High",
+              "start_index": 0,
+              "end_index": 817,
+              "word_count": 175,
+              "token_length": 243
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

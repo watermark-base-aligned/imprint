@@ -1,0 +1,5 @@
+using established mathematical frameworks from relativistic quantum field theory . how does migdal s theorem play a role in quantum field theory ?
+A. It is how we can apply quantum mechanics to relativistic systems .
+B. It is how we can apply quantum mechanics to non - relativistic systems .
+C. None of the above choices .
+D. It is how we can apply quantum mechanics to time - dependent systems .

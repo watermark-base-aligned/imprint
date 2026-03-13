@@ -1,0 +1,5 @@
+the vortex core from the center of the disk is used to detect quantum tunneling and thermally assisted macroscopic quantum tunneling ( ta - mqmt ) of the vortex . 
+ the temperature - dependent contribution of ta - mqmt is separated from the quantum tunneling contribution using the dependence of the ground state tunneling on the magnetic field applied perpendicular to the disk plane . 
+the dependence of tunneling on the magnetic field is obtained using the semiclassical approximation . 
+we have also estimated the number of magnons available for interaction with the vortex core . 
+What change is being used for detection ?

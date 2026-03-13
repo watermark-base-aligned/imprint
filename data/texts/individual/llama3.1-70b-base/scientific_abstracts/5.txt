@@ -1,0 +1,5 @@
+the time interval between successive price changes obeys an exponential distribution , it is analytically calculated in a form of closed expression . 
+ it is shown that the response of the on - line foreign exchange trading system becomes faster as the price changes more frequently . 
+the digital age has been with us for quite some time now .
+How long has the digital age been here ?
+None of the above choices .

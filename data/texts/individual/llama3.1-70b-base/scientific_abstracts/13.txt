@@ -1,0 +1,13 @@
+equation for the microscopic system which , in the limit of weakly coupled systems , and for a slowly varying interaction becomes explicitly solvable . this equation , which holds for any range of the reservoir - oscillator coupling , describes irreversible evolution in agreement with the general conditions for irreversibility of quantum dynamical semigroups , the hamiltonian model for the system - reservoir interaction proposed here corresponds to that of the oscillator coupled linearly to a set of oscillators , but with an additional - number operator - term ; 
+ it is thus evident that the - number operator - term can not influence irreversibility . 
+ this coupling leads to an equation of motion for the density operator as a functional of its past , 
+which in turn produces a master equation . 
+since the hamiltonian model for the _ system - reservoir _ interaction proposed in this work corresponds to that of the oscillator coupled linearly to a set of oscillators but with an additional - number operator - term , 
+ it becomes evident that , within the limit of weak system - reservoir couplings , the - number operator - term cannot influence irreversibility . 
+the irreversibility in the present model is not a consequence of the non - hamiltonian models as usually discussed in the literature ( i . e . , in which non conservative forces are assumed ) , but it follows from the hamiltonian model for the _ system - reservoir _ interaction proposed here 
+; besides , this irreversibility is formally shown for any range of system - reservoir coupling . 
+so according to this _ model _ , when does the irreversible evolution take place ?
+A. it does so any time the interaction is occuring
+B. None of the above choices .
+C. it does so as long as the density operator is solvable
+D.

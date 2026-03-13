@@ -1,0 +1,250 @@
+@xmath0 , effective nucleon mass @xmath0 , in - medium nucleon - nucleon ( n - n ) scattering amplitude , symmetry energy and symmetry potential and strength . by varying the values of characteristic constants associated with homogeneous nuclear matter at saturation , we analyze the dependence of maximum neutron star ( ns ) mass , radius and corresponding central energy density on these constants.in order to analyse the ground - state properties of finite nuclei within the same energy density functional , we use the hartree - fock ( hf ) formalism of the density - functional theory ( dft ) and compare the result with experimental data and those of relativistic mean - field formalism as well .we see a very good agreement between the experimental data and the results of relativistic mean - field formalism and those of hartree - fock formalism ; particularly , for medium and heavy nuclei .based on the constraint that the theoretical predictions ( of mass and charge radius ) of the selected magic nuclei satisfy experimental data within the quoted uncertainty , we have obtained a few different sets of new constants associated with the skyrme energy density functional . these new parameters are used in further studies of exotic nuclei within the non - relativistic dft .two parameter sets have been used to study the ground - state properties of some more realistic spherical neutron - rich nuclei and halo / skin nuclei . we present all theoretical results including single - particle energies , deformation energies and root - mean - square ( rms ) radii of neutrons and protons for some selected nuclei . we have considered two - nucleon halo nuclei @xmath0 and @xmath0 and some exotic boron and carbon isotopes from which it is observed that the density profile is correctly predicted as in other microscopic calculations and experiments .
+
+independent of their separation from the sightlines . 
+ observations of such spatial anti - clustering are a vital complement to the existing studies on the velocity clustering , since they may provide a direct test of the hypothesis that the clustering of c  iv absorbers is due to large scale structure .
+
+using the latest observational data of the cosmic microwave background radiation and supernovae type ia , the best fit values of the mentioned parameters are found to be @xmath1 and @xmath0 respectively . 
+ with this results , the equation of state parameter can cross the phantom divide line @xmath2 today , the coincidence problem can be alleviated , and the big rip singularity can be avoided . 
+ it is found that as long as a very small but positive viscosity appears , the universe with an initial isotropic state will evolve to the same final state regardless of its initial anisotropic value . 
+ this result is consistent with the cosmic no - hair theorem .
+
+simulations , novel finite size analysis , and a field theory that embodies all of the model 's known symmetries . 
+ surprising quantitative predictions are made : ( i ) a direct transition between bcc and lamellae is ruled out , ( ii ) a lyotropic crystal is predicted to occur at lower density than the lamellae , and ( iii ) further phases , including perforated lamellae , may be found at lower temperatures . 
+What phases will occur when there is lyotropic crystal of the microscopic microphase former ?
+A. None of the above choices .
+B. Lower density than the lamellae
+C. None of the above choices .
+D. At a lower temperatures .
+
+follow a finite mixture of distributions , each member of which is a two - parameter exponential family distribution . 
+ in the binary case , this leads to a mixture of logistic regressions and in the count case , a mixture of poisson regressions . 
+ conditions for existence of maximum likelihood estimates are established and an estimation procedure is provided . 
+ model performance is examined with both simulated data and real data from a scientific study . 
+ 
+if the mixture distribution is a mixture of distributions each of which is normal , with the same mean and covariance but different parameters . 
+What is the type of data that is analyzed?
+	- categorical data
+---
+finite mixture distributions arise in sampling a heterogeneous population . 
+ data drawn from such a population will exhibit extra variability relative to any single subpopulation . 
+ statistical models based on finite mixtures can assist in the analysis of categorical and count outcomes when standard generalized linear models ( glms ) can not adequately account for variability observed in the data . 
+ we propose an extension of glm where the response is assumed to follow a finite mixture of distributions , each member of which is a two - parameter exponential family distribution . 
+ in the binary case , this leads to a mixture of logistic regressions and in the count case , a mixture of poisson regressions . 
+ conditions for existence of maximum likelihood estimates are established and an estimation procedure is provided . 
+ model performance is examined with both simulated data and real data from a scientific study . 
+ 
+if the mixture distribution is a mixture of distributions each of which is normal , with the same mean and covariance but different parameters . 
+How many distributions make up the population ?
+	- more than one
+---
+finite mixture distributions arise in sampling a heterogeneous population . 
+ data drawn from such a population will exhibit extra variability relative to any single subpopulation . 
+ statistical models based on finite mixtures can assist in the analysis of categorical and count outcomes when standard generalized linear models ( glms ) can not adequately account for variability observed in the data .
+
+the time interval between successive price changes obeys an exponential distribution , it is analytically calculated in a form of closed expression . 
+ it is shown that the response of the on - line foreign exchange trading system becomes faster as the price changes more frequently . 
+the digital age has been with us for quite some time now .
+How long has the digital age been here ?
+None of the above choices .
+
+outcome of the measurement process is due to a reduction of the base of symmetry operators and does not entail any projection in the Hilbert space . 
+ this symmetry - based quantum mechanics and measurement axioms provides a natural explanation for recent unexpected effects in quantum machine learning .
+
+significant energy dependence . 
+ suggesting the delay is frequency - dependent , possibly in accordance with the aperiodic variability models with propagating fluctuations . 
+ how did they conduct this study ? 
+
+ A) They delayed the response of the Seyfert 1 galaxy .
+ B) They analysed the time lags of the galaxy 's light . 
+ C) None of the above choices .
+ D) They observed the variation of light in the galaxy .
+
+spectral features . what may be the cause for the high degree of blending of spectral features
+A. because of the availability of precise atmospheric parameters ( effective temperature , metallicity [ fe / h ] and surface gravity )
+B. None of the above choices .
+C. because of the dependence on the availability of precise atmospheric parameters ( effective temperature , metallicity [ fe / h ] and surface gravity )
+D.
+
+@xmath0 . • In Section 7 , we apply the bound from Section 6 to show that the bridge number of alternating Montesinos knots satisfies the conjectured upper bound .
+
+patterns for the neutrino masses are considered in detail . finally , a new way to look for the existence of the right handed neutral leptons ( responsible for seesaw ) in a supersymmetric seesaw model with r-parity breaking is presented
+beyond the desert : quarks , leptons and the seesaw mechanism we discuss the status of the seesaw mechanism , proposed for the first time 15 years ago and compare the predictions of the minimal scheme with present experimental data .
+a number of topics of present interest , not included in this discussion , are presented in the Appendix , including the possibility of massless neutrinos , neutrinoless double beta decay , and upper limits on the light neutrino masses . the seesaw mechanism arises naturally in SO ( 10 ) grand unification . we point out that such unification theories can also provide an attractive mechanism for understanding the observed pattern of quark and lepton masses and mixings in terms of a small set of parameters .
+we discuss in particular the implications of such an approach for the scale of baryogenesis via leptogenesis , and for CP violation in neutrino oscillations . in the second part of the paper , we present the first analysis of the full three - family parameter space of models with a type i + type ii seesaw mechanism .
+
+gas accretion from minihalos with masses @xmath3 . 
+ we first consider accretion with little or no angular momentum , 
+ which may occur during a brief period when the gravity of the central black hole overcomes the gravity from dark matter . 
+ if the central temperature is lower than the virial temperature , 
+ accretion can occur at the maximal ( e6 ), 
+ but if the inflowing gas is shock - heated to the virial temperature , 
+ only a tiny fraction of it actually accretes . 
+ accretion from a Keplerian disk is more realistic , 
+ so we go on to consider this situation . 
+ we write down a full set of time - dependent conservation equations that describe the accretion flow , 
+ including the effects of self - gravity , 
+ radiative cooling , 
+ and viscous heating and angular momentum transport . 
+ although there exists no exact solution of these equations , 
+ we find two different scenarios of disk accretion , 
+ which depend on how the angular momentum of gas accreted onto the disk from large radii is transported . 
+ if viscosity within the disk dominates the angular momentum transport , 
+ the gas forms a quasi - steady , extended , 
+ and self - gravitating protogalactic disk in which inflows are confined to a narrow range of radii . 
+ in contrast , 
+ if gravitational instabilities dominate the angular momentum transport , 
+ the protogalactic disk is itself gravitationally unstable and will fragment into a number of bound clumps . 
+ in this situation , 
+ the disk material flows inwards globally through random collisions and accretion by clumps . 
+ we conclude that the efficiency of accretion is high , 
+ and black holes with masses of the order of the gas mass in minihalos (@xmath4 ) would form in any situation .
+
+in the $ lmc $ , and m - star $ tfs $ are similarly constant with metallicity . 
+ observations of stars at a range of @xmath0 may well be key to distinguishing between competing models of dust - driven winds . 
+ the @xmath0 dependence of dust - driven mass loss may also explain the ubiquity of carbon - star $ atrs $ in metal - poor populations . 
+ dust - driven winds thus appear more viable than pulsation for stars with $ t $ of the order of $ 3000 $ @xmathk .
+
+equation for the microscopic system which , in the limit of weakly coupled systems , and for a slowly varying interaction becomes explicitly solvable . this equation , which holds for any range of the reservoir - oscillator coupling , describes irreversible evolution in agreement with the general conditions for irreversibility of quantum dynamical semigroups , the hamiltonian model for the system - reservoir interaction proposed here corresponds to that of the oscillator coupled linearly to a set of oscillators , but with an additional - number operator - term ; 
+ it is thus evident that the - number operator - term can not influence irreversibility . 
+ this coupling leads to an equation of motion for the density operator as a functional of its past , 
+which in turn produces a master equation . 
+since the hamiltonian model for the _ system - reservoir _ interaction proposed in this work corresponds to that of the oscillator coupled linearly to a set of oscillators but with an additional - number operator - term , 
+ it becomes evident that , within the limit of weak system - reservoir couplings , the - number operator - term cannot influence irreversibility . 
+the irreversibility in the present model is not a consequence of the non - hamiltonian models as usually discussed in the literature ( i . e . , in which non conservative forces are assumed ) , but it follows from the hamiltonian model for the _ system - reservoir _ interaction proposed here 
+; besides , this irreversibility is formally shown for any range of system - reservoir coupling . 
+so according to this _ model _ , when does the irreversible evolution take place ?
+A. it does so any time the interaction is occuring
+B. None of the above choices .
+C. it does so as long as the density operator is solvable
+D.
+
+techniques , quality factors q of $ 3 imes 10 ^ 6 and mode volumes v of $ 0.63 cubic half - wavelengths $ ( left _ max right ) ^ 3 $ are achieved for the proposed structure , corresponding to a figure of merit $ q / v geq 4.8 imes 10 ^ 6 $ . cavities optimized in such a way can be used to realize strong coupling between photons and electronic excitations , such as quantum dots or nitrogen - vacancy centers , on a silicon membrane . 
+What is the photonic crystal membrane cavities?
+A. They are a type of crystal that is used in optical cavities
+B. They are a type of optical cavity that is made out of crystals
+C. They are a type of crystal that is made out of optical cavities
+D.
+
+change the critical behavior from that of unrestricted dynamical triangulations . 
+ in the two - matrix model formulation of the problem , however , this restriction leads to a novel _ infinite - square - well _ solution of the string equation . 
+ we identify this solution with the conformal field theory with c = 1 , the massless free scalar field . 
+ this provides a solution for the c = 1 problem without using continuum field theory techniques . 
+What type of problem is there with allowing only vertices of coordination numbers 5,6, and 7 in a restricted class of triangulation ?
+A. The conformal field theory problem
+B. None of the above choices .
+C. The novel string equation problem
+D.
+
+the sg model on the cylinder using the renormalization - group ( rg ) equations proposed by m . 
+ the sg model on the cylinder has a symmetry which may imply a phase transition . 
+ we apply the rg equations to this model , and obtain the critical coupling of the phase transition . 
+ we estimate the temperature dependence of the critical coupling using the correspondence with the topological theory . 
+ i am grateful to m . 
+ hori , who sent me preprint [ 7 ] , and with whom i discussed it . 
+ my thanks are also due to h . 
+ for correspondence and discussions , and to h . 
+ it is a pleasure to thank h . 
+ as far as i know , , , and belong to the soryo group and this experiment was completed on the soryo paper , and has been published in j . 
+ we constructed a cylindrical domain wall in an adjoint scalar field using the monte carlo method . 
+ we tried to extract the effective gauge coupling , using the monte carlo method . 
+ we determined the effective gauge coupling in the large - x region . 
+ and we found that in the large x region , the gauge theory is in the confining phase . 
+ as you pointed out , i think many people use monte carlo simulations to calculate some qft problems . 
+ and why do you think they use a computer for monte carlo simulations ? 
+ a . 
+ i think they use a computer for monte carlo simulations because it is very difficult to calculate things exactly . 
+ i think they use a computer for monte carlo simulations because it is more efficient than manual calculations . 
+ a monte carlo simulation is an approximation method that allows one to calculate a quantity without having to calculate all the possibilities , and a monte carlo simulation would use this property to be more efficient than manual calculations .
+
+experimental study at different water saturation levels .
+ in particular , how does history and initial preparation affect a system at the pore scale ?
+A. it changes how the system drains and imbibes
+B. it only affects how the system imbibes
+C. it only affects how the system drains
+D. None of the above choices .
+
+for a long period of time , called the freeze period before undergoing a gaussian - or exponential -like decay . 
+ in the present work we consider how this behaviour may be changed if the perturbation consists of only one eigenvalue modification . 
+ we give conditions when the fidelity decay is frozen for long time period and we obtain formulas for the fidelity decay after the freeze period .
+
+flat universe with @xmath3 .
+ What might be one cause of these observations and this interpretation ?
+	A. the evolution of black holes in the universe
+	B. the evolution of galaxies in the universe
+	C. None of the above choices .
+	D.
+
+flight measurements . 
+ the performance of the beam source is demonstrated by measuring inelastic and reactive collisions in beam collisions with beams or with gas targets . 
+ an rf quadrupole guides the neutral molecules towards the chemical scattering apparatus , where they are neutralized again . 
+ a similar rf octupole guide is used to obtain a very bright source of carbon monoxide molecules , which is now used for a variety of scattering and spectroscopic experiments . 
+ a very weakly bound state of rubidium dimers was observed with our high resolution molecular beam machine . 
+ molecular beams can be neutralized in a flight region where there is a gas of 14 n h 3 as a collision partner . 
+ we can generate a beam that has the molecular properties of a hydrogen effusive beam with an energy that can be controlled from below a thermal velocity up to several e v . 
+ very cold helium beams were produced with this method and have been used to obtain highly detailed state to state differential cross sections in he + h 2 , and in he + d 2 collisions @xcite ; @xcite . 
+ cold and slow molecular beams have been used in a variety of applications , such as reactive scattering with atomic and molecular beams @xcite ; @xcite ; @xcite , inelastic scattering with atoms and molecules @xcite ; @xcite ; @xcite , spectroscopy @xcite ; @xcite ; @xcite ; @xcite ; @xcite , collision induced emission @xcite , trapping molecules @xcite , and in metrology @xcite ; @xcite ; @xcite . 
+ cold molecular beams are produced in the rotating source . 
+ an unseeded supersonic expansion is formed in a piezo - pulsed valve , and a skimmed molecular beam is formed . 
+ a zoomable version of this figure may be found in the supplementary online materials . 
+ schematics of the beam source and the beam line .
+
+flaring event was captured during the observations on march 28 , 2002 and this is the main topic of our analysis . 
+when we fit the x - ray spectra with the black - body plus power - law model , we find : 
+ 1 ) as the z source evolves along its `` z '' track from the vertex of the normal branch to the flaring branch , the bb temperature and power - law flux increase gradually ; 
+ 2 ) the temperature of the bb component changed with time during the hard x - ray flare . 
+What change was found as the blackbody evolved?
+A:  it 's temperature increased.
+B: it 's temperature decreased.
+C: it 's temperature stayed the same.
+D: None of the above choices.
+
+radiative zone to shrink while the central convection zone grows , until they meet and merge into one deep convective zone . 
+ thereafter the core remains fully convective and the convective envelope retreats towards the surface . 
+ this process , when thought to have occurred in the past , has been associated with a step in the lithium abundances observed in the halo stars , the so - called Spite plateau . 
+ we have modeled this process using a full stellar evolution code and have found that the growth of the convective core is not a smooth process , but proceeds in a series of minor stellar catastrophes where the H2 abundance drops discontinuously at the point of merger . 
+ during these dips , a drop in the convective efficiency causes the core to temporarily retreat . 
+ this cyclic process continues for about half a million years until the abundance of @xmath1 is so depleted that the radiative region disappears . 
+ What caused the catastrophe that happened after the merger of the 2 zones ?
+ A. After the merger , the @xmath0 grew .
+ B. After the merger , there was a decrease in @xmath1 in the core .
+ C. After the merger , the H2 abundance increased .
+ D. None of the above choices .
+ E. After the merger , the radiative zone grew .
+
+the vortex core from the center of the disk is used to detect quantum tunneling and thermally assisted macroscopic quantum tunneling ( ta - mqmt ) of the vortex . 
+ the temperature - dependent contribution of ta - mqmt is separated from the quantum tunneling contribution using the dependence of the ground state tunneling on the magnetic field applied perpendicular to the disk plane . 
+the dependence of tunneling on the magnetic field is obtained using the semiclassical approximation . 
+we have also estimated the number of magnons available for interaction with the vortex core . 
+What change is being used for detection ?
+
+) , the galaxy 's rotation curve , and the ionized gas in the two supergiant h@xmath2 regions ( sh2rs ) hh and k . 
+ the global h@xmath0 and [ ] velocity fields look nearly identical . 
+ they show overall solid body rotation with average amplitudes of respectively . 
+ the major axes of both fields have an orientation of i.a . 
+ the north - south velocity differences are more than twice as large as those measured for the rotation of the stellar component . 
+ the global velocity field shows some asymmetries , most notably in the north east where there is a region of especially high velocity h@xmath0 and [ ] emission , and in the west where there is a sharp velocity gradient in the h@xmath0 emission . 
+ we find that a circular velocity field of magnitude best approximates the observed kinematics . 
+ we find no evidence for ( neutral ) halo gas with velocities different from the disk . 
+ in total , the dig comprises about 40 \% of the galaxy 's total h@xmath0 luminosity . 
+ and accounts for 80 \% of the dig 's h@xmath0 luminosity . 
+ we argue that there are two possible origins for the dig , stellar photoionization and shock ionization by supernovae and stellar winds . 
+ we favour a scenario in which the latter processes are responsible for a significant fraction of the dig 's ionizing flux . 
+ we analyse the emission line kinematics of hh and k , the most prominent sh2rs in the galaxy . 
+ within hh , the [ ] emission line is observed to be much broader than the h@xmath0 emission line , hinting at the presence of a highly turbulent medium . 
+ the h@xmath0 gas in hh is kinematically distinct from the gas in the vicinity of the giant star forming complex lmc 4 , which is also located in .
+
+and walks anti - clockwise along the contour before leaving the contour through the same vertex and follows a path outside the contour with the same direction it had before entering into the contour . this property implies that the global rotation number of the cycle over a contour is zero . 
+ this claim is a particular case of the more general theorems . the first one is that any directed cycle on the plane has a global rotation number zero . the second one is a classification of zero - mass orientation - reversing flow with discrete time flows with not rotating rotors . 
+What is the type of the graph?
+
+using established mathematical frameworks from relativistic quantum field theory . how does migdal s theorem play a role in quantum field theory ?
+A. It is how we can apply quantum mechanics to relativistic systems .
+B. It is how we can apply quantum mechanics to non - relativistic systems .
+C. None of the above choices .
+D. It is how we can apply quantum mechanics to time - dependent systems .
+
+magnetic field . what may be the outcome of 's analysis ?
+A. None of the above choices .
+B. An infinite number of equations may emerge
+C. An infinite number of chemical potentials may emerge
+D.

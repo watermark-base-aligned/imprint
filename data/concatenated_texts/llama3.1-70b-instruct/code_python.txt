@@ -1,0 +1,314 @@
+```python
+def generate_integers(a, b):
+    if a > b:
+        a, b = b, a
+    return [i for i in range(a, b + 1) if i % 2 == 0]
+```
+
+```python
+def concatenate(strings):
+    return ''.join(strings)
+```
+
+```python
+def parse_nested_parens(s):
+    groups = s.split()
+    result = []
+    for group in groups:
+        max_level = 0
+        current_level = 0
+        for char in group:
+            if char == '(':
+                current_level += 1
+                max_level = max(max_level, current_level)
+            elif char == ')':
+                current_level -= 1
+        result.append(max_level)
+    return result
+```
+
+```python
+def strange_sort_list(lst):
+    if len(lst) <= 1:
+        return lst
+    lst_copy = lst.copy()
+    result = [min(lst_copy)]
+    lst_copy.remove(min(lst_copy))
+    while lst_copy:
+        result.append(max(lst_copy))
+        lst_copy.remove(max(lst_copy))
+        if lst_copy:
+            result.append(min(lst_copy))
+            lst_copy.remove(min(lst_copy))
+    return result
+```
+
+```python
+def derivative(xs):
+    return [i * x for i, x in enumerate(xs[1:], start=1)]
+```
+
+```python
+def monotonic(lst):
+    increasing = decreasing = True
+
+    for i in range(len(lst) - 1):
+        if lst[i] > lst[i + 1]:
+            increasing = False
+        if lst[i] < lst[i + 1]:
+            decreasing = False
+
+    return increasing or decreasing
+```
+
+```python
+def max_element(lst):
+    return max(lst)
+```
+
+```python
+def remove_duplicates(lst):
+    seen = set()
+    return [x for x in lst if not (x in seen or seen.add(x))]
+```
+
+```python
+import math
+
+def special_factorial(n):
+    if n < 1:
+        raise ValueError("n must be greater than 0")
+    result = 1
+    for i in range(n, 0, -1):
+        result *= math.factorial(i)
+    return result
+```
+
+```python
+def filter_integers(lst):
+    return [x for x in lst if isinstance(x, int)]
+```
+
+```python
+def double_the_difference(lst):
+    return sum([i**2 for i in lst if isinstance(i, int) and i > 0 and i % 2 != 0])
+```
+
+```python
+def count_nums(arr):
+    return sum(sum(map(int, str(abs(i)))) != 0 for i in arr)
+```
+
+```python
+def sum_product(lst):
+    return sum(lst), eval('*'.join(map(str, lst)) if lst else 1)
+```
+
+```python
+def filter_by_substring(strings, substring):
+    return [s for s in strings if substring in s]
+```
+
+```python
+def strlen(s):
+    return len(s)
+```
+
+```python
+def fib(n):
+    if n <= 0:
+        return 0
+    elif n == 1:
+        return 1
+    else:
+        a, b = 0, 1
+        for _ in range(2, n + 1):
+            a, b = b, a + b
+        return b
+```
+
+```python
+def largest_prime_factor(n):
+    i = 2
+    while i * i <= n:
+        if n % i:
+            i += 1
+        else:
+            n //= i
+    return n
+```
+
+```python
+from collections import deque
+
+def minPath(grid, k):
+    n = len(grid)
+    directions = [(0, 1), (0, -1), (1, 0), (-1, 0)]
+    visited = set()
+    queue = deque([(grid[i][j], i, j, [grid[i][j]]) for i in range(n) for j in range(n)])
+    res = [float('inf')] * k
+    
+    while queue:
+        val, x, y, path = queue.popleft()
+        
+        if len(path) == k:
+            if path < res:
+                res = path
+        elif len(path) < k:
+            for dx, dy in directions:
+                nx, ny = x + dx, y + dy
+                if 0 <= nx < n and 0 <= ny < n and (nx, ny) not in visited:
+                    visited.add((nx, ny))
+                    queue.append((grid[nx][ny], nx, ny, path + [grid[nx][ny]]))
+                    visited.remove((nx, ny))
+                    
+    return res
+```
+
+```python
+def solve(s):
+    if s.isalpha():
+        return s.swapcase()
+    elif any(c.isalpha() for c in s):
+        return s.swapcase()
+    else:
+        return s[::-1]
+```
+
+```python
+def is_prime(n):
+    if n <= 1:
+        return False
+    if n == 2:
+        return True
+    if n % 2 == 0:
+        return False
+    max_divisor = int(n**0.5) + 1
+    for d in range(3, max_divisor, 2):
+        if n % d == 0:
+            return False
+    return True
+
+def words_in_sentence(sentence):
+    words = sentence.split()
+    prime_words = [word for word in words if is_prime(len(word))]
+    return ' '.join(prime_words)
+```
+
+```python
+def decode_shift(encoded_str):
+    decoded_str = ""
+    for char in encoded_str:
+        if char.isalpha():
+            ascii_offset = 97 if char.islower() else 65
+            decoded_str += chr((ord(char) - ascii_offset - 5) % 26 + ascii_offset)
+        else:
+            decoded_str += char
+    return decoded_str
+```
+
+```python
+def even_odd_count(num):
+    even_count = 0
+    odd_count = 0
+    for digit in str(abs(num)):
+        if int(digit) % 2 == 0:
+            even_count += 1
+        else:
+            odd_count += 1
+    return (even_count, odd_count)
+```
+
+```python
+def even_odd_palindrome(n):
+    even_palindromes = 0
+    odd_palindromes = 0
+    for i in range(1, n+1):
+        if str(i) == str(i)[::-1]:
+            if i % 2 == 0:
+                even_palindromes += 1
+            else:
+                odd_palindromes += 1
+    return (even_palindromes, odd_palindromes)
+```
+
+```python
+def correct_bracketing(brackets):
+    stack = []
+    for bracket in brackets:
+        if bracket == "<":
+            stack.append(bracket)
+        elif bracket == ">":
+            if not stack:
+                return False
+            stack.pop()
+    return not stack
+```
+
+```python
+def minSubArraySum(nums):
+    min_sum = float('inf')
+    current_sum = 0
+
+    for num in nums:
+        current_sum = min(num, current_sum + num)
+        min_sum = min(min_sum, current_sum)
+
+    return min_sum
+```
+
+```python
+import math
+
+def triangle_area(a, b, c):
+    if a + b > c and a + c > b and b + c > a:
+        s = (a + b + c) / 2
+        return round(math.sqrt(s * (s - a) * (s - b) * (s - c)), 2)
+    else:
+        return -1
+```
+
+```python
+def separate_paren_groups(s):
+    s = s.replace(' ', '')
+    groups = []
+    temp = ''
+    count = 0
+    for c in s:
+        temp += c
+        if c == '(':
+            count += 1
+        else:
+            count -= 1
+        if count == 0:
+            groups.append(temp)
+            temp = ''
+    return groups
+```
+
+```python
+def triples_sum_to_zero(nums):
+    nums.sort()
+    for i in range(len(nums) - 2):
+        left, right = i + 1, len(nums) - 1
+        while left < right:
+            total = nums[i] + nums[left] + nums[right]
+            if total < 0:
+                left += 1
+            elif total > 0:
+                right -= 1
+            else:
+                return True
+    return False
+```
+
+```python
+def compare(scores, guesses):
+    return [abs(s - g) for s, g in zip(scores, guesses)]
+```
+
+```python
+def get_row(lst, x):
+    coords = [(i, j) for i, row in enumerate(lst) for j, val in enumerate(row) if val == x]
+    return sorted(coords, key=lambda x: (x[0], -x[1]))
+```

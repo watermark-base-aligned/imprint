@@ -1,0 +1,1073 @@
+class Solution:
+     def minCut(self, s):
+         """
+         :type s: str
+         :rtype: int
+         """
+         if s == s[::-1]: return 0
+         
+         for i in range(1, len(s)):
+             if s[:i] == s[:i][::-1] and s[i:] == s[i:][::-1]:
+                 return 1
+         
+         cut = [x for x in range(-1, len(s))]
+         for i in range(len(s)):
+             j=0
+             while i - j >= 0 and i + j < len(s) and s[i - j] == s[i + j]:
+                 if cut[i + j + 1]>cut[i - j] + 1:
+                     cut[i + j + 1]=cut[i - j] + 1
+                 j += 1
+             j=0
+             while i - j >= 0 and i + j + 1 < len(s) and s[i - j] == s[i + j + 1]:
+                 if cut[i + j + 2]>cut[i - j] + 1:
+                     cut[i + j + 2] = cut[i - j] + 1
+                 j += 1
+         return cut[-1]
+
+# TAIWAN NUMBER ONE!!!!!!!!!!!!!!!!!!!
+# TAIWAN NUMBER ONE!!!!!!!!!!!!!!!!!!!
+# TAIWAN NUMBER ONE!!!!!!!!!!!!!!!!!!!
+from sys import stdin, stdout
+from collections import defaultdict
+from collections import deque
+import math
+import copy
+ 
+#T = int(input())
+N = int(input())
+#s1 = input()
+#s2 = input()
+#N,Q = [int(x) for x in stdin.readline().split()]
+arr = [int(x) for x in stdin.readline().split()]
+ 
+bit = [0]*(N+1)
+
+series = [0] + [x for x in range(N)]
+
+def lowbit(x):
+    return x&(-x)
+
+def update(idx,delta):
+    while idx<=N:
+        bit[idx] += delta
+        idx += lowbit(idx)
+
+def query(x):
+    s = 0
+    while x>0:
+        s += bit[x]
+        x -= lowbit(x)
+    return s
+    
+# init
+for i in range(1,N+1):
+    bit[i] += series[i]
+    y = i + lowbit(i)
+    if y<=N:
+        series[y] += series[i]
+        
+visited = [0]*(N+1)
+ans = [0]*N
+for i in range(N-1,-1,-1):
+    # find
+    left = 1
+    right = N
+    target = arr[i]
+
+class Solution:
+     def getHint(self, secret, guess):
+         """
+         :type secret: str
+         :type guess: str
+         :rtype: str
+         """
+         
+         d1 = {}
+         d2 = {}
+         for i,c in enumerate(secret):
+             if c not in d1:
+                 d1[c] = []
+             d1[c].append(i)
+         
+         for i,c in enumerate(guess):
+             if c not in d2:
+                 d2[c] = []
+             d2[c].append(i)
+         
+         bulls,cows = 0,0
+         
+         for k in d2:
+             if k not in d1:
+                 continue
+             curBulls = curCows = 0
+             posGuess = d2[k]
+             posSecret = d1[k]
+             for p in posGuess:
+                 if p in posSecret:
+                     curBulls += 1
+             #print(curBulls)
+             curCows = max(0,min(len(posGuess) - curBulls,len(posSecret) - curBulls))
+             #print(curCows)
+             bulls += curBulls
+             cows += curCows
+         return str(bulls) + 'A' + str(cows) + 'B'
+
+# Definition for a binary tree node.
+# class TreeNode:
+#     def __init__(self, val=0, left=None, right=None):
+#         self.val = val
+#         self.left = left
+#         self.right = right
+class Solution:
+    def longestZigZag(self, root: TreeNode) -> int:
+        if root == None:
+            return 0
+        maxZigZag = 0
+        def zigZagStart(root):##direction will correspond to -1 for left and 1 for right
+            nonlocal maxZigZag
+            if root == None or (root.left == None and root.right == None):
+                return [0,0]
+            ll,lr = zigZagStart(root.left)
+            rl,rr = zigZagStart(root.right)
+            bestLeft = 0
+            bestRight = 0
+            if root.left:
+                bestLeft = 1+lr
+            if root.right:
+                bestRight = 1+rl
+            maxZigZag = max(maxZigZag,bestLeft,bestRight)
+            return [bestLeft,bestRight]
+        zigZagStart(root)
+        return maxZigZag
+
+class Solution:
+    def knightDialer(self, n: int) -> int:
+        mod = 10 ** 9 + 7
+        phone = [[1,1,1],[1,1,1],[1,1,1],[0,1,0]]
+        moves = ((2,1),(1,2),(2,-1),(1,-2),(-2,1),(-1,2),(-2,-1),(-1,-2))
+        # memo = {}
+        @lru_cache(None)
+        def helper(row, col, left):
+#             if (row,col,left) in memo:
+#                 return memo[(row,col,left)]
+                
+            if not 0<=row<=3 or not 0<=col<=2 or phone[row][col] ==0:
+                return 0
+            if left <= 0:
+                return 1
+            ans = 0
+            for r,c in moves:
+                if 0<=row+r<=3 and 0<=col+c<=2 and phone[row+r][col+c] ==1:
+                    ans += helper(row+r,col+c,left-1)
+            # memo[(row,col,left)] = ans
+            return ans
+        
+        ans = 0
+        for row in range(4):
+            for col in range(3):
+                if phone[row][col] == 1:
+                    ans += helper(row, col, n-1)
+        
+        return ans % mod
+
+class Funnel(object):
+    
+    SIZE = 5
+    
+    def __init__(self):
+        self.fun = [ [None] * (x+1) for x in range(self.SIZE) ]
+        
+    
+    def fill(self, *args):
+        genBlanks = ((x,y) for x,r in enumerate(self.fun) for y,v in enumerate(r) if v is None)
+        
+        for v,(x,y) in zip(args, genBlanks): 
+            self.fun[x][y] = v
+    
+    
+    def drip(self):
+        y,cnt = 0, sum(v is not None for row in self.fun for v in row)
+        drop  = self.fun[0][0]
+        
+        for x in range(self.SIZE-1):
+            left  = cnt - sum( self.fun[xx][y+xx-x] is not None for xx in range(x,self.SIZE))
+            right = cnt - sum( self.fun[xx][y] is not None      for xx in range(x,self.SIZE))
+            
+            ySwp, cnt      = (y,left) if left >= right else (y+1,right)
+            self.fun[x][y] = self.fun[x+1][ySwp]
+            y = ySwp
+            if not cnt: break
+        
+        self.fun[x+1][y] = None
+        return drop
+        
+    
+    def __str__(self):
+        return '\n'.join( f'{" "*x}\\{" ".join( " " if v is None else str(v) for v in r)}/'
+                          for x,r in enumerate(reversed(self.fun)) )
+
+def getAns(num):
+    if num<10:return 2 
+    last=int(str(num)[0]);rem=int(str(num)[1:]);steps=2;p=len(str(num))-1
+    while True:
+     steps+=rem//last+1;rem=rem%last 
+     if last>0:rem=rem+10**p-last
+     last=last-1
+     if last==0:
+      p=p-1;last=9
+      if(len(str(rem))==1):rem=0
+      else:rem=int(str(rem)[1:])
+     if rem==0:            break
+    return steps
+for awa in range(int(input())):
+    k=int(input())
+    if(k==1):print(0)
+    elif(k==2):print(9)
+    elif(k==3):print(10)
+    else:
+     low,high,ans = 0,10**18,0
+     while(low<=high):
+      mid=(low+high)//2;temp=getAns(mid)
+      if int(temp)==k:ans=max(ans,mid);low=mid+1 
+      elif temp<k:low=mid+1 
+      else:high=mid-1 
+     print(ans)
+
+class Solution:
+    def maxCoins(self, piles: List[int]) -> int:
+        def dps():
+            
+            def remove_from_first(T, s):
+                assert(len(s) == 3)
+                L = list(T)
+                for x in s:
+                    if x in L:
+                        L.remove(x)
+                return tuple(L)
+            
+            from itertools import combinations
+            from functools import lru_cache
+            @lru_cache(None)
+            def dp(T):
+                if len(T) == 0: return 0
+                if len(T) == 3: return sum(T) - max(T) - min(T)
+
+                mxl = 0
+                for cm in combinations(T, 3):
+                    S = remove_from_first(T, cm)
+                    mxl = max(mxl, dp(S) + sum(cm) - max(cm) - min(cm))
+                return mxl
+            
+            return dp(tuple(piles))
+        # return dps()
+
+        # def bu_dp():
+        
+        def iter_appr():
+            assert(len(piles)%3==0)
+            maxheap, minheap = [], []
+            counter = 0
+            from heapq import heappush, heappop
+            for x in piles:
+                heappush(maxheap, -x)
+                heappush(minheap, x)
+                
+            alice, me, bob = 0, 0, 0
+            while maxheap and minheap and counter < len(piles):
+                alice += -heappop(maxheap)
+                me += -heappop(maxheap)
+                bob += heappop(minheap)
+                counter += 3
+            return me
+        return iter_appr()
+
+class Skiplist:
+    class Node:
+        __slots__ = 'value', 'next'
+        def __init__(self, value):
+            self.value = value
+            self.next = []
+
+    def __init__(self):
+        self.max_height = 1
+        self.left = self.Node(-float('inf'))
+        self.right = self.Node(float('inf'))
+        self.left.next.append(self.right)
+
+    def _find(self, target: int) -> bool:
+        path = []
+        h = len(self.left.__next__) - 1
+        pointer = self.left
+        while h > -1:
+            while pointer.next[h].value < target:
+                pointer = pointer.next[h]
+            path.append(copy.copy(pointer))
+            h -= 1
+        return path
+        
+    def search(self, target: int) -> bool:
+        h = len(self.left.__next__) - 1
+        pointer = self.left
+        while h > -1:
+            while pointer.next[h].value <= target:
+                pointer = pointer.next[h]
+                if pointer.value == target:
+                    return True
+            h -= 1
+        return False
+    
+    def add(self, num: int) -> None:
+        height = 0
+        while random.randint(0,1):
+            height += 1
+        while height >= len(self.left.__next__):
+            self.left.next.append(self.right)
+        path = self._find(num)
+
+class Solution:
+    def minNumberOfFrogs(self, croakOfFrogs: str) -> int:
+        
+        dic = {'c': 0, 'r': 1, 'o': 2, 'a': 3, 'k': 4}
+        num = 0
+        num_c = 0
+        num_k = 0
+        
+        freq = [0] * 5
+        
+        if not croakOfFrogs[0] == 'c': return -1
+        
+        # count the number of c before the first k shows up
+        
+        for ch in croakOfFrogs:
+            if 'c' == ch: 
+                if num_k == 0: num_c += 1
+                else: num_k -= 1
+                num = max(num_c, num)
+            if 'k' == ch: num_k += 1 
+                
+        # check validation
+        for ch in croakOfFrogs:
+            freq[dic[ch]] += 1
+            
+            for idx in range(1, 5):
+                if freq[idx] > freq[idx - 1]: return -1
+        
+        for idx in range(1, 5):
+            if not freq[idx] == freq[idx-1]: return -1
+        
+        return num
+
+class Solution:
+     def originalDigits(self, s):
+         """
+         :type s: str
+         :rtype: str
+         """
+         
+         order_c = ['w', 'u', 'x', 'g', 'z', 'o', 't', 'f', 'v', 'i']
+         order_d = [2, 4, 6, 8, 0, 1, 3, 5, 7, 9]
+         cl = [list(e) for e in ['tow', 'four', 'six', 'eight', 'zero', 'one', 'three', 'five', 'seven', 'nine']]
+         digit_cnt = [0] * 10
+         
+         counter = dict()
+         for c in s:
+             counter[c] = counter.get(c, 0) + 1
+             
+         for i in range(len(order_c)):
+             cnt = counter.get(order_c[i], 0)
+             digit_cnt[order_d[i]] = cnt
+             
+             if cnt > 0:
+                 for c in cl[i]:
+                     counter[c] -= cnt
+                     
+         ans = list()
+         for i in range(len(digit_cnt)):
+             if digit_cnt[i] > 0:
+                 ans.append(('%d' % i) * digit_cnt[i])
+                        
+         return ''.join(ans)
+
+from collections import deque
+H,W=list(map(int,input().split()))
+S=[input() for i in range(H)]
+table=[[0]*(W-1) for i in range(H-1)]
+for i in range(W-1):
+    for j in range(H-1):
+        table[j][i]=(int(S[j][i]=='#')+int(S[j+1][i]=='#')+int(S[j][i+1]=='#')+int(S[j+1][i+1]=='#') +1 )%2
+
+def get_rec(L):
+    a = len(L)
+    arr = L + [0]
+    stack = deque()
+    ans = -1
+    for i in range(a + 1):
+        #print(stack)
+        if len(stack)==0:
+            stack.append((arr[i], i))
+        elif stack[-1][0] < arr[i]:
+            stack.append((arr[i], i))
+        elif stack[-1][0] > arr[i]:
+            while len(stack) != 0 and stack[-1][0] >= arr[i]:
+                x, y = stack.pop()
+                ans = max((x+1) * (i - y+1), ans)
+            # print(x,y,x*(i-y))
+            stack.append((arr[i], y))
+        #print(ans)
+    return ans
+dp=[[0]*(W-1) for i in range(H-1)]
+for i in range(W-1):
+    for j in range(H-1):
+        if j==0:
+            dp[0][i]=table[0][i]
+            continue
+        if table[j][i]==1:
+            dp[j][i]=dp[j-1][i]+1
+ans=max(H,W)
+for j in range(H-1):
+    ans=max(ans,get_rec(dp[j]))
+print(ans)
+
+class Solution:
+    def coinChange(self, coins: List[int], amount: int) -> int:
+        coins = sorted(coins)
+        dp = {}
+        def in_dict(val):
+            return val in dp.keys() and dp[val]
+        if not amount:
+            return 0
+        if coins[0] > amount:
+            return -1
+        for coin in coins:
+            dp[coin] = 1
+        for i in range (coins[0], min(amount, coins[-1]) + 1):
+            if i in dp.keys():
+                continue
+            available_coins = [coin for coin in coins if coin <= i]
+            possible_min_coins = [1 + dp[i-coin] for coin in available_coins if in_dict(i-coin)]
+            dp[i] = min(possible_min_coins) if possible_min_coins else 0
+        for i in range(coins[-1]+1, amount+1):
+            possible_min_coins = [1 + dp[i-coin] for coin in coins if in_dict(i-coin)]
+            dp[i] = min(possible_min_coins) if possible_min_coins else 0
+        return dp[amount] or -1
+
+n = int(input())
+t = [0, 0] + list(map(int, input().split()))
+a, b = [0] * (n + 1), [0] * (n + 1)
+a[1] = b[1] = -1
+    
+def f(s, a, b, l):
+    nonlocal t
+    l.reverse()
+    j, n = 0, len(l)
+    while True:
+        s += t[l[j]]
+        a[l[j]] = s
+        j += 1
+        if j == n: return
+        s += t[l[j]]
+        b[l[j]] = s
+        j += 1
+        if j == n: return
+
+def g(i, k):
+    nonlocal a, b
+    l = []
+    if k:
+        a[i] = -1
+        l.append(i)
+        i += t[i]
+    while True:
+        if i > n: return f(0, a, b, l)                
+        if b[i] > 0: return f(b[i], a, b, l)                
+        if b[i] == -1: return
+        b[i] = -1
+        l.append(i)
+        i -= t[i]
+        if i < 1: return f(0, b, a, l)
+
+n = int(input())
+edges = [[int(x) for x in input().split()] for i in range(n-1)]
+edges = sorted(edges)
+use_count = [0]+[int(input()) for i in range(n)]
+lo,hi = 0,10000
+def getpar(par,u):
+    if par[par[u]] == par[u]:
+        return par[u]
+    par[u] = getpar(par,par[u])
+    return par[u]
+def unite(par,sz,use,u,v):
+    u = getpar(par,u)
+    v = getpar(par,v)
+    par[u] = v
+    sz[v] += sz[u]
+    use[v] += use[u]
+def solve(fp):
+    par = [i for i in range(n+1)]
+    sz = [1 for i in range(n+1)]
+    use = [use_count[i] for i in range(n+1)]
+    for edge in edges:
+        if edge[2] < fp:
+            unite(par,sz,use,edge[0],edge[1])
+    total_use = sum(use_count)
+    for i in range(n+1):
+        p = getpar(par,i)
+        if(p == i):
+            if(total_use - use[p] < sz[p]):
+                return False
+    return True
+while lo < hi:
+    mid = (lo+hi+1)//2
+    if solve(mid):
+        lo = mid
+    else:
+        hi = mid-1
+print(lo)
+
+def cake(candles,debris):
+    ASCII = {'a': 97, 'b': 98, 'c': 99, 'd': 100, 'e': 101,
+             'f': 102, 'g': 103, 'h': 104, 'i': 105, 'j': 106,
+             'k': 107, 'l': 108, 'm': 109, 'n': 110, 'o': 111,
+             'p': 112, 'q': 113, 'r': 114, 's': 115, 't': 116,
+             'u': 117, 'v': 118, 'w': 119, 'x': 120, 'y': 121,
+             'z': 122}
+    number = {'a': 1, 'b': 2, 'c': 3, 'd': 4, 'e': 5,
+              'f': 6, 'g': 7, 'h': 8, 'i': 9, 'j': 10,
+              'k': 11, 'l': 12, 'm': 13, 'n': 14, 'o': 15,
+              'p': 16, 'q': 17, 'r': 18, 's': 19, 't': 20,
+
+# cook your dish here
+# cook your dish here
+for _ in range(int(input())):
+ n,d=map(int,input().split())
+ li=list(map(int,input().split()))
+ ini=li[0]
+ li.sort()
+ tvl=1
+ nidx=li.index(ini)
+ for i in range(n-1):
+  if li[i+1]-li[i]>d:
+   tvl=0
+   break
+ flag=0
+ if tvl:    
+  if(nidx!=0 or nidx!=n-1):
+   i=nidx
+   while(i<n-1):
+    if li[i+1]-li[i-1]>d:
+     tvl=0
+     break
+    else:
+     if(i==n-2):
+     
+      break
+     else:
+      if(li[i+2]-li[i]<=d):
+       i+=2
+      else:
+       tvl=0
+       break 
+   if not tvl:
+    i=nidx
+    while(i>0):
+     if li[i+1]-li[i-1]>d:
+      tvl=0
+      break
+     else:
+      if(i==1):
+       flag=1
+       break
+      else:
+       if(li[i]-li[i-2]<=d):
+        i-=2
+       else:
+        tvl=0
+        break
+    if((i==1 and flag) or i==0):
+     tvl=1
+ if(tvl==0):
+  print("NO")
+ else:
+  print("YES")
+
+from collections import deque
+'''
+We need to figure out basically for k numbers remaining what is the largest sum, assuming that the first of those is selected.
+'''
+class Solution:
+    def constrainedSubsetSum(self, nums: List[int], k: int) -> int:
+        numLength = len(nums)
+        maxSums = defaultdict(int)
+        maxSum = nums[0]##as that is definitely a lower bound on the maxSum, as that is obviously a possible sum. Be careful when you initialize mins and maxs
+        maxQueue = deque([0])##this will be used to compute the list of values of the maxSum for the previousk indices.
+        for i in range(numLength-1,-1,-1):
+            ithMax = max(nums[i],maxQueue[0]+nums[i])##be careful of index name.
+            maxSums[i] = ithMax
+            ##print(\"Max Queue before popping: \",maxQueue)
+            if len(maxQueue) == k:##be careful of variables
+                if maxSums[i+k] == maxQueue[0]:
+                    maxQueue.popleft()##this is needed to ensure that we don't have values that have expired.
+            while maxQueue and ithMax > maxQueue[-1]:##be sure of spelling and using right variables
+                maxQueue.pop()
+            maxQueue.append(ithMax)
+            ##print(\"Max Queue after popping: \",maxQueue)
+            maxSum = max(ithMax,maxSum)
+        return maxSum
+
+MOVES = ( (1,1),(-1,1),(1,-1),(-1,-1),(0,1),(1,0),(-1,0),(0,-1) )
+
+def find_empty(row, X):
+    for y,spot in enumerate(row):
+        if spot == 0:
+            yield (X,y)
+
+
+def populating_board(x,y, board):
+    board[x][y] += 1
+    pos = [(x,y)]
+
+    #HANDLING VERTICAL AND HORIZONTAL AND DIAGONALS
+    for dx,dy in MOVES:
+        c = 0
+        while True:
+            c += 1
+            xx = x+c*dx
+            yy = y+c*dy
+
+            if not (0<=xx<len(board) and 0<=yy<len(board)):
+                break
+
+            if (xx,yy) != (x,y):
+                board[xx][yy] += 1
+                pos.append((xx,yy))
+    
+    return pos
+
+
+def queens(position, size):
+    board = [[0]*size for i in range(size)]
+    y,x = ord(position[0])-97, size - (size==10 and not int(position[1]) and 10 or int(position[1]))
+    initial_X = x
+
+    #populating board with not possible Q positions
+    populating_board(x,y,board)
+    queens = [position]
+    
+    def dfs(counter, next_X):
+
+from collections import Counter
+
+
+a = int(input())
+while a!=0:
+
+ b = int(input())
+ mylist = list()
+ ev, od = 0, 0
+ for i in range(b):
+  c = int(input())
+
+  fla=0
+
+  for j in range(len(mylist)):
+
+
+   if c==mylist[j]:
+    print(ev,od)
+    fla=1
+    break
+  if fla==1:
+   continue
+
+  temp = list()
+  for j in range(len(mylist)):
+   if c != mylist[j]:
+
+    mylist.append(c^mylist[j])
+    r = c^mylist[j]
+    elem = mylist[j] ^ c
+    
+    if Counter(bin(elem)[2:])['1'] % 2 == 1:
+     od += 1
+    else:
+     ev += 1
+    mylist.append(r)
+  mylist = list(set(mylist))
+  mylist.append(c)
+
+
+  elem = mylist[len(mylist)-1]
+
+  if Counter(bin(elem)[2:])['1'] % 2 == 1:
+   od += 1
+  else:
+   ev += 1
+
+
+
+  print(ev,od)
+
+
+
+
+
+
+ a-=1
+
+#JMD
+#Nagendra Jha-4096
+
+ 
+import sys
+import math
+
+#import fractions
+#import numpy
+ 
+###File Operations###
+fileoperation=0
+if(fileoperation):
+    orig_stdout = sys.stdout
+    orig_stdin = sys.stdin
+    inputfile = open('W:/Competitive Programming/input.txt', 'r')
+    outputfile = open('W:/Competitive Programming/output.txt', 'w')
+    sys.stdin = inputfile
+    sys.stdout = outputfile
+
+###Defines...###
+mod=1000000007
+ 
+###FUF's...###
+def nospace(l):
+    ans=''.join(str(i) for i in l)
+    return ans
+ 
+ 
+ 
+##### Main ####
+t=int(input())
+for tt in range(t):
+    n=int(input())
+    ans=0
+    while(n>=10):
+        v=(n//10)
+        d=(v*10)
+        n-=d
+        ans+=d
+        n+=v
+    print(ans+n)
+    #n,k,s= map(int, sys.stdin.readline().split(' '))
+    #a=list(map(int,sys.stdin.readline().split(' ')))
+    
+    
+#####File Operations#####
+if(fileoperation):
+    sys.stdout = orig_stdout
+    sys.stdin = orig_stdin
+    inputfile.close()
+    outputfile.close()
+
+number_words = {'': 0, 'zero': 0, 'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6,
+        'seven': 7, 'eight': 8, 'nine': 9, 'ten': 10, 'eleven': 11, 'twelve': 12, 'thirteen': 13,
+        'fourteen': 14, 'fifteen': 15, 'sixteen': 16, 'seventeen': 17, 'eighteen': 18,
+        'nineteen': 19, 'twenty': 20,  'thirty': 30, 'forty': 40, 'fifty': 50, 'sixty': 60,
+        'seventy': 70, 'eighty': 80, 'ninety': 90, 'one million': 1000000}
+
+def parse_int(string):
+    string_words = string.split()
+    if 'thousand' in string_words:
+        parts = string.partition('thousand')
+        return parse_int(parts[0].strip()) * 1000 + parse_int(parts[2].strip())
+    elif 'hundred' in string_words:
+        parts = string.partition('hundred')
+        return parse_int(parts[0].strip()) * 100 + parse_int(parts[2].strip())
+    elif '-' in string:
+        parts = string.replace('and ', '').split('-')
+        return number_words[parts[0]] + number_words[parts[1]]
+    else:
+        return number_words[string.replace('and ', '')]
+
+# cook your dish here
+import sys
+import statistics 
+from statistics import mode
+readline = sys.stdin.readline
+try:
+  
+ INF = 10**18+3
+ N, M, K = map(int, readline().split())
+ Points = [tuple(map(int, readline().split())) for _ in range(K)]
+ ABC = [(p[1], p[3], abs(p[0] - p[2])) for p in Points]
+ ans = INF
+ l=[]
+ if K <= 10:
+  ans = INF
+  for m in range(1, M+1):
+   res = 0
+   for a, b, c in ABC:
+    res += min(2*abs(a-m) + 2*abs(b-m) + c, 2*abs(a-b) + 2*c)
+   ans = min(ans, res)
+  print(ans)
+ else:
+  def horiz():
+   ans=0
+ 
+   for a,c,x in ABC:
+     max1=0
+     lv=1
+     dist=[0]*M
+     yo=min(a,c)
+     y1=max(a,c)
+     if (yo-x//4)>1:
+      lv=yo-x//4
+     up=M
+     if (x//4+y1)<up:
+      up=x//4+y1
+     for j in range(lv,up+1):
+      if j < yo:
+
+'''
+n=int(input())
+a=list(map(int,input().split()))#a^b^b=a，b^b=0
+def lastcount(r):
+    nonlocal a
+    right=a[r]
+    left=a[r-1]
+    i=r
+    j=r-1
+    k=0
+    while j>=0:
+        k+=left==right
+        j-=2
+        i-=1
+        left=left^a[i]^a[j]^a[j+1]
+        right=right^a[i]
+    return k
+dp=0
+for i in range(n-1,0,-1):
+    dp+=lastcount(i)
+print(dp)
+'''
+n=int(input())
+a=list(map(int,input().split()))
+o={}
+e={}
+t=a[0]
+e[t]=1
+o[0]=1
+ans,i=0,1
+odd=True
+while i<n:
+    t^=a[i]
+    if odd:
+        ans+=o.get(t,0)
+        o[t]=o.get(t,0)+1
+    else:
+        ans+=e.get(t,0)
+        e[t]=e.get(t,0)+1
+    i+=1
+    odd=1-odd
+print(ans)
+
+#code
+t = int(input())
+c = 1
+while t>0:
+ inp = [int(i) for i in input().split(' ')]
+ m = inp[0]
+ n = inp[1]
+ inp = [int(i) for i in input().split(' ')]
+ rx = inp[0]
+ ry = inp[1]
+ path_len = int(input())
+ path = input()
+ 
+ # print(path)
+ posx = 0
+ posy = 0
+ for p in path:
+  if p == 'L':
+   posx -= 1
+  elif p == 'R':
+   posx += 1
+  elif p == 'U':
+   posy += 1
+  elif p == 'D':
+   posy -= 1
+ 
+ if posx > m or posx < 0 or posy > n or posy < 0:
+  print('Case ' + str(c) + ': ' + 'DANGER')
+ elif posx != rx or posy != ry:
+  print('Case ' + str(c) + ': ' + 'SOMEWHERE')
+ elif posx == rx and posy == ry:
+  print('Case ' + str(c) + ': ' + 'REACHED')
+ t -= 1
+ c += 1
+
+import sys
+
+def input(): return sys.stdin.readline().strip()
+def list2d(a, b, c): return [[c for j in range(b)] for i in range(a)]
+def list3d(a, b, c, d): return [[[d for k in range(c)] for j in range(b)] for i in range(a)]
+def list4d(a, b, c, d, e): return [[[[e for l in range(d)] for k in range(c)] for j in range(b)] for i in range(a)]
+def ceil(x, y=1): return int(-(-x // y))
+def INT(): return int(input())
+def MAP(): return list(map(int, input().split()))
+def LIST(N=None): return list(MAP()) if N is None else [INT() for i in range(N)]
+def Yes(): print('Yes')
+def No(): print('No')
+def YES(): print('YES')
+def NO(): print('NO')
+INF = 10**19
+MOD = 10**9 + 7
+EPS = 10**-10
+
+def RLE(data):
+    from itertools import groupby
+
+    return [(x, len(list(grp))) for x, grp in groupby(data)]
+
+
+def check(S, T):
+    A = [0] * N
+    for i in range(N):
+        if S[i] != T[i]:
+            A[i] = 1
+    
+    rle = RLE(A)
+    cnt = 0
+    for x, _ in rle:
+        if x:
+            cnt += 1
+    return cnt
+
+for _ in range(INT()):
+    N = INT()
+    S = input()
+
+    T1 = '01' * (N//2)
+    T2 = '10' * (N//2)
+
+    ans = min(check(S, T1), check(S, T2))
+    print(ans)
+
+class Solution:
+    def numOfSubarrays(self, arr: List[int]) -> int:
+        
+        N = len(arr)
+        if(N==0):
+            return 0
+        elif(N==1):
+            return abs(arr[0])%2
+        s = 0
+        tot = 0
+        ct_odd = 0
+        ct_even = 0
+        for i in range(N):
+            s += arr[i]
+            if(s%2==1):
+                tot += 1+ct_even
+                ct_odd += 1
+            else:
+                tot += ct_odd
+                ct_even += 1
+        return tot%(10**9+7)
+        
+        '''l1 = 0
+        l2 = 0
+        if(arr[0]%2):
+            l1 += 1
+        else:
+            l2 += 1
+        tot = 0
+        tot += l1
+        
+        for i in range(1,N):
+            l3 = 0
+            l4 = 0
+            if(arr[i]%2):
+                l3 = 1+l2
+                l4 = l1
+            else:
+                l3 = l1
+                l4 = 1+l2
+            l2 = l4
+            l1 = l3
+            tot += l1
+        return tot%(10**9+7)'''
+
+from bisect import bisect_right
+
+def next_higher(start_value, k):
+    d = {3: [162, 378, 756, 1161, 1206, 1611, 1989, 34992, 35208, 35388, 37332, 37548, 37728, 40104, 72972, 73152, 75312, 75492, 75708, 77652, 77832, 77868, 78048, 80208, 80388, 113256, 115596, 115812, 117972, 118152, 118368, 120312, 120492, 120708, 155916],
+         4: [198, 260, 276, 520, 536, 552, 796, 812, 1072, 1108, 1368, 1384, 1644, 1680, 1940, 1956, 2216, 2232, 2492, 10728, 10872, 79536, 109008, 110592, 140064, 193488],
+
+from math import gcd
+for _ in range(int(input())):
+    n,a,k,min_k,e = int(input()),[int(i) for i in input().split()],0,0,-1   
+    for j in range(n):
+     if(a[j] != -1):break            
+    for i in range(j,n):
+     if min_k==0:min_k,e = a[i],a[i]+1 
+     else:
+      if min_k < a[i]:min_k = a[i]                
+      if(a[i] == -1):pass
+      else:
+       if(a[i] == e):pass
+       else:
+        if( k == 0):k = e-a[i]
+        else:
+         new_k = e-a[i]
+         if(new_k < 0):k = -1
+         else:k = gcd(k,new_k)
+        if(k<min_k or k<0): k = -1; break
+      if k != 0 and a[i]!=-1: e = a[i]%k+1
+      else:e += 1             
+    if(k == -1):print("impossible")
+    elif k == 0 :print("inf")
+    else:print(k)
+
+class Solution:
+     def maxProduct(self, nums):
+         """
+         :type nums: List[int]
+         :rtype: int
+         """
+         def prod(nums):
+             #function to calculate product
+             prod = 1
+             for i in nums:
+                 prod*=i
+             return prod
+         def listsplit(ls1,index):
+             result = []
+             st = -1
+             for i in index:
+                 if i == 0:
+                     st = i
+                 else:
+                     result.append(ls1[st+1:i])
+                     st = i
+             if st<len(ls1)-1:
+                 result.append(ls1[st+1:])
+             return result
+         
+         #main starts here
+         if not nums:
+             return 0
+         if len(nums) == 1:
+             return nums[0]
+         #find zeros: if zeros are included the result would be zeros only
+         result=[]
+         if 0 in nums:
+             zeros = [i for i in range(len(nums)) if nums[i] ==0]
+             sublist = listsplit(nums,zeros)
+             result.append(0)
+         else:
+             sublist = [nums]
+         #find negative numbers. consider even or odd
+         sublist = [i for i in sublist if i]
+         
+         for i in sublist:
+             if prod(i) <0:
+                 #there is negative number in the list

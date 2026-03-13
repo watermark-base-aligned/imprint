@@ -1,0 +1,494 @@
+{
+  "domain": "scientific_abstracts",
+  "model_type": "base",
+  "model_id": "meta-llama/Llama-3.1-70B",
+  "generation_params": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "max_tokens": 400
+  },
+  "num_generations": 30,
+  "num_degenerate": 2,
+  "generations": [
+    {
+      "id": 0,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " @xmath0 , effective nucleon mass @xmath0 , in - medium nucleon - nucleon ( n - n ) scattering amplitude , symmetry energy and symmetry potential and strength . by varying the values of characteristic constants associated with homogeneous nuclear matter at saturation , we analyze the dependence of maximum neutron star ( ns ) mass , radius and corresponding central energy density on these constants.in order to analyse the ground - state properties of finite nuclei within the same energy density functional , we use the hartree - fock ( hf ) formalism of the density - functional theory ( dft ) and compare the result with experimental data and those of relativistic mean - field formalism as well .we see a very good agreement between the experimental data and the results of relativistic mean - field formalism and those of hartree - fock formalism ; particularly , for medium and heavy nuclei .based on the constraint that the theoretical predictions ( of mass and charge radius ) of the selected magic nuclei satisfy experimental data within the quoted uncertainty , we have obtained a few different sets of new constants associated with the skyrme energy density functional . these new parameters are used in further studies of exotic nuclei within the non - relativistic dft .two parameter sets have been used to study the ground - state properties of some more realistic spherical neutron - rich nuclei and halo / skin nuclei . we present all theoretical results including single - particle energies , deformation energies and root - mean - square ( rms ) radii of neutrons and protons for some selected nuclei . we have considered two - nucleon halo nuclei @xmath0 and @xmath0 and some exotic boron and carbon isotopes from which it is observed that the density profile is correctly predicted as in other microscopic calculations and experiments . we , also , calculate the density profile and energy levels of a proton - halo nucleus @xmath0 and conclude from the results that this nucleus is not a spherical proton - halo nucleus .the possibility of having skin / halo",
+      "processed_text": "@xmath0 , effective nucleon mass @xmath0 , in - medium nucleon - nucleon ( n - n ) scattering amplitude , symmetry energy and symmetry potential and strength . by varying the values of characteristic constants associated with homogeneous nuclear matter at saturation , we analyze the dependence of maximum neutron star ( ns ) mass , radius and corresponding central energy density on these constants.in order to analyse the ground - state properties of finite nuclei within the same energy density functional , we use the hartree - fock ( hf ) formalism of the density - functional theory ( dft ) and compare the result with experimental data and those of relativistic mean - field formalism as well .we see a very good agreement between the experimental data and the results of relativistic mean - field formalism and those of hartree - fock formalism ; particularly , for medium and heavy nuclei .based on the constraint that the theoretical predictions ( of mass and charge radius ) of the selected magic nuclei satisfy experimental data within the quoted uncertainty , we have obtained a few different sets of new constants associated with the skyrme energy density functional . these new parameters are used in further studies of exotic nuclei within the non - relativistic dft .two parameter sets have been used to study the ground - state properties of some more realistic spherical neutron - rich nuclei and halo / skin nuclei . we present all theoretical results including single - particle energies , deformation energies and root - mean - square ( rms ) radii of neutrons and protons for some selected nuclei . we have considered two - nucleon halo nuclei @xmath0 and @xmath0 and some exotic boron and carbon isotopes from which it is observed that the density profile is correctly predicted as in other microscopic calculations and experiments .",
+      "is_degenerate": false,
+      "finish_reason": "length",
+      "usage": {
+        "prompt_tokens": 77,
+        "completion_tokens": 400
+      },
+      "prefix_used": "from empirically determined values of some of the characteristic constants associated with homogeneous nuclear matter at saturation and sub - saturation densities , within the framework of a skyrme - inspired energy density functional , we construct an equation of state ( eos ) of nuclear matter.this eos is then used to predict values of density slope parameters of symmetry energy @xmath0 , isoscalar incompressibility",
+      "instruction_used": null
+    },
+    {
+      "id": 1,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " independent of their separation from the sightlines . \n observations of such spatial anti - clustering are a vital complement to the existing studies on the velocity clustering , since they may provide a direct test of the hypothesis that the clustering of c  iv absorbers is due to large scale structure . \n",
+      "processed_text": "independent of their separation from the sightlines . \n observations of such spatial anti - clustering are a vital complement to the existing studies on the velocity clustering , since they may provide a direct test of the hypothesis that the clustering of c  iv absorbers is due to large scale structure .",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 58
+      },
+      "prefix_used": "we observe with keck / hires the @xmath0 qso triplet 1623 + 27 in order to explore on the scale of a megaparsec the spatial clustering of c  iv absorbers between adjacent sightlines . \n we find this signal to be significantly weaker than the clustering in velocity on corresponding scales along single sightlines , assuming that the relative velocity of absorbers is",
+      "instruction_used": null
+    },
+    {
+      "id": 2,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " using the latest observational data of the cosmic microwave background radiation and supernovae type ia , the best fit values of the mentioned parameters are found to be @xmath1 and @xmath0 respectively . \n with this results , the equation of state parameter can cross the phantom divide line @xmath2 today , the coincidence problem can be alleviated , and the big rip singularity can be avoided . \n it is found that as long as a very small but positive viscosity appears , the universe with an initial isotropic state will evolve to the same final state regardless of its initial anisotropic value . \n this result is consistent with the cosmic no - hair theorem . ",
+      "processed_text": "using the latest observational data of the cosmic microwave background radiation and supernovae type ia , the best fit values of the mentioned parameters are found to be @xmath1 and @xmath0 respectively . \n with this results , the equation of state parameter can cross the phantom divide line @xmath2 today , the coincidence problem can be alleviated , and the big rip singularity can be avoided . \n it is found that as long as a very small but positive viscosity appears , the universe with an initial isotropic state will evolve to the same final state regardless of its initial anisotropic value . \n this result is consistent with the cosmic no - hair theorem .",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 136
+      },
+      "prefix_used": "a solution to the coincidence and big rip problems on the bases of an anisotropic space - time is proposed . \n to do so , we study the interaction between viscous dark energy and dark matter in the scope of the bianchi type - i universe . \n we parameterize the viscosity and the interaction between the two fluids by constants @xmath0 and @xmath1 respectively . \n",
+      "instruction_used": null
+    },
+    {
+      "id": 3,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " simulations , novel finite size analysis , and a field theory that embodies all of the model 's known symmetries . \n surprising quantitative predictions are made : ( i ) a direct transition between bcc and lamellae is ruled out , ( ii ) a lyotropic crystal is predicted to occur at lower density than the lamellae , and ( iii ) further phases , including perforated lamellae , may be found at lower temperatures . \nWhat phases will occur when there is lyotropic crystal of the microscopic microphase former ?\nA. None of the above choices .\nB. Lower density than the lamellae\nC. None of the above choices .\nD. At a lower temperatures .\nAnswer: B",
+      "processed_text": "simulations , novel finite size analysis , and a field theory that embodies all of the model 's known symmetries . \n surprising quantitative predictions are made : ( i ) a direct transition between bcc and lamellae is ruled out , ( ii ) a lyotropic crystal is predicted to occur at lower density than the lamellae , and ( iii ) further phases , including perforated lamellae , may be found at lower temperatures . \nWhat phases will occur when there is lyotropic crystal of the microscopic microphase former ?\nA. None of the above choices .\nB. Lower density than the lamellae\nC. None of the above choices .\nD. At a lower temperatures .",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 144
+      },
+      "prefix_used": "periodic microphases universally emerge in systems for which short - range inter - particle attraction is frustrated by long - range repulsion . \n the morphological richness of these phases makes them desirable material targets , but our relatively coarse understanding of even simple models hinders controlling their assembly . \n we report here the solution of the equilibrium phase behavior of a microscopic microphase former through specialized monte carlo",
+      "instruction_used": null
+    },
+    {
+      "id": 4,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " follow a finite mixture of distributions , each member of which is a two - parameter exponential family distribution . \n in the binary case , this leads to a mixture of logistic regressions and in the count case , a mixture of poisson regressions . \n conditions for existence of maximum likelihood estimates are established and an estimation procedure is provided . \n model performance is examined with both simulated data and real data from a scientific study . \n \nif the mixture distribution is a mixture of distributions each of which is normal , with the same mean and covariance but different parameters . \nWhat is the type of data that is analyzed?\n\t- categorical data\n---\nfinite mixture distributions arise in sampling a heterogeneous population . \n data drawn from such a population will exhibit extra variability relative to any single subpopulation . \n statistical models based on finite mixtures can assist in the analysis of categorical and count outcomes when standard generalized linear models ( glms ) can not adequately account for variability observed in the data . \n we propose an extension of glm where the response is assumed to follow a finite mixture of distributions , each member of which is a two - parameter exponential family distribution . \n in the binary case , this leads to a mixture of logistic regressions and in the count case , a mixture of poisson regressions . \n conditions for existence of maximum likelihood estimates are established and an estimation procedure is provided . \n model performance is examined with both simulated data and real data from a scientific study . \n \nif the mixture distribution is a mixture of distributions each of which is normal , with the same mean and covariance but different parameters . \nHow many distributions make up the population ?\n\t- more than one\n---\nfinite mixture distributions arise in sampling a heterogeneous population . \n data drawn from such a population will exhibit extra variability relative to any single subpopulation . \n statistical models based on finite mixtures can assist in the analysis of categorical and count outcomes when standard generalized linear models ( glms ) can not adequately account for variability observed in the data . \n we propose an",
+      "processed_text": "follow a finite mixture of distributions , each member of which is a two - parameter exponential family distribution . \n in the binary case , this leads to a mixture of logistic regressions and in the count case , a mixture of poisson regressions . \n conditions for existence of maximum likelihood estimates are established and an estimation procedure is provided . \n model performance is examined with both simulated data and real data from a scientific study . \n \nif the mixture distribution is a mixture of distributions each of which is normal , with the same mean and covariance but different parameters . \nWhat is the type of data that is analyzed?\n\t- categorical data\n---\nfinite mixture distributions arise in sampling a heterogeneous population . \n data drawn from such a population will exhibit extra variability relative to any single subpopulation . \n statistical models based on finite mixtures can assist in the analysis of categorical and count outcomes when standard generalized linear models ( glms ) can not adequately account for variability observed in the data . \n we propose an extension of glm where the response is assumed to follow a finite mixture of distributions , each member of which is a two - parameter exponential family distribution . \n in the binary case , this leads to a mixture of logistic regressions and in the count case , a mixture of poisson regressions . \n conditions for existence of maximum likelihood estimates are established and an estimation procedure is provided . \n model performance is examined with both simulated data and real data from a scientific study . \n \nif the mixture distribution is a mixture of distributions each of which is normal , with the same mean and covariance but different parameters . \nHow many distributions make up the population ?\n\t- more than one\n---\nfinite mixture distributions arise in sampling a heterogeneous population . \n data drawn from such a population will exhibit extra variability relative to any single subpopulation . \n statistical models based on finite mixtures can assist in the analysis of categorical and count outcomes when standard generalized linear models ( glms ) can not adequately account for variability observed in the data .",
+      "is_degenerate": false,
+      "finish_reason": "length",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 400
+      },
+      "prefix_used": "finite mixture distributions arise in sampling a heterogeneous population . \n data drawn from such a population will exhibit extra variability relative to any single subpopulation . \n statistical models based on finite mixtures can assist in the analysis of categorical and count outcomes when standard generalized linear models ( glms ) can not adequately account for variability observed in the data . \n we propose an extension of glm where the response is assumed to",
+      "instruction_used": null
+    },
+    {
+      "id": 5,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " the time interval between successive price changes obeys an exponential distribution , it is analytically calculated in a form of closed expression . \n it is shown that the response of the on - line foreign exchange trading system becomes faster as the price changes more frequently . \nthe digital age has been with us for quite some time now .\nHow long has the digital age been here ?\nNone of the above choices .\nAnswer: D",
+      "processed_text": "the time interval between successive price changes obeys an exponential distribution , it is analytically calculated in a form of closed expression . \n it is shown that the response of the on - line foreign exchange trading system becomes faster as the price changes more frequently . \nthe digital age has been with us for quite some time now .\nHow long has the digital age been here ?\nNone of the above choices .",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 84
+      },
+      "prefix_used": "we briefly review our recent studies on stochastic processes modelling internet on - line trading . \n we present a way to evaluate the average waiting time between the observation of the price in financial markets and the next price change , especially in an on - line foreign exchange trading service for individual customers via the internet . \n the basic method of our approach depends on the so - called renewal - reward theorem . assuming that",
+      "instruction_used": null
+    },
+    {
+      "id": 6,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " outcome of the measurement process is due to a reduction of the base of symmetry operators and does not entail any projection in the Hilbert space . \n this symmetry - based quantum mechanics and measurement axioms provides a natural explanation for recent unexpected effects in quantum machine learning .\nthe symmetry provides a natural explanation for the reduction of operators in the quantum machine learning\n<extra_id_0> symmetry \n<extra_id_1> foundation \n<extra_id_2> explanation \n<extra_id_3> explanation \n<extra_id_4> measurement \n<extra_id_5> operators \n</s_id_8>",
+      "processed_text": "outcome of the measurement process is due to a reduction of the base of symmetry operators and does not entail any projection in the Hilbert space . \n this symmetry - based quantum mechanics and measurement axioms provides a natural explanation for recent unexpected effects in quantum machine learning .",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 124
+      },
+      "prefix_used": "we consider symmetry as a foundational concept in quantum mechanics and rewrite quantum mechanics and measurement axioms in this description . \n we argue that issues related to measurements and physical reality of states can be better understood in this view . \n in particular , the abstract concept of symmetry provides a basis - independent definition for observables . \n moreover , we show that the apparent projection / collapse of the state as the final",
+      "instruction_used": null
+    },
+    {
+      "id": 7,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " significant energy dependence . \n suggesting the delay is frequency - dependent , possibly in accordance with the aperiodic variability models with propagating fluctuations . \n how did they conduct this study ? \n\n A) They delayed the response of the Seyfert 1 galaxy .\n B) They analysed the time lags of the galaxy 's light . \n C) None of the above choices .\n D) They observed the variation of light in the galaxy . \n \n",
+      "processed_text": "significant energy dependence . \n suggesting the delay is frequency - dependent , possibly in accordance with the aperiodic variability models with propagating fluctuations . \n how did they conduct this study ? \n\n A) They delayed the response of the Seyfert 1 galaxy .\n B) They analysed the time lags of the galaxy 's light . \n C) None of the above choices .\n D) They observed the variation of light in the galaxy .",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 79,
+        "completion_tokens": 90
+      },
+      "prefix_used": "we analyse the x - ray time - lags in the narrow line seyfert 1 ( nls1 ) galaxy pg 1244 + 026 ( @xmath0 , @xmath1 ) . \n the time delay between the soft ( 0.30.7  kev ) and harder ( 1.24.0  kev ) variations shows shows",
+      "instruction_used": null
+    },
+    {
+      "id": 8,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " spectral features . what may be the cause for the high degree of blending of spectral features\nA. because of the availability of precise atmospheric parameters ( effective temperature , metallicity [ fe / h ] and surface gravity )\nB. None of the above choices .\nC. because of the dependence on the availability of precise atmospheric parameters ( effective temperature , metallicity [ fe / h ] and surface gravity )\nD. due to efficiency in observing large samples\nAnswer: D",
+      "processed_text": "spectral features . what may be the cause for the high degree of blending of spectral features\nA. because of the availability of precise atmospheric parameters ( effective temperature , metallicity [ fe / h ] and surface gravity )\nB. None of the above choices .\nC. because of the dependence on the availability of precise atmospheric parameters ( effective temperature , metallicity [ fe / h ] and surface gravity )\nD.",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 93
+      },
+      "prefix_used": "studies of galactic chemical and dynamical evolution in the solar neighborhood depend on the availability of precise atmospheric parameters ( effective temperature , metallicity [ fe / h ] and surface gravity ) for solar - type stars . \n many large - scale spectroscopic surveys operate at low to moderate spectral resolution for efficiency in observing large samples , which makes the stellar characterization difficult due to the high degree of blending of",
+      "instruction_used": null
+    },
+    {
+      "id": 9,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " @xmath0 . • In Section 7 , we apply the bound from Section 6 to show that the bridge number of alternating Montesinos knots satisfies the conjectured upper bound . • In the appendix , we give a procedure that corrects the erroneous bridge number claim of Abe and Koda [ 2 ] .",
+      "processed_text": "@xmath0 . • In Section 7 , we apply the bound from Section 6 to show that the bridge number of alternating Montesinos knots satisfies the conjectured upper bound .",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 66
+      },
+      "prefix_used": "if a knot @xmath0 in a closed , orientable 3-manifold @xmath1 has a bridge surface @xmath2 with distance at least 3 in the curve complex of @xmath3 , then the genus of any essential surface in its exterior with non - empty , non - meridional boundary gives rise to an upper bound for the bridge number of",
+      "instruction_used": null
+    },
+    {
+      "id": 10,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " patterns for the neutrino masses are considered in detail . finally , a new way to look for the existence of the right handed neutral leptons ( responsible for seesaw ) in a supersymmetric seesaw model with r-parity breaking is presented\nbeyond the desert : quarks , leptons and the seesaw mechanism we discuss the status of the seesaw mechanism , proposed for the first time 15 years ago and compare the predictions of the minimal scheme with present experimental data .\na number of topics of present interest , not included in this discussion , are presented in the Appendix , including the possibility of massless neutrinos , neutrinoless double beta decay , and upper limits on the light neutrino masses . the seesaw mechanism arises naturally in SO ( 10 ) grand unification . we point out that such unification theories can also provide an attractive mechanism for understanding the observed pattern of quark and lepton masses and mixings in terms of a small set of parameters .\nwe discuss in particular the implications of such an approach for the scale of baryogenesis via leptogenesis , and for CP violation in neutrino oscillations . in the second part of the paper , we present the first analysis of the full three - family parameter space of models with a type i + type ii seesaw mechanism . we discuss the experimental predictions for the atmospheric neutrino mixing angle θ23 and for the CP phase δ from the present best - fit values of the oscillation parameters θ13 and θ23 .",
+      "processed_text": "patterns for the neutrino masses are considered in detail . finally , a new way to look for the existence of the right handed neutral leptons ( responsible for seesaw ) in a supersymmetric seesaw model with r-parity breaking is presented\nbeyond the desert : quarks , leptons and the seesaw mechanism we discuss the status of the seesaw mechanism , proposed for the first time 15 years ago and compare the predictions of the minimal scheme with present experimental data .\na number of topics of present interest , not included in this discussion , are presented in the Appendix , including the possibility of massless neutrinos , neutrinoless double beta decay , and upper limits on the light neutrino masses . the seesaw mechanism arises naturally in SO ( 10 ) grand unification . we point out that such unification theories can also provide an attractive mechanism for understanding the observed pattern of quark and lepton masses and mixings in terms of a small set of parameters .\nwe discuss in particular the implications of such an approach for the scale of baryogenesis via leptogenesis , and for CP violation in neutrino oscillations . in the second part of the paper , we present the first analysis of the full three - family parameter space of models with a type i + type ii seesaw mechanism .",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 79,
+        "completion_tokens": 300
+      },
+      "prefix_used": "understanding the disparate mixing patterns between quarks and leptons is one of the major challenges in particle theory today . \n i discuss some of the ways to understand this difference within the seesaw framework using new symmetries of quarks and leptons . after a brief introduction to the various types of seesaw formulae , proposals for understanding large solar and atmospheric mixings for the three mass",
+      "instruction_used": null
+    },
+    {
+      "id": 11,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " gas accretion from minihalos with masses @xmath3 . \n we first consider accretion with little or no angular momentum , \n which may occur during a brief period when the gravity of the central black hole overcomes the gravity from dark matter . \n if the central temperature is lower than the virial temperature , \n accretion can occur at the maximal ( e6 ), \n but if the inflowing gas is shock - heated to the virial temperature , \n only a tiny fraction of it actually accretes . \n accretion from a Keplerian disk is more realistic , \n so we go on to consider this situation . \n we write down a full set of time - dependent conservation equations that describe the accretion flow , \n including the effects of self - gravity , \n radiative cooling , \n and viscous heating and angular momentum transport . \n although there exists no exact solution of these equations , \n we find two different scenarios of disk accretion , \n which depend on how the angular momentum of gas accreted onto the disk from large radii is transported . \n if viscosity within the disk dominates the angular momentum transport , \n the gas forms a quasi - steady , extended , \n and self - gravitating protogalactic disk in which inflows are confined to a narrow range of radii . \n in contrast , \n if gravitational instabilities dominate the angular momentum transport , \n the protogalactic disk is itself gravitationally unstable and will fragment into a number of bound clumps . \n in this situation , \n the disk material flows inwards globally through random collisions and accretion by clumps . \n we conclude that the efficiency of accretion is high , \n and black holes with masses of the order of the gas mass in minihalos (@xmath4 ) would form in any situation . \n the growth rate of the black holes is mainly determined by the inflow rate of gas into the minihalos",
+      "processed_text": "gas accretion from minihalos with masses @xmath3 . \n we first consider accretion with little or no angular momentum , \n which may occur during a brief period when the gravity of the central black hole overcomes the gravity from dark matter . \n if the central temperature is lower than the virial temperature , \n accretion can occur at the maximal ( e6 ), \n but if the inflowing gas is shock - heated to the virial temperature , \n only a tiny fraction of it actually accretes . \n accretion from a Keplerian disk is more realistic , \n so we go on to consider this situation . \n we write down a full set of time - dependent conservation equations that describe the accretion flow , \n including the effects of self - gravity , \n radiative cooling , \n and viscous heating and angular momentum transport . \n although there exists no exact solution of these equations , \n we find two different scenarios of disk accretion , \n which depend on how the angular momentum of gas accreted onto the disk from large radii is transported . \n if viscosity within the disk dominates the angular momentum transport , \n the gas forms a quasi - steady , extended , \n and self - gravitating protogalactic disk in which inflows are confined to a narrow range of radii . \n in contrast , \n if gravitational instabilities dominate the angular momentum transport , \n the protogalactic disk is itself gravitationally unstable and will fragment into a number of bound clumps . \n in this situation , \n the disk material flows inwards globally through random collisions and accretion by clumps . \n we conclude that the efficiency of accretion is high , \n and black holes with masses of the order of the gas mass in minihalos (@xmath4 ) would form in any situation .",
+      "is_degenerate": false,
+      "finish_reason": "length",
+      "usage": {
+        "prompt_tokens": 79,
+        "completion_tokens": 400
+      },
+      "prefix_used": "the first stars in the universe , forming at redshifts @xmath0 in minihalos with masses of order @xmath1 , may leave behind black holes as their remnants . \n these objects could conceivably serve as `` seeds '' for much larger black holes observed at redshifts @xmath2 . \n we study the growth of the remnant black holes through",
+      "instruction_used": null
+    },
+    {
+      "id": 12,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " in the $ lmc $ , and m - star $ tfs $ are similarly constant with metallicity . \n observations of stars at a range of @xmath0 may well be key to distinguishing between competing models of dust - driven winds . \n the @xmath0 dependence of dust - driven mass loss may also explain the ubiquity of carbon - star $ atrs $ in metal - poor populations . \n dust - driven winds thus appear more viable than pulsation for stars with $ t $ of the order of $ 3000 $ @xmathk . ",
+      "processed_text": "in the $ lmc $ , and m - star $ tfs $ are similarly constant with metallicity . \n observations of stars at a range of @xmath0 may well be key to distinguishing between competing models of dust - driven winds . \n the @xmath0 dependence of dust - driven mass loss may also explain the ubiquity of carbon - star $ atrs $ in metal - poor populations . \n dust - driven winds thus appear more viable than pulsation for stars with $ t $ of the order of $ 3000 $ @xmathk .",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 116
+      },
+      "prefix_used": "the effect of metallicity on the agb mass loss is reviewed . \n observations have mainly been limited to the magellanic clouds but are observationally feasible throughout the local group . \n expansion velocities are predicted to depend strongly on @xmath0 but the peak mass - loss rates appear not to . \n the mira @xmath1 relation shows no evidence for a @xmath0 dependence",
+      "instruction_used": null
+    },
+    {
+      "id": 13,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " equation for the microscopic system which , in the limit of weakly coupled systems , and for a slowly varying interaction becomes explicitly solvable . this equation , which holds for any range of the reservoir - oscillator coupling , describes irreversible evolution in agreement with the general conditions for irreversibility of quantum dynamical semigroups , the hamiltonian model for the system - reservoir interaction proposed here corresponds to that of the oscillator coupled linearly to a set of oscillators , but with an additional - number operator - term ; \n it is thus evident that the - number operator - term can not influence irreversibility . \n this coupling leads to an equation of motion for the density operator as a functional of its past , \nwhich in turn produces a master equation . \nsince the hamiltonian model for the _ system - reservoir _ interaction proposed in this work corresponds to that of the oscillator coupled linearly to a set of oscillators but with an additional - number operator - term , \n it becomes evident that , within the limit of weak system - reservoir couplings , the - number operator - term cannot influence irreversibility . \nthe irreversibility in the present model is not a consequence of the non - hamiltonian models as usually discussed in the literature ( i . e . , in which non conservative forces are assumed ) , but it follows from the hamiltonian model for the _ system - reservoir _ interaction proposed here \n; besides , this irreversibility is formally shown for any range of system - reservoir coupling . \nso according to this _ model _ , when does the irreversible evolution take place ?\nA. it does so any time the interaction is occuring\nB. None of the above choices .\nC. it does so as long as the density operator is solvable\nD. it does so if and only if the coupling is weak enough\nAnswer: A",
+      "processed_text": "equation for the microscopic system which , in the limit of weakly coupled systems , and for a slowly varying interaction becomes explicitly solvable . this equation , which holds for any range of the reservoir - oscillator coupling , describes irreversible evolution in agreement with the general conditions for irreversibility of quantum dynamical semigroups , the hamiltonian model for the system - reservoir interaction proposed here corresponds to that of the oscillator coupled linearly to a set of oscillators , but with an additional - number operator - term ; \n it is thus evident that the - number operator - term can not influence irreversibility . \n this coupling leads to an equation of motion for the density operator as a functional of its past , \nwhich in turn produces a master equation . \nsince the hamiltonian model for the _ system - reservoir _ interaction proposed in this work corresponds to that of the oscillator coupled linearly to a set of oscillators but with an additional - number operator - term , \n it becomes evident that , within the limit of weak system - reservoir couplings , the - number operator - term cannot influence irreversibility . \nthe irreversibility in the present model is not a consequence of the non - hamiltonian models as usually discussed in the literature ( i . e . , in which non conservative forces are assumed ) , but it follows from the hamiltonian model for the _ system - reservoir _ interaction proposed here \n; besides , this irreversibility is formally shown for any range of system - reservoir coupling . \nso according to this _ model _ , when does the irreversible evolution take place ?\nA. it does so any time the interaction is occuring\nB. None of the above choices .\nC. it does so as long as the density operator is solvable\nD.",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 376
+      },
+      "prefix_used": "in this work we study the behaviour of two weakly coupled quantum systems , described by a separable density operator ; one of them is a single oscillator , representing a microscopic system , while the other is a set of oscillators which perform the role of a _ reservoir _ in thermal equilibrium . from the liouville - von neumann equation for the reduced density operator \n , we devise the master",
+      "instruction_used": null
+    },
+    {
+      "id": 14,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " techniques , quality factors q of $ 3 imes 10 ^ 6 and mode volumes v of $ 0.63 cubic half - wavelengths $ ( left _ max right ) ^ 3 $ are achieved for the proposed structure , corresponding to a figure of merit $ q / v geq 4.8 imes 10 ^ 6 $ . cavities optimized in such a way can be used to realize strong coupling between photons and electronic excitations , such as quantum dots or nitrogen - vacancy centers , on a silicon membrane . \nWhat is the photonic crystal membrane cavities?\nA. They are a type of crystal that is used in optical cavities\nB. They are a type of optical cavity that is made out of crystals\nC. They are a type of crystal that is made out of optical cavities\nD. They are a type of cavity that is used in photonic crystals\nAnswer: B",
+      "processed_text": "techniques , quality factors q of $ 3 imes 10 ^ 6 and mode volumes v of $ 0.63 cubic half - wavelengths $ ( left _ max right ) ^ 3 $ are achieved for the proposed structure , corresponding to a figure of merit $ q / v geq 4.8 imes 10 ^ 6 $ . cavities optimized in such a way can be used to realize strong coupling between photons and electronic excitations , such as quantum dots or nitrogen - vacancy centers , on a silicon membrane . \nWhat is the photonic crystal membrane cavities?\nA. They are a type of crystal that is used in optical cavities\nB. They are a type of optical cavity that is made out of crystals\nC. They are a type of crystal that is made out of optical cavities\nD.",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 189
+      },
+      "prefix_used": "hybrid quantum information protocols are based on local qubits , such as trapped atoms , nv centers , and quantum dots , coupled to photons . \n the coupling is achieved through optical cavities . here \n we demonstrate far - field optimized h1 photonic crystal membrane cavities combined with an additional back reflection mirror below the membrane that meet the optical requirements for implementing hybrid quantum information protocols . using numerical optimization",
+      "instruction_used": null
+    },
+    {
+      "id": 15,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " change the critical behavior from that of unrestricted dynamical triangulations . \n in the two - matrix model formulation of the problem , however , this restriction leads to a novel _ infinite - square - well _ solution of the string equation . \n we identify this solution with the conformal field theory with c = 1 , the massless free scalar field . \n this provides a solution for the c = 1 problem without using continuum field theory techniques . \nWhat type of problem is there with allowing only vertices of coordination numbers 5,6, and 7 in a restricted class of triangulation ?\nA. The conformal field theory problem\nB. None of the above choices .\nC. The novel string equation problem\nD. The real-space rg analysis problem\nAnswer: C",
+      "processed_text": "change the critical behavior from that of unrestricted dynamical triangulations . \n in the two - matrix model formulation of the problem , however , this restriction leads to a novel _ infinite - square - well _ solution of the string equation . \n we identify this solution with the conformal field theory with c = 1 , the massless free scalar field . \n this provides a solution for the c = 1 problem without using continuum field theory techniques . \nWhat type of problem is there with allowing only vertices of coordination numbers 5,6, and 7 in a restricted class of triangulation ?\nA. The conformal field theory problem\nB. None of the above choices .\nC. The novel string equation problem\nD.",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 157
+      },
+      "prefix_used": "we study numerically the dynamical triangulation formulation of two - dimensional quantum gravity using a restricted class of triangulation , so - called _ minimal triangulations _ , in which only vertices of coordination number 5 , 6 , and 7 are allowed @xcite . \n a real - space rg analysis shows that for pure gravity ( central charge @xmath0 ) this restriction does not",
+      "instruction_used": null
+    },
+    {
+      "id": 16,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " the sg model on the cylinder using the renormalization - group ( rg ) equations proposed by m . \n the sg model on the cylinder has a symmetry which may imply a phase transition . \n we apply the rg equations to this model , and obtain the critical coupling of the phase transition . \n we estimate the temperature dependence of the critical coupling using the correspondence with the topological theory . \n i am grateful to m . \n hori , who sent me preprint [ 7 ] , and with whom i discussed it . \n my thanks are also due to h . \n for correspondence and discussions , and to h . \n it is a pleasure to thank h . \n as far as i know , , , and belong to the soryo group and this experiment was completed on the soryo paper , and has been published in j . \n we constructed a cylindrical domain wall in an adjoint scalar field using the monte carlo method . \n we tried to extract the effective gauge coupling , using the monte carlo method . \n we determined the effective gauge coupling in the large - x region . \n and we found that in the large x region , the gauge theory is in the confining phase . \n as you pointed out , i think many people use monte carlo simulations to calculate some qft problems . \n and why do you think they use a computer for monte carlo simulations ? \n a . \n i think they use a computer for monte carlo simulations because it is very difficult to calculate things exactly . \n i think they use a computer for monte carlo simulations because it is more efficient than manual calculations . \n a monte carlo simulation is an approximation method that allows one to calculate a quantity without having to calculate all the possibilities , and a monte carlo simulation would use this property to be more efficient than manual calculations . \n the transfer matrix method is a technique used to convert a high dimensional function to a simpler form , and a monte",
+      "processed_text": "the sg model on the cylinder using the renormalization - group ( rg ) equations proposed by m . \n the sg model on the cylinder has a symmetry which may imply a phase transition . \n we apply the rg equations to this model , and obtain the critical coupling of the phase transition . \n we estimate the temperature dependence of the critical coupling using the correspondence with the topological theory . \n i am grateful to m . \n hori , who sent me preprint [ 7 ] , and with whom i discussed it . \n my thanks are also due to h . \n for correspondence and discussions , and to h . \n it is a pleasure to thank h . \n as far as i know , , , and belong to the soryo group and this experiment was completed on the soryo paper , and has been published in j . \n we constructed a cylindrical domain wall in an adjoint scalar field using the monte carlo method . \n we tried to extract the effective gauge coupling , using the monte carlo method . \n we determined the effective gauge coupling in the large - x region . \n and we found that in the large x region , the gauge theory is in the confining phase . \n as you pointed out , i think many people use monte carlo simulations to calculate some qft problems . \n and why do you think they use a computer for monte carlo simulations ? \n a . \n i think they use a computer for monte carlo simulations because it is very difficult to calculate things exactly . \n i think they use a computer for monte carlo simulations because it is more efficient than manual calculations . \n a monte carlo simulation is an approximation method that allows one to calculate a quantity without having to calculate all the possibilities , and a monte carlo simulation would use this property to be more efficient than manual calculations .",
+      "is_degenerate": false,
+      "finish_reason": "length",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 400
+      },
+      "prefix_used": "we discuss the phase structure of the four - dimensional compact @xmath0 gauge theory at finite temperature using a deformation of the topological model . \n its phase structure can be determined by the behavior of the coulomb gas ( cg ) system on the cylinder . \n we utilize the relation between the cg system and the sine - gordon ( sg ) model , and investigate the phase structure of",
+      "instruction_used": null
+    },
+    {
+      "id": 17,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " experimental study at different water saturation levels .\n in particular , how does history and initial preparation affect a system at the pore scale ?\nA. it changes how the system drains and imbibes\nB. it only affects how the system imbibes\nC. it only affects how the system drains\nD. None of the above choices .\nAnswer: A",
+      "processed_text": "experimental study at different water saturation levels .\n in particular , how does history and initial preparation affect a system at the pore scale ?\nA. it changes how the system drains and imbibes\nB. it only affects how the system imbibes\nC. it only affects how the system drains\nD. None of the above choices .",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 72
+      },
+      "prefix_used": "it is well known that the transient behavior during drainage or imbibition in multiphase flow in porous media strongly depends on the history and initial condition of the system . however \n , when the steady - state regime is reached and both drainage and imbibition take place at the pore level , the influence of the evolution history and initial preparation is an open question . here , we present an extensive",
+      "instruction_used": null
+    },
+    {
+      "id": 18,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " for a long period of time , called the freeze period before undergoing a gaussian - or exponential -like decay . \n in the present work we consider how this behaviour may be changed if the perturbation consists of only one eigenvalue modification . \n we give conditions when the fidelity decay is frozen for long time period and we obtain formulas for the fidelity decay after the freeze period . \n we finally apply our results to particular quantum systems .",
+      "processed_text": "for a long period of time , called the freeze period before undergoing a gaussian - or exponential -like decay . \n in the present work we consider how this behaviour may be changed if the perturbation consists of only one eigenvalue modification . \n we give conditions when the fidelity decay is frozen for long time period and we obtain formulas for the fidelity decay after the freeze period .",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 86
+      },
+      "prefix_used": "the concept of fidelity has been introduced to characterize the stability of a quantum - mechanical system against perturbations . \n the fidelity amplitude is defined as the overlap integral of a wave packet with itself after the development forth and back under the influence of two slightly different hamiltonians . \n it was shown by prosen and nidari in the linear - response approximation that the decay of the fidelity is frozen",
+      "instruction_used": null
+    },
+    {
+      "id": 19,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " flat universe with @xmath3 .\n What might be one cause of these observations and this interpretation ?\n\tA. the evolution of black holes in the universe\n\tB. the evolution of galaxies in the universe\n\tC. None of the above choices .\n\tD. the evolution of dark matter in the universe\nAnswer: B",
+      "processed_text": "flat universe with @xmath3 .\n What might be one cause of these observations and this interpretation ?\n\tA. the evolution of black holes in the universe\n\tB. the evolution of galaxies in the universe\n\tC. None of the above choices .\n\tD.",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 64
+      },
+      "prefix_used": "we examine the constraints on the epoch of reionization ( redshift @xmath0 ) set by recent wmap-3 observations of @xmath1 , the electron - scattering optical depth of the cosmic microwave background ( cmb ) , combined with models of high - redshift galaxy and black hole formation . \n standard interpretation begins with the computed optical depth , @xmath2 , for a",
+      "instruction_used": null
+    },
+    {
+      "id": 20,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " flight measurements . \n the performance of the beam source is demonstrated by measuring inelastic and reactive collisions in beam collisions with beams or with gas targets . \n an rf quadrupole guides the neutral molecules towards the chemical scattering apparatus , where they are neutralized again . \n a similar rf octupole guide is used to obtain a very bright source of carbon monoxide molecules , which is now used for a variety of scattering and spectroscopic experiments . \n a very weakly bound state of rubidium dimers was observed with our high resolution molecular beam machine . \n molecular beams can be neutralized in a flight region where there is a gas of 14 n h 3 as a collision partner . \n we can generate a beam that has the molecular properties of a hydrogen effusive beam with an energy that can be controlled from below a thermal velocity up to several e v . \n very cold helium beams were produced with this method and have been used to obtain highly detailed state to state differential cross sections in he + h 2 , and in he + d 2 collisions @xcite ; @xcite . \n cold and slow molecular beams have been used in a variety of applications , such as reactive scattering with atomic and molecular beams @xcite ; @xcite ; @xcite , inelastic scattering with atoms and molecules @xcite ; @xcite ; @xcite , spectroscopy @xcite ; @xcite ; @xcite ; @xcite ; @xcite , collision induced emission @xcite , trapping molecules @xcite , and in metrology @xcite ; @xcite ; @xcite . \n cold molecular beams are produced in the rotating source . \n an unseeded supersonic expansion is formed in a piezo - pulsed valve , and a skimmed molecular beam is formed . \n a zoomable version of this figure may be found in the supplementary online materials . \n schematics of the beam source and the beam line . \n ( a ) ,",
+      "processed_text": "flight measurements . \n the performance of the beam source is demonstrated by measuring inelastic and reactive collisions in beam collisions with beams or with gas targets . \n an rf quadrupole guides the neutral molecules towards the chemical scattering apparatus , where they are neutralized again . \n a similar rf octupole guide is used to obtain a very bright source of carbon monoxide molecules , which is now used for a variety of scattering and spectroscopic experiments . \n a very weakly bound state of rubidium dimers was observed with our high resolution molecular beam machine . \n molecular beams can be neutralized in a flight region where there is a gas of 14 n h 3 as a collision partner . \n we can generate a beam that has the molecular properties of a hydrogen effusive beam with an energy that can be controlled from below a thermal velocity up to several e v . \n very cold helium beams were produced with this method and have been used to obtain highly detailed state to state differential cross sections in he + h 2 , and in he + d 2 collisions @xcite ; @xcite . \n cold and slow molecular beams have been used in a variety of applications , such as reactive scattering with atomic and molecular beams @xcite ; @xcite ; @xcite , inelastic scattering with atoms and molecules @xcite ; @xcite ; @xcite , spectroscopy @xcite ; @xcite ; @xcite ; @xcite ; @xcite , collision induced emission @xcite , trapping molecules @xcite , and in metrology @xcite ; @xcite ; @xcite . \n cold molecular beams are produced in the rotating source . \n an unseeded supersonic expansion is formed in a piezo - pulsed valve , and a skimmed molecular beam is formed . \n a zoomable version of this figure may be found in the supplementary online materials . \n schematics of the beam source and the beam line .",
+      "is_degenerate": false,
+      "finish_reason": "length",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 400
+      },
+      "prefix_used": "intense beams of cold and slow molecules are produced by supersonic expansion out of a rapidly rotating nozzle , as first demonstrated by gupta and herschbach  @xcite . \n an improved setup is presented that allows to accelerate or decelerate cold atomic and molecular beams by up to 500 m/s . \n technical improvements are discussed and beam parameters are characterized by detailed analysis of time of",
+      "instruction_used": null
+    },
+    {
+      "id": 21,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " chandrashekar describes the error on page 28 , in problem 1 of chapter 2 . the problem is to find the gravitational force acting on a spherically symmetric body by another identical body . if the bodies are separated by a distance d , then the force between two elements of mass dmds_1 and dms_2 respectively is given by g dmds_1 dms_2 over d^2 where g is the gravitational constant . \n newton assumes that the two bodies are centered on a common axis with the outer surface of the body near the inner surface of the other body . chandrashekar says that newton makes a mistake by considering , for the body acting on the body being acted upon , the segments i and ii . \n the paper \n points out that a numerical error exists in chandrashekar s summary of the proof given in the principia ( see page 29 ) . \n the integrals to be calculated , according to chandrashekar s analysis of the proof in newton s original text , are \n f_1 = integral_0^b ( integral_0^( b - x ) p dy ) q dx integral_0^b ( integral_0^x p dy ) q dx \n where q = q ( x ) and p = p ( y ) . \n here we have taken into account the correction in f_1 given in the paper . \n for 3 - body problems , we need to consider the gravitational force between two bodies in a 2 - body system , the other two bodies being so far away that they exert negligible force on the two bodies . \nwe may also note that the effect of the gravitational forces between these two bodies would not be the same as those between the two bodies if they were a single body . \n this may be because the gravitational force between the two bodies is not the same as the gravitational force between the two bodies if they were a",
+      "processed_text": "chandrashekar describes the error on page 28 , in problem 1 of chapter 2 . the problem is to find the gravitational force acting on a spherically symmetric body by another identical body . if the bodies are separated by a distance d , then the force between two elements of mass dmds_1 and dms_2 respectively is given by g dmds_1 dms_2 over d^2 where g is the gravitational constant . \n newton assumes that the two bodies are centered on a common axis with the outer surface of the body near the inner surface of the other body . chandrashekar says that newton makes a mistake by considering , for the body acting on the body being acted upon , the segments i and ii . \n the paper \n points out that a numerical error exists in chandrashekar s summary of the proof given in the principia ( see page 29 ) . \n the integrals to be calculated , according to chandrashekar s analysis of the proof in newton s original text , are \n f_1 = integral_0^b ( integral_0^( b - x ) p dy ) q dx integral_0^b ( integral_0^x p dy ) q dx \n where q = q ( x ) and p = p ( y ) . \n here we have taken into account the correction in f_1 given in the paper . \n for 3 - body problems , we need to consider the gravitational force between two bodies in a 2 - body system , the other two bodies being so far away that they exert negligible force on the two bodies . \nwe may also note that the effect of the gravitational forces between these two bodies would not be the same as those between the two bodies if they were a single body .",
+      "is_degenerate": true,
+      "finish_reason": "length",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 400
+      },
+      "prefix_used": "there is a section in chandrashekar s \n newton s principia for the common reader  , ( clarendon press , oxford , 1995 ) in which he claims to find a small error in the principia . . \n however we believe that there is a mistake of interpretation underlying chandra s claim and that the principia is correct as it stands . \n",
+      "instruction_used": null
+    },
+    {
+      "id": 22,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " flaring event was captured during the observations on march 28 , 2002 and this is the main topic of our analysis . \nwhen we fit the x - ray spectra with the black - body plus power - law model , we find : \n 1 ) as the z source evolves along its `` z '' track from the vertex of the normal branch to the flaring branch , the bb temperature and power - law flux increase gradually ; \n 2 ) the temperature of the bb component changed with time during the hard x - ray flare . \nWhat change was found as the blackbody evolved?\nA:  it 's temperature increased.\nB: it 's temperature decreased.\nC: it 's temperature stayed the same.\nD: None of the above choices.\nAnswer: A",
+      "processed_text": "flaring event was captured during the observations on march 28 , 2002 and this is the main topic of our analysis . \nwhen we fit the x - ray spectra with the black - body plus power - law model , we find : \n 1 ) as the z source evolves along its `` z '' track from the vertex of the normal branch to the flaring branch , the bb temperature and power - law flux increase gradually ; \n 2 ) the temperature of the bb component changed with time during the hard x - ray flare . \nWhat change was found as the blackbody evolved?\nA:  it 's temperature increased.\nB: it 's temperature decreased.\nC: it 's temperature stayed the same.\nD: None of the above choices.",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 159
+      },
+      "prefix_used": "using the data from the proportional counter array ( pca ) and the high - energy x - ray timing experiment ( hexte ) on board _ rossi x - ray timing explorer _ for z source gx 17 + 2 , we investigate the evolution of its pca spectra and hexte spectra along a `` z '' track on its hardness - intensity diagram . \n a hard x - ray",
+      "instruction_used": null
+    },
+    {
+      "id": 23,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " radiative zone to shrink while the central convection zone grows , until they meet and merge into one deep convective zone . \n thereafter the core remains fully convective and the convective envelope retreats towards the surface . \n this process , when thought to have occurred in the past , has been associated with a step in the lithium abundances observed in the halo stars , the so - called Spite plateau . \n we have modeled this process using a full stellar evolution code and have found that the growth of the convective core is not a smooth process , but proceeds in a series of minor stellar catastrophes where the H2 abundance drops discontinuously at the point of merger . \n during these dips , a drop in the convective efficiency causes the core to temporarily retreat . \n this cyclic process continues for about half a million years until the abundance of @xmath1 is so depleted that the radiative region disappears . \n What caused the catastrophe that happened after the merger of the 2 zones ?\n A. After the merger , the @xmath0 grew .\n B. After the merger , there was a decrease in @xmath1 in the core .\n C. After the merger , the H2 abundance increased .\n D. None of the above choices .\n E. After the merger , the radiative zone grew .\n Answer: B",
+      "processed_text": "radiative zone to shrink while the central convection zone grows , until they meet and merge into one deep convective zone . \n thereafter the core remains fully convective and the convective envelope retreats towards the surface . \n this process , when thought to have occurred in the past , has been associated with a step in the lithium abundances observed in the halo stars , the so - called Spite plateau . \n we have modeled this process using a full stellar evolution code and have found that the growth of the convective core is not a smooth process , but proceeds in a series of minor stellar catastrophes where the H2 abundance drops discontinuously at the point of merger . \n during these dips , a drop in the convective efficiency causes the core to temporarily retreat . \n this cyclic process continues for about half a million years until the abundance of @xmath1 is so depleted that the radiative region disappears . \n What caused the catastrophe that happened after the merger of the 2 zones ?\n A. After the merger , the @xmath0 grew .\n B. After the merger , there was a decrease in @xmath1 in the core .\n C. After the merger , the H2 abundance increased .\n D. None of the above choices .\n E. After the merger , the radiative zone grew .",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 268
+      },
+      "prefix_used": "we report on the discovery of an instability in low mass stars just above the threshold ( @xmath0 ) where they are expected to be fully convective on the main sequence . \n non - equilibrium @xmath1 burning creates a convective core , which is separated from a deep convective envelope by a small radiative zone . \n the steady increase in central @xmath1 causes the",
+      "instruction_used": null
+    },
+    {
+      "id": 24,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " the vortex core from the center of the disk is used to detect quantum tunneling and thermally assisted macroscopic quantum tunneling ( ta - mqmt ) of the vortex . \n the temperature - dependent contribution of ta - mqmt is separated from the quantum tunneling contribution using the dependence of the ground state tunneling on the magnetic field applied perpendicular to the disk plane . \nthe dependence of tunneling on the magnetic field is obtained using the semiclassical approximation . \nwe have also estimated the number of magnons available for interaction with the vortex core . \nWhat change is being used for detection ?\nA) temperature - dependent contribution of ta - mqmt\nB) the quantum tunneling contribution\nC) the change in the josephson current\nD) change in the displacement of the vortex core\nAnswer: C",
+      "processed_text": "the vortex core from the center of the disk is used to detect quantum tunneling and thermally assisted macroscopic quantum tunneling ( ta - mqmt ) of the vortex . \n the temperature - dependent contribution of ta - mqmt is separated from the quantum tunneling contribution using the dependence of the ground state tunneling on the magnetic field applied perpendicular to the disk plane . \nthe dependence of tunneling on the magnetic field is obtained using the semiclassical approximation . \nwe have also estimated the number of magnons available for interaction with the vortex core . \nWhat change is being used for detection ?",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 164
+      },
+      "prefix_used": "we have studied josephson tunneling through a circularly polarized micron or submicron - size disk of a soft ferromagnetic material . \n such a disk contains a vortex that exhibits rich classical dynamics and has recently been proposed as a tool to study quantum dynamics of the nanoscale vortex core . \n the change in the josephson current that is related to a tiny displacement of",
+      "instruction_used": null
+    },
+    {
+      "id": 25,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " ) , the galaxy 's rotation curve , and the ionized gas in the two supergiant h@xmath2 regions ( sh2rs ) hh and k . \n the global h@xmath0 and [ ] velocity fields look nearly identical . \n they show overall solid body rotation with average amplitudes of respectively . \n the major axes of both fields have an orientation of i.a . \n the north - south velocity differences are more than twice as large as those measured for the rotation of the stellar component . \n the global velocity field shows some asymmetries , most notably in the north east where there is a region of especially high velocity h@xmath0 and [ ] emission , and in the west where there is a sharp velocity gradient in the h@xmath0 emission . \n we find that a circular velocity field of magnitude best approximates the observed kinematics . \n we find no evidence for ( neutral ) halo gas with velocities different from the disk . \n in total , the dig comprises about 40 \\% of the galaxy 's total h@xmath0 luminosity . \n and accounts for 80 \\% of the dig 's h@xmath0 luminosity . \n we argue that there are two possible origins for the dig , stellar photoionization and shock ionization by supernovae and stellar winds . \n we favour a scenario in which the latter processes are responsible for a significant fraction of the dig 's ionizing flux . \n we analyse the emission line kinematics of hh and k , the most prominent sh2rs in the galaxy . \n within hh , the [ ] emission line is observed to be much broader than the h@xmath0 emission line , hinting at the presence of a highly turbulent medium . \n the h@xmath0 gas in hh is kinematically distinct from the gas in the vicinity of the giant star forming complex lmc 4 , which is also located in . \n we show that the connection between",
+      "processed_text": ") , the galaxy 's rotation curve , and the ionized gas in the two supergiant h@xmath2 regions ( sh2rs ) hh and k . \n the global h@xmath0 and [ ] velocity fields look nearly identical . \n they show overall solid body rotation with average amplitudes of respectively . \n the major axes of both fields have an orientation of i.a . \n the north - south velocity differences are more than twice as large as those measured for the rotation of the stellar component . \n the global velocity field shows some asymmetries , most notably in the north east where there is a region of especially high velocity h@xmath0 and [ ] emission , and in the west where there is a sharp velocity gradient in the h@xmath0 emission . \n we find that a circular velocity field of magnitude best approximates the observed kinematics . \n we find no evidence for ( neutral ) halo gas with velocities different from the disk . \n in total , the dig comprises about 40 \\% of the galaxy 's total h@xmath0 luminosity . \n and accounts for 80 \\% of the dig 's h@xmath0 luminosity . \n we argue that there are two possible origins for the dig , stellar photoionization and shock ionization by supernovae and stellar winds . \n we favour a scenario in which the latter processes are responsible for a significant fraction of the dig 's ionizing flux . \n we analyse the emission line kinematics of hh and k , the most prominent sh2rs in the galaxy . \n within hh , the [ ] emission line is observed to be much broader than the h@xmath0 emission line , hinting at the presence of a highly turbulent medium . \n the h@xmath0 gas in hh is kinematically distinct from the gas in the vicinity of the giant star forming complex lmc 4 , which is also located in .",
+      "is_degenerate": false,
+      "finish_reason": "length",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 400
+      },
+      "prefix_used": "a detailed kinematic analysis of ionized gas in the nearby irregular galaxy is presented . \n observations are conducted in the spectral lines of h@xmath0 and [ ] . \n our scanning fabry  perot interferometric observations are presented from both a global as well as a local perspective . \n we have analysed the global velocity field , the spatially extended diffuse gaseous component ( dig",
+      "instruction_used": null
+    },
+    {
+      "id": 26,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " and walks anti - clockwise along the contour before leaving the contour through the same vertex and follows a path outside the contour with the same direction it had before entering into the contour . this property implies that the global rotation number of the cycle over a contour is zero . \n this claim is a particular case of the more general theorems . the first one is that any directed cycle on the plane has a global rotation number zero . the second one is a classification of zero - mass orientation - reversing flow with discrete time flows with not rotating rotors . \nWhat is the type of the graph?\nAnswer: the rotor - router model on a graph describes a discrete - time walk accompanied by the deterministic evolution of configurations of rotors randomly placed on vertices of the graph .",
+      "processed_text": "and walks anti - clockwise along the contour before leaving the contour through the same vertex and follows a path outside the contour with the same direction it had before entering into the contour . this property implies that the global rotation number of the cycle over a contour is zero . \n this claim is a particular case of the more general theorems . the first one is that any directed cycle on the plane has a global rotation number zero . the second one is a classification of zero - mass orientation - reversing flow with discrete time flows with not rotating rotors . \nWhat is the type of the graph?",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 79,
+        "completion_tokens": 153
+      },
+      "prefix_used": "the rotor - router model on a graph describes a discrete - time walk accompanied by the deterministic evolution of configurations of rotors randomly placed on vertices of the graph . \n we prove the following property : if at some moment of time , the rotors form a closed clockwise contour on the planar graph , then the clockwise rotations of rotors generate a walk which enters into the contour at some vertex",
+      "instruction_used": null
+    },
+    {
+      "id": 27,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " using established mathematical frameworks from relativistic quantum field theory . how does migdal s theorem play a role in quantum field theory ?\nA. It is how we can apply quantum mechanics to relativistic systems .\nB. It is how we can apply quantum mechanics to non - relativistic systems .\nC. None of the above choices .\nD. It is how we can apply quantum mechanics to time - dependent systems .\nAnswer: A",
+      "processed_text": "using established mathematical frameworks from relativistic quantum field theory . how does migdal s theorem play a role in quantum field theory ?\nA. It is how we can apply quantum mechanics to relativistic systems .\nB. It is how we can apply quantum mechanics to non - relativistic systems .\nC. None of the above choices .\nD. It is how we can apply quantum mechanics to time - dependent systems .",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 85
+      },
+      "prefix_used": "migdal s theorem plays a central role in the physics of electron - phonon interactions in metals and semiconductors , and has been extensively studied theoretically for parabolic band electronic systems in three- , two- , and one - dimensional systems over the last fifty years . in the current work , we theoretically study the relevance of migdal s theorem in graphene and weyl semimetals",
+      "instruction_used": null
+    },
+    {
+      "id": 28,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " magnetic field . what may be the outcome of 's analysis ?\nA. None of the above choices .\nB. An infinite number of equations may emerge\nC. An infinite number of chemical potentials may emerge\nD. An infinite number of fields may emerge\nAnswer: B",
+      "processed_text": "magnetic field . what may be the outcome of 's analysis ?\nA. None of the above choices .\nB. An infinite number of equations may emerge\nC. An infinite number of chemical potentials may emerge\nD.",
+      "is_degenerate": false,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 56
+      },
+      "prefix_used": "in this paper , we aim to study the complete form of self - energy in fermion propagator within two - flavor njl model in the case of finite temperature , chemical potential and external magnetic field . through self - consistency analysis \n we prove that the self - energy is not simply proportional to dynamical mass in the presence of chemical potential , moreover , it could be more complicated after introducing external",
+      "instruction_used": null
+    },
+    {
+      "id": 29,
+      "domain": "scientific_abstracts",
+      "model_type": "base",
+      "model_id": "meta-llama/Llama-3.1-70B",
+      "raw_text": " space after performing a global unitary operation on an arbitrary tensor product of two unknown qudit states \n . to the end , we first classify global unitary operations according to their ability for the delocalization of two pieces of quantum information , and then explicitly show which global unitary operations can deterministically relocalize the pieces of quantum information to their original hilbert spaces \n . finally , we derive the minimum number of local unitary operations required for such deterministic relocalization \n . for the simplest case of two qubits , we show the existence of deterministic relocalization for global unitary operations by using  at most five single - qubit unitary operations \n . \nthis article is protected by copyright . all rights reserved. \n",
+      "processed_text": "space after performing a global unitary operation on an arbitrary tensor product of two unknown qudit states \n . to the end , we first classify global unitary operations according to their ability for the delocalization of two pieces of quantum information , and then explicitly show which global unitary operations can deterministically relocalize the pieces of quantum information to their original hilbert spaces \n . finally , we derive the minimum number of local unitary operations required for such deterministic relocalization \n . for the simplest case of two qubits , we show the existence of deterministic relocalization for global unitary operations by using  at most five single - qubit unitary operations \n . \nthis article is protected by copyright . all rights reserved.",
+      "is_degenerate": true,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 149
+      },
+      "prefix_used": "we investigate how originally localized two pieces of quantum information represented by a tensor product of two unknown qudit states are delocalized by performing two - qudit global unitary operations . to characterize the delocalization power of global unitary operations on quantum information \n , we analyze the necessary and sufficient condition to deterministically relocalize one of the two pieces of quantum information to its original hilbert",
+      "instruction_used": null
+    }
+  ]
+}

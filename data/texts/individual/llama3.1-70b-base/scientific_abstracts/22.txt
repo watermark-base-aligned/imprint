@@ -1,0 +1,9 @@
+flaring event was captured during the observations on march 28 , 2002 and this is the main topic of our analysis . 
+when we fit the x - ray spectra with the black - body plus power - law model , we find : 
+ 1 ) as the z source evolves along its `` z '' track from the vertex of the normal branch to the flaring branch , the bb temperature and power - law flux increase gradually ; 
+ 2 ) the temperature of the bb component changed with time during the hard x - ray flare . 
+What change was found as the blackbody evolved?
+A:  it 's temperature increased.
+B: it 's temperature decreased.
+C: it 's temperature stayed the same.
+D: None of the above choices.

@@ -1,0 +1,2 @@
+filtered_string = [value for value in strings if substring in value]
+    return filtered_string

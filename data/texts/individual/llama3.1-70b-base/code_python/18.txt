@@ -1,0 +1,9 @@
+result = ""
+    for i, c in enumerate(s):
+        if c.isalpha():
+            result += c.swapcase()
+        else:
+            result += c
+    if len(result) == 0:
+        return s[::-1]
+    return result

@@ -1,0 +1,7 @@
+simulations , novel finite size analysis , and a field theory that embodies all of the model 's known symmetries . 
+ surprising quantitative predictions are made : ( i ) a direct transition between bcc and lamellae is ruled out , ( ii ) a lyotropic crystal is predicted to occur at lower density than the lamellae , and ( iii ) further phases , including perforated lamellae , may be found at lower temperatures . 
+What phases will occur when there is lyotropic crystal of the microscopic microphase former ?
+A. None of the above choices .
+B. Lower density than the lamellae
+C. None of the above choices .
+D. At a lower temperatures .

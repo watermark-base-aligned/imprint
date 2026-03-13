@@ -1,0 +1,3 @@
+and walks anti - clockwise along the contour before leaving the contour through the same vertex and follows a path outside the contour with the same direction it had before entering into the contour . this property implies that the global rotation number of the cycle over a contour is zero . 
+ this claim is a particular case of the more general theorems . the first one is that any directed cycle on the plane has a global rotation number zero . the second one is a classification of zero - mass orientation - reversing flow with discrete time flows with not rotating rotors . 
+What is the type of the graph?

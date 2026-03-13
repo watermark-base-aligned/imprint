@@ -1,0 +1,6 @@
+right_brackets = brackets.count(">")
+    left_brackets = brackets.count("<")
+    if right_brackets == left_brackets:
+        return True
+    else:
+        return False

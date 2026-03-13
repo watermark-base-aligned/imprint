@@ -1,0 +1,1 @@
+@xmath0 . • In Section 7 , we apply the bound from Section 6 to show that the bridge number of alternating Montesinos knots satisfies the conjectured upper bound .

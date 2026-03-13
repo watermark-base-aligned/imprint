@@ -1,0 +1,1 @@
+return list(map(lambda x: x[1], sorted(map(lambda x: (abs(x-min(lst)) + (max(lst)-min(lst)+1)*(x%2==1), x), lst))))

@@ -1,0 +1,26 @@
+gas accretion from minihalos with masses @xmath3 . 
+ we first consider accretion with little or no angular momentum , 
+ which may occur during a brief period when the gravity of the central black hole overcomes the gravity from dark matter . 
+ if the central temperature is lower than the virial temperature , 
+ accretion can occur at the maximal ( e6 ), 
+ but if the inflowing gas is shock - heated to the virial temperature , 
+ only a tiny fraction of it actually accretes . 
+ accretion from a Keplerian disk is more realistic , 
+ so we go on to consider this situation . 
+ we write down a full set of time - dependent conservation equations that describe the accretion flow , 
+ including the effects of self - gravity , 
+ radiative cooling , 
+ and viscous heating and angular momentum transport . 
+ although there exists no exact solution of these equations , 
+ we find two different scenarios of disk accretion , 
+ which depend on how the angular momentum of gas accreted onto the disk from large radii is transported . 
+ if viscosity within the disk dominates the angular momentum transport , 
+ the gas forms a quasi - steady , extended , 
+ and self - gravitating protogalactic disk in which inflows are confined to a narrow range of radii . 
+ in contrast , 
+ if gravitational instabilities dominate the angular momentum transport , 
+ the protogalactic disk is itself gravitationally unstable and will fragment into a number of bound clumps . 
+ in this situation , 
+ the disk material flows inwards globally through random collisions and accretion by clumps . 
+ we conclude that the efficiency of accretion is high , 
+ and black holes with masses of the order of the gas mass in minihalos (@xmath4 ) would form in any situation .
